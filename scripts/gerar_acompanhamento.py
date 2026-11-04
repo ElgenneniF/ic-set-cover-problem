@@ -12,8 +12,13 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.pagesizes import A4
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / 'docs/acompanhamento-pesquisa.md'
-TARGET = ROOT / 'output/pdf/acompanhamento-pesquisa.pdf'
+SOURCE = ROOT / 'docs/pesquisa/acompanhamento-pesquisa.md'
+TARGET = ROOT / 'reports/pdf/acompanhamento-pesquisa.pdf'
+source_text = SOURCE.read_text(encoding='utf-8')
+metadata = re.search(r'Versão ([\d.]+) \| Atualização em (\d{2}/\d{2}/\d{4})', source_text)
+if metadata is None:
+    raise ValueError('Versão e data ausentes no documento de acompanhamento')
+document_version, document_date = metadata.groups()
 TARGET.parent.mkdir(parents=True, exist_ok=True)
 for name, filename in [('Calibri','calibri.ttf'),('Calibri-Bold','calibrib.ttf'),('Calibri-Italic','calibrii.ttf')]:
     pdfmetrics.registerFont(TTFont(name, str(Path('C:/Windows/Fonts') / filename)))
@@ -47,7 +52,7 @@ def footer(canvas, doc):
     canvas.saveState()
     canvas.setFont('Calibri',8.5)
     canvas.setFillColor(colors.HexColor('#666666'))
-    canvas.drawString(52,30,'Set Cover Problem | Acompanhamento | 06/10/2026 | v1.0')
+    canvas.drawString(52,30,f'Set Cover Problem | Acompanhamento | {document_date} | v{document_version}')
     canvas.drawRightString(A4[0]-52,30,str(doc.page))
     canvas.restoreState()
 
@@ -62,7 +67,7 @@ def widths_for(headers, count):
     if headers[0] == 'Data': return [total*.15,total*.10,total*.48,total*.27]
     return [total/count]*count
 
-lines = SOURCE.read_text(encoding='utf-8').splitlines()
+lines = source_text.splitlines()
 story = []
 i = 0
 while i < len(lines):
@@ -86,7 +91,7 @@ while i < len(lines):
     if line.startswith('# '): style = 'TitleResearch'; line = line[2:]
     elif line.startswith('## '): style = 'HResearch'; line = line[3:]
     elif line.startswith('### '): style = 'SubResearch'; line = line[4:]
-    elif line.startswith('Versão 1.0'): style = 'MetaResearch'
+    elif line.startswith('Versão '): style = 'MetaResearch'
     else: style = 'BodyResearch'
     story.append(Paragraph(inline(line),styles[style]))
     i += 1

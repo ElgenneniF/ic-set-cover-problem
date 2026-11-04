@@ -1,6 +1,53 @@
 # Acompanhamento da pesquisa sobre Set Cover Problem
 
-Versão 1.0 | Atualização em 06/10/2026 | Próxima revisão após a validação dos fichamentos prioritários
+Versão 1.2 | Atualização em 28/10/2026 | Próxima revisão após fichamentos centrais e fechamento do recorte
+
+## Atualização documental — 04/11/2026
+
+**Revisão posterior v0.3:** incorporada a avaliação crítica no [protocolo atual](desenho-experimental.md). O núcleo é exploratório, com H2r bilateral, decomposição entre tempos de prova/referência, diagnósticos da exigência da gulosa e observabilidade por célula. A tabela da seção 1.1 liga problemas, alterações e limitações. A [v0.2](historico/desenho-experimental-v0.2.md) permanece disponível. Somente documentos foram alterados; não houve campanha, pipeline implementado, aprovação ou validação experimental. O parágrafo seguinte registra a elaboração anterior da v0.2.
+
+Foi elaborada a [proposta de protocolo v0.2](historico/desenho-experimental-v0.2.md), com construção de peso constante, duplicatas exatas de custo unitário, limites de identificação, SCIP/PySCIPOpt candidato, alvo guloso, H1r/H2r e análise por tempos restritos. Inclui piloto, campanha candidata de 80 execuções, orçamento, checklists e sessões de até 2 h. O rascunho v0.1 foi preservado no histórico. Foram consultados trechos das fontes indicadas no protocolo e documentação oficial, sem concluir fichamentos integrais. Não houve aprovação da orientação, instalação do solver, implementação do pipeline ou execução de campanha. Os estados abaixo permanecem registros datados.
+
+## Situação registrada — 28/10/2026
+
+Felipe informou disponibilidade de **4 horas semanais**. O [plano v2](plano-execucao.md) foi redimensionado para 22 semanas até o fim de março de 2027: 76h de trabalho planejado e 12h de reserva. A data institucional exata ainda precisa ser confirmada. O [mapa de 24 artefatos](artefatos.md) registra entregas e critérios de conclusão; a [lista de tarefas](tarefas.md) separa ações verificadas das pendentes, mantendo T01–T09 e acrescentando T00 para organização.
+
+O recorte recomendado é um backend exato, uma família de custos, tamanho fixado após piloto e dois fatores candidatos: densidade e duplicação exata de colunas com mesmo custo. Essa proposta precisa de revisão metodológica. H1/H2 originais permanecem no histórico; o protocolo deverá definir H1r/H2r e declarar que quase duplicação e a totalidade das interações originais não serão cobertas pelo núcleo reduzido. OR-Library, múltiplos backends e outros fatores ficam como ampliações opcionais.
+
+**Inventário atualizado:** 13 citações recebidas em BibTeX e 12 PDFs presentes. O [catálogo](../bibliografia/catalogo.md) e o [inventário com hashes](../bibliografia/inventario-pdfs.json) registram identificação inicial e pendências de versão. Um PDF ainda depende de identificação visual; o de Perez (2018) não foi localizado. F1/F2/F3 continuam ausentes. Não há fichamentos individuais concluídos.
+
+| Frente | Estado em 28/10 | Próxima entrega |
+| --- | --- | --- |
+| Organização e planejamento | Concluídos nesta versão; manutenção contínua | Confirmar prazo/formato e revisar progresso semanal |
+| T01 — Bibliografia | Parcial: citações e inventário disponíveis | Quatro fichamentos centrais, versões reconciliadas e matriz focalizada |
+| T02/T03 — Especificação e método | Rascunhos; recorte reduzido proposto | Hipóteses operacionais, backend, fatores, métricas e análise revisados |
+| T04 — Gerador | Protótipo mínimo existente | Controle dos fatores selecionados e validação correspondente |
+| T05 — Solver e executor | Não iniciados | Solução verificada, eventos e logs padronizados |
+| T06/T07 — Piloto e campanha | Não iniciados | Piloto auditado antes do congelamento e da campanha |
+| T08/T09 — Análise, texto e entrega | Não iniciados | Análise reproduzível e relatório com escopo delimitado |
+
+**Próxima ação:** fichar Vasko e Bowly, conferindo a versão usada; depois Bartz-Beielstein e Chvátal. É possível começar com os materiais disponíveis. A execução bem-sucedida dos nove testes do protótipo continua sendo a de 21/10; este turno fez planejamento e inventário, sem repetir testes ou executar experimentos. O PDF v1.0 permanece histórico e não representa esta atualização.
+
+As seções seguintes preservam os registros de 21/10 e de 06/10. Seus estados e datas não substituem a situação atual acima.
+
+## Histórico de execução — 21/10/2026
+
+O [plano detalhado](plano-execucao.md) foi escrito antes das mudanças. A organização do repositório (E0) foi executada: pesquisa e bibliografia em `docs/`, código em `src/`, configurações em `experiments/`, dados e resultados separados e documentos para leitura em `reports/`. A cópia PDF v1.0 permanece uma fotografia histórica de 06/10; ainda não foi exportado PDF desta versão.
+
+Foram criados um [protocolo v0.1](desenho-experimental.md), um [registro de decisões](decisoes.md) e um modelo de fichamento. O protocolo é rascunho; variante ponderada e demais escolhas técnicas iniciais não substituem a revisão com a orientação. O gerador mínimo cria instâncias factíveis com densidade discretizada, seed, custos positivos, cobertura plantada, descritores e hash. Não garante otimalidade nem controla todos os fatores. Em 21/10, os nove testes passaram em Python 3.13.2; verificaram cobertura e densidade em 100 combinações de tamanho/densidade/seed, medidas com exemplo calculado à mão, reprodução/serialização, entradas inválidas, corrupção e recusa de sobrescrita. Links locais foram conferidos, a sintaxe do exportador foi validada e o PDF histórico foi comparado byte a byte com o original.
+
+A demonstração de 12 linhas, 20 colunas e densidade 0,2 gerou 48 incidências. A saída local `data/generated/demo.json` é regenerável e ignorada pelo Git; sua configuração está versionada em `experiments/configs/demo.json`. Isso verifica infraestrutura, não constitui resultado científico.
+
+| Entrega T01–T09 | Estado em 21/10 | Evidência ou pendência naquela data |
+| --- | --- | --- |
+| T01 — Fichamentos | Pendente | Fontes F1/F2/F3 e artigos não estão no repositório; pasta contém apenas marcador |
+| T02 — Especificação | Em andamento | Rascunho separa factibilidade de otimalidade e define medidas do protótipo |
+| T03 — Desenho v1 | Rascunho v0.1 | Backend, fatores, níveis, censura, orçamento e revisão ainda pendentes |
+| T04 — Gerador | Protótipo parcial | `src/setcover/`, configuração de demonstração e testes; falta controle fatorial |
+| T05 — Executor e OR-Library | Pendente | Sem solver ou importador implementados |
+| T06–T09 — Piloto à entrega | Planejados | Sem resultados experimentais; dependem dos critérios do plano |
+
+**Próxima ação:** recuperar os originais e validar fichamentos de Vasko/Markarian, enquanto se revisa o protocolo. O protótipo de T04 antecipou apenas infraestrutura verificável; o gerador fatorial completo depende de T02/T03. A síntese abaixo preserva o levantamento de 06/10, inclusive suas contagens e referências, que não foram reconferidas nos originais nesta execução. Onde o texto histórico descreve cópias preservadas, considerar a ressalva atual: esses arquivos não foram encontrados.
 
 ## 1 Visão geral e situação atual
 
@@ -164,7 +211,7 @@ O pacote reprodutível deverá reunir ambiente e versões, gerador, modelos, con
 
 ## 7 Como manter este acompanhamento atualizado
 
-Este arquivo é a versão principal do acompanhamento. A cópia PDF é uma fotografia da mesma versão. A atualização acontece quando novos materiais, resultados, decisões ou relatos de progresso forem incorporados. A data da planilha, a data da exportação dos PDFs e a data desta revisão têm significados distintos e devem ser preservadas.
+Este arquivo guarda a síntese datada e o histórico do acompanhamento. Os estados detalhados das entregas ficam em artefatos.md e a execução em tarefas.md; o plano de execução define o calendário vigente. O PDF v1.0 preserva a versão de 06/10, sem exportação das atualizações posteriores. A data da planilha, a data de recebimento/observação dos arquivos e a data desta revisão têm significados distintos.
 
 1. Ao receber material novo, guardar a fonte e identificar o que ela comprova: leitura, implementação, execução, decisão ou resultado.
 2. Atualizar a situação geral e a tabela de entregas. Mudar uma tarefa para concluída somente com artefato e critério de conclusão atendido. Se houver apenas relato de progresso, registrar como relato até vinculá-lo à evidência.
@@ -179,14 +226,16 @@ Este arquivo é a versão principal do acompanhamento. A cópia PDF é uma fotog
 | Data | Versão | Alteração | Próximo marco |
 | --- | --- | --- | --- |
 | 06/10/2026 | 1.0 | Consolidação dos dois PDFs e das seis abas; estados das entregas, contagens, pendências metodológicas e roteiro de execução | Validar fichamentos e concluir Desenho Experimental v1 |
+| 21/10/2026 | 1.1 | Plano detalhado, reorganização, protocolo v0.1, decisões e gerador mínimo com verificações; ausência das fontes registrada | Recuperar fontes, validar T01 e revisar protocolo |
+| 28/10/2026 | 1.2 | Disponibilidade de 4h/semana, plano v2, mapa de 24 artefatos e tarefas; inventário de 12 PDFs e pendências de versão | Fichamentos centrais e revisão do recorte reduzido |
 
 ### Fontes do acompanhamento
 
-**F1.** Fichamento Técnico do Set Cover.pdf. Exportação de conversa de 06/10/2026, cinco páginas. Tabela de trabalhos: pp. 1–2; gerador: pp. 2–3; exemplos de resultados: pp. 3–5. Cópia preservada em `docs/fontes/`.
+**F1.** Fichamento Técnico do Set Cover.pdf. Exportação de conversa de 06/10/2026, cinco páginas. Tabela de trabalhos: pp. 1–2; gerador: pp. 2–3; exemplos de resultados: pp. 3–5. Original a recuperar para `docs/bibliografia/fontes/`; não encontrado em 21/10.
 
-**F2.** Geração de Fichamentos e Prompts.pdf. Exportação de conversa de 06/10/2026, cinco páginas. Requisitos e prompts: pp. 1–4; contexto global: pp. 4–5. Cópia preservada em `docs/fontes/`.
+**F2.** Geração de Fichamentos e Prompts.pdf. Exportação de conversa de 06/10/2026, cinco páginas. Requisitos e prompts: pp. 1–4; contexto global: pp. 4–5. Original a recuperar para `docs/bibliografia/fontes/`; não encontrado em 21/10.
 
-**F3.** Acervo_IC_Set_Cover_1.xlsx. Levantamento identificado como 12/08/2026. Abas Leia-me, Acervo, Por categoria, Matriz estrutural, Plano de leitura e Mapa Related Work. Contagens: Acervo, A2:S37; matriz: B5:G20. Cópia preservada em `docs/fontes/`. IDs A01–A36 são identificadores bibliográficos, não coordenadas de células.
+**F3.** Acervo_IC_Set_Cover_1.xlsx. Levantamento identificado como 12/08/2026. Abas Leia-me, Acervo, Por categoria, Matriz estrutural, Plano de leitura e Mapa Related Work. Contagens: Acervo, A2:S37; matriz: B5:G20. Original a recuperar para `docs/bibliografia/fontes/`; não encontrado em 21/10. IDs A01–A36 são identificadores bibliográficos, não coordenadas de células.
 
 **V1.** Vasko et al. (2025). Filling the gap in weighted set covering problem test instances: implications for both researchers and practitioners. Conferência da conclusão e da atribuição em R8. [Artigo no periódico](https://journal2.uad.ac.id/index.php/ijio/article/view/10836).
 

@@ -1,0 +1,169 @@
+% Referências fornecidas pelo pesquisador em 28/10/2026.
+% Chaves, tipos e metadados preservados conforme recebidos, sem validação editorial.
+% Recebimento dos PDFs e conferência de metadados: catalogo.md.
+
+@article{10.1145/3802126,
+author = {Shahbazi, Nima and Esmailpour, Aryan and Sintos, Stavros},
+title = {Weighted Set Multi-Cover on Bounded Universe and Applications in Package Recommendation},
+year = {2026},
+issue_date = {June 2026},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {4},
+number = {3},
+url = {https://doi.org/10.1145/3802126},
+doi = {10.1145/3802126},
+abstract = {The weighted set multi-cover problem is a fundamental generalization of set cover that arises in data-driven applications where one must select a small, low-cost subset from a large collection of candidates under coverage constraints. In data management settings, such problems arise naturally either as expressive database queries or as post-processing steps over query results, for example, when selecting representative or diverse subsets from large relations returned by database queries for decision support, recommendation, fairness-aware data selection, or crowd-sourcing. While the general weighted set multi-cover problem is NP-complete, many practical workloads involve a bounded universe of attributes or items that must be covered, leading to the Weighted Set Multi-Cover with Bounded Universe (WSMC-BU) problem, where the universe size is constant. Despite its relevance in large-scale data processing pipelines, little is known about efficient algorithms for this special case. In this paper, we develop exact and approximation algorithms for WSMC-BU. We first discuss a dynamic programming algorithm that solves WSMC-BU exactly in O(nℓ+1) time, where n is the number of input sets and ℓ=O(1) is the universe size. We then present a 2-approximation algorithm based on linear programming and rounding, running in O(ℒ (n)) time, where ℒ (n) denotes the complexity of solving a linear program with O(n) variables. To further improve efficiency for large datasets, we propose a faster (2+ε)-approximation algorithm with running time O(n log n + ℒ (log W)), where W is the ratio of the total weight to the minimum weight, and ε is an arbitrary constant specified by the user. Our results provide the first practical constant-factor approximation algorithms for WSMC-BU, with approximation guarantees independent of the universe size. Extensive experiments on real and synthetic datasets demonstrate that our methods consistently outperform greedy and standard LP-rounding baselines in both solution quality and runtime, making them suitable for data-intensive selection tasks over large query outputs.},
+journal = {Proc. ACM Manag. Data},
+month = may,
+articleno = {249},
+numpages = {25},
+keywords = {weighted set multi-cover, set cover, bounded universe, lp rounding}
+}
+
+@inbook{inbook,
+author = {Wolsey, Laurence},
+year = {2020},
+month = {09},
+pages = {1-34},
+title = {Integer Programming: 2nd Edition},
+isbn = {9781119606475},
+doi = {10.1002/9781119606475.oth1}
+}
+
+@article{10.1007/978-3-662-04565-7, author = {Vazirani, V. V.}, title = {Approximation Algorithms}, year = {2003}, doi = {10.1007/978-3-662-04565-7} }
+
+@inproceedings{Hochbaum1996ApproximatingCA,
+  title={Approximating covering and packing problems: set cover, vertex cover, independent set, and related problems},
+  author={Dorit S. Hochbaum},
+  year={1996},
+  url={https://api.semanticscholar.org/CorpusID:118757286}
+}
+
+@article{Chvatal1979,
+  author    = {Vasek Chv{\'a}tal},
+  title     = {A Greedy Heuristic for the Set-Covering Problem},
+  journal   = {Mathematics of Operations Research},
+  volume    = {4},
+  number    = {3},
+  pages     = {233--235},
+  year      = {1979},
+  publisher = {INFORMS},
+  doi       = {10.1287/moor.4.3.233}
+}
+
+@Inbook{Karp1972,
+author="Karp, Richard M.",
+editor="Miller, Raymond E.
+and Thatcher, James W.
+and Bohlinger, Jean D.",
+title="Reducibility among Combinatorial Problems",
+bookTitle="Complexity of Computer Computations: Proceedings of a symposium on the Complexity of Computer Computations, held March 20--22, 1972, at the IBM Thomas J. Watson Research Center, Yorktown Heights, New York, and sponsored by the Office of Naval Research, Mathematics Program, IBM World Trade Corporation, and the IBM Research Mathematical Sciences Department",
+year="1972",
+publisher="Springer US",
+address="Boston, MA",
+pages="85--103",
+abstract="A large class of computational problems involve the determination of properties of graphs, digraphs, integers, arrays of integers, finite families of finite sets, boolean formulas and elements of other countable domains. Through simple encodings from such domains into the set of words over a finite alphabet these problems can be converted into language recognition problems, and we can inquire into their computational complexity. It is reasonable to consider such a problem satisfactorily solved when an algorithm for its solution is found which terminates within a number of steps bounded by a polynomial in the length of the input. We show that a large number of classic unsolved problems of covering, matching, packing, routing, assignment and sequencing are equivalent, in the sense that either each of them possesses a polynomial-bounded algorithm or none of them does.",
+isbn="978-1-4684-2001-2",
+doi="10.1007/978-1-4684-2001-2_9",
+url="https://doi.org/10.1007/978-1-4684-2001-2_9"
+}
+
+@article{Vasko2025FillingTG,
+  title={Filling the gap in weighted set covering problem test instances: implications for both researchers and practitioners},
+  author={Francis J. Vasko and Yun Lu and Myung Soon Song and Dominic Rando},
+  journal={International Journal of Industrial Optimization},
+  year={2025},
+  url={https://api.semanticscholar.org/CorpusID:278610126}
+}
+
+@inproceedings{10.1007/978-3-030-58942-4_3,
+author = {Akg{\"u}n, {\"O}zg{\"u}r and Dang, Nguyen and Miguel, Ian and Salamon, Andr{\'a}s Z. and Spracklen, Patrick and Stone, Christopher},
+title = {Discriminating Instance Generation from Abstract Specifications: A Case Study with CP and MIP},
+year = {2020},
+isbn = {978-3-030-58941-7},
+publisher = {Springer-Verlag},
+address = {Berlin, Heidelberg},
+url = {https://doi.org/10.1007/978-3-030-58942-4_3},
+doi = {10.1007/978-3-030-58942-4_3},
+abstract = {We extend automatic instance generation methods to allow cross-paradigm comparisons. We demonstrate that it is possible to completely automate the search for benchmark instances that help to discriminate between solvers. Our system starts from a high level human-provided problem specification, which is translated into a specification for valid instances. We use the automated algorithm configuration tool irace to search for instances, which are translated into inputs for both MIP and CP solvers by means of the Conjure, Savile Row, and MiniZinc tools. These instances are then solved by CPLEX and Chuffed, respectively. We constrain our search for instances by requiring them to exhibit a significant advantage for MIP over CP, or vice versa. Experimental results on four optimisation problem classes demonstrate the effectiveness of our method in identifying instances that highlight differences in performance of the two solvers.},
+booktitle = {Integration of Constraint Programming, Artificial Intelligence, and Operations Research: 17th International Conference, CPAIOR 2020, Vienna, Austria, September 21–24, 2020, Proceedings},
+pages = {41–51},
+numpages = {11},
+keywords = {Instance generation, MIP, Constraint Programming}
+}
+
+@article{DBLP:journals/corr/abs-2007-03488,
+  author       = {Thomas Bartz{-}Beielstein and
+                  Carola Doerr and
+                  Jakob Bossek and
+                  Sowmya Chandrasekaran and
+                  Tome Eftimov and
+                  Andreas Fischbach and
+                  Pascal Kerschke and
+                  Manuel L{\'{o}}pez{-}Ib{\'{a}}{\~{n}}ez and
+                  Katherine M. Malan and
+                  Jason H. Moore and
+                  Boris Naujoks and
+                  Patryk Orzechowski and
+                  Vanessa Volz and
+                  Markus Wagner and
+                  Thomas Weise},
+  title        = {Benchmarking in Optimization: Best Practice and Open Issues},
+  journal      = {CoRR},
+  volume       = {abs/2007.03488},
+  year         = {2020},
+  url          = {https://doi.org/10.48550/arXiv.2007.03488},
+  doi          = {10.48550/ARXIV.2007.03488},
+  eprinttype   = {arXiv},
+  eprint       = {2007.03488},
+  timestamp    = {Fri, 09 Oct 2026 07:42:51 +0200},
+  biburl       = {https://dblp.org/rec/journals/corr/abs-2007-03488.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
+}
+
+@inproceedings{10.1109/CEC.2018.8477887,
+author = {Perez, Aritz and Ceberio, Josu and Lozano, Jose A.},
+title = {Are the Artificially Generated Instances Uniform in Terms of Difficulty?},
+year = {2018},
+publisher = {IEEE Press},
+url = {https://doi.org/10.1109/CEC.2018.8477887},
+doi = {10.1109/CEC.2018.8477887},
+abstract = {In the field of evolutionary computation, it is usual to generate artificial benchmarks of instances that are used as a test-bed to determine the performance of the algorithms at hand. In this context, a recent work on permutation problems analyzed the implications of generating instances uniformly at random (u.a.r.) when building those benchmarks. Particularly, the authors analyzed instances as rankings of the solutions of the search space sorted according to their objective function value. Thus, two instances are considered equivalent when their objective functions induce the same ranking over the search space. Based on the analysis, they suggested that, when some restrictions hold, the probability to create easy rankings is higher than creating difficult ones. In this paper, we continue on that research line by adopting the framework of local search algorithms with the best improvement criterion. Particularly, we empirically analyze, in terms of difficulty, the instances (rankings) created u.a.r. of three popular problems: Linear Ordering Problem, Quadratic Assignment Problem and Flowshop Scheduling Problem. As the neighborhood system is critical for the performance of local search algorithms three different neighborhood systems have been considered: swap, interchange and insert. Conducted experiments reveal that (1) by sampling the parameters uniformly at random we obtain instances with a non-uniform distribution in terms of difficulty, (2) the distribution of the difficulty strongly depends on the pair problem-neighborhood considered, and (3) given a problem, the distribution of the difficulty seems to depend on the smoothness of the landscape induced by the neighborhood and on its size.},
+booktitle = {2018 IEEE Congress on Evolutionary Computation (CEC)},
+pages = {1–8},
+numpages = {8}
+}
+
+@inproceedings{Bowly2017GenerationTF,
+  title={Generation techniques for linear and integer programming instances with controllable properties},
+  author={Simon Bowly and Kate Smith-Miles and Davaatseren Baatar and Hans D. Mittelmann},
+  year={2017},
+  url={https://api.semanticscholar.org/CorpusID:46514540}
+}
+
+@inbook{Shafi_2025,
+   title={Accelerated Discovery of Set Cover Solutions via Graph Neural Networks},
+   ISBN={9783031959769},
+   ISSN={1611-3349},
+   url={http://dx.doi.org/10.1007/978-3-031-95976-9_12},
+   DOI={10.1007/978-3-031-95976-9_12},
+   booktitle={Integration of Constraint Programming, Artificial Intelligence, and Operations Research},
+   publisher={Springer Nature Switzerland},
+   author={Shafi, Zohair and Miller, Benjamin A. and Eliassi-Rad, Tina and Caceres, Rajmonda S.},
+   year={2025},
+   pages={191–208} }
+
+@article{CONTARDO202125,
+title = {An exact algorithm for a class of geometric set-cover problems},
+journal = {Discrete Applied Mathematics},
+volume = {300},
+pages = {25-35},
+year = {2021},
+issn = {0166-218X},
+doi = {https://doi.org/10.1016/j.dam.2021.05.005},
+url = {https://www.sciencedirect.com/science/article/pii/S0166218X21001864},
+author = {Claudio Contardo and Alain Hertz},
+keywords = {Geometric set-cover, Laguerre–Voronoi diagram, Exact algorithm},
+abstract = {Given a set R of m disjoint finite regions in the 2-dimensional plane, all regions having polygonal boundaries, and given a set D of n discs with fixed centers and radii, we consider the problem of finding a minimum cardinality subset D∗⊆D such that every point in R is covered by at least one disc in D∗. We show that this problem can be solved by using an iterative procedure that alternates between the solution of a traditional set-cover problem and the construction of the Laguerre–Voronoi diagram of a circle set. Computer experiments demonstrate the effectiveness of the proposed algorithm, particularly when the number |D∗| of discs necessary to cover R is low.}
+}
