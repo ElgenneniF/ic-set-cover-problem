@@ -1,6 +1,6 @@
 # Catálogo de recebimento das referências
 
-Atualizado em 28/10/2026. Há 13 entradas no [BibTeX recebido](referencias.bib) e 12 PDFs presentes em [fontes/pdfs/](fontes/pdfs/). O arquivo de Perez, Ceberio e Lozano (2018) não foi localizado. Os PDFs têm identificação inicial ou associação provisória, conforme a tabela; nenhum fichamento individual foi concluído.
+Atualizado em 15/12/2026. Há 13 entradas originais + 5 entradas reconciliadas/metodológicas no [BibTeX](referencias.bib) e 12 PDFs presentes em [fontes/pdfs/](fontes/pdfs/). **5 fichamentos centrais concluídos** em `fichamentos/` (`vasko-2025.md`, `bowly-2020.md`, `akgun-2020.md`, `chvatal-1979.md`, `bartz-beielstein-2020.md`) e matriz consolidada em [matriz-literatura.md](matriz-literatura.md). O arquivo de Perez, Ceberio e Lozano (2018) não foi localizado localmente (resumo verificado externamente).
 
 O [inventário de PDFs](inventario-pdfs.json) registra nomes originais, tamanho, número de páginas e SHA-256. A data indica quando os arquivos foram observados; a data efetiva de recebimento e a origem de obtenção não foram informadas. Os arquivos e o BibTeX original foram preservados.
 

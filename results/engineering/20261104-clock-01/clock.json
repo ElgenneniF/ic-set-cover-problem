@@ -1,0 +1,60 @@
+{
+  "purpose": "clock_probe_artificial_delay_not_performance",
+  "samples": [
+    {
+      "external_s": 0.0011329999997542473,
+      "internal_s": 0.0
+    },
+    {
+      "external_s": 0.10159010000006674,
+      "internal_s": 0.0
+    },
+    {
+      "external_s": 0.20220189999963623,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 0.30235590000029333,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 0.40312730000005104,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 0.5036975000002712,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 0.6042410000000018,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 0.7047660999996879,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 0.8049309999996694,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 0.9052932000004148,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 1.0054533000002266,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 1.1061472000001231,
+      "internal_s": 1.0
+    },
+    {
+      "external_s": 1.2066873000003397,
+      "internal_s": 2.0
+    }
+  ],
+  "solve_wall_s": 1.308120499999859,
+  "solve_internal_s": 2.0,
+  "native_status": "optimal"
+}

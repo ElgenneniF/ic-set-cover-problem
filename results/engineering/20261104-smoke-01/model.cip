@@ -1,0 +1,23 @@
+STATISTICS
+  Problem name     : scp-engineering
+  Variables        : 8 (8 binary, 0 integer, 0 implicit integer, 0 continuous)
+  Constraints      : 0 initial, 6 maximal
+OBJECTIVE
+  Sense            : minimize
+VARIABLES
+  [binary] <x_0>: obj=1, original bounds=[0,1]
+  [binary] <x_1>: obj=1, original bounds=[0,1]
+  [binary] <x_2>: obj=1, original bounds=[0,1]
+  [binary] <x_3>: obj=1, original bounds=[0,1]
+  [binary] <x_4>: obj=1, original bounds=[0,1]
+  [binary] <x_5>: obj=1, original bounds=[0,1]
+  [binary] <x_6>: obj=1, original bounds=[0,1]
+  [binary] <x_7>: obj=1, original bounds=[0,1]
+CONSTRAINTS
+  [linear] <cover_0>: <x_0>[B] +<x_1>[B] +<x_2>[B] +<x_4>[B] +<x_6>[B] +<x_7>[B] >= 1;
+  [linear] <cover_1>: <x_0>[B] +<x_1>[B] +<x_3>[B] +<x_5>[B] >= 1;
+  [linear] <cover_2>: <x_2>[B] +<x_3>[B] +<x_5>[B] +<x_6>[B] >= 1;
+  [linear] <cover_3>: <x_0>[B] +<x_1>[B] +<x_2>[B] +<x_6>[B] >= 1;
+  [linear] <cover_4>: <x_4>[B] +<x_7>[B] >= 1;
+  [linear] <cover_5>: <x_3>[B] +<x_4>[B] +<x_5>[B] +<x_7>[B] >= 1;
+END

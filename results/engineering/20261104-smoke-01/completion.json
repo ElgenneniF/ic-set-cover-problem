@@ -1,0 +1,34 @@
+{
+  "attempt_id": "12e8702b-d249-48bd-8f86-1078dd78bbc0",
+  "sha256_files": {
+    "attempt.json": "12ee83bda488586f34de6a6aa47fa970f66f1ad9e0b19f6d37f33a6c39e6215c",
+    "effective.set": "6a51d8e7265d31253c6429824caea29625f3676a789f9281a975d430e41af901",
+    "environment.json": "9fbb4e6200850aec5daf5d60412cde17488cf867b491507ae0f5c9ddba8bc370",
+    "events.jsonl": "a46f04f157ca1c4809b1c054c4cb0fa9a46d85eb9d70cd3ac5ab9a6d99ece3ba",
+    "instance.json": "93a649e7968a2f4fc987c610b5a9ef2dd496c622a075e66e808436bcc6d179e4",
+    "model.cip": "8ccc7371af47bf8ade4e27d1c1f458d3e2fe8490849c4c90ea85f27396fd271e",
+    "reference.json": "18b9912f018cdf79bcc98760e15cee1dbc2064eacaa3d204accd0f355bf22ac7",
+    "result.json": "69a9494e819064a00e409476c8cd44aa125338c92c6729836c0d0b61fc0385cb",
+    "solver.log": "b495648e6d5ed93a357026fa69111aab81408bccb3c3e07a7bb45acf5933da6b",
+    "source.json": "ccc295feedaf7f69bbd8baf5409ebab2e866d67557c1af17f1fe6be7903f983a",
+    "statistics.txt": "b98982ed971207ca88aa97f44d21ed7e3075bb7fe2a1e5ef816d610fe8b023b2",
+    "source\\requirements.txt": "8aea3987436e26d1327fc73dea318fcfff9a54dab241d9ba1c71229239a9a616",
+    "source\\tests\\test_generator.py": "002289145101b30d998c1053a6462360509006706c05428344e3876bb1c8ceee",
+    "source\\src\\setcover\\factorial.py": "b3d08807dbf91b9b59933a2cef85c74d673d6ff8721b570a1b646612fa1a3b54",
+    "source\\src\\setcover\\generator.py": "491890f277f4794b09974c3f97cc695f52db59b5e89def9b10f834eaa54305eb",
+    "source\\src\\setcover\\runner.py": "70bf736715358e98808085575e650c36130a01210f9f9b6c2fd9dc72059090b6",
+    "source\\src\\setcover\\solution.py": "530590a6170fc1cdcb17b6865d16f5175d71a492c0666302c9694d0364330426",
+    "source\\src\\setcover\\solver.py": "dec47550ccfb911a60164d517a4dd8bb22d104604576e5ad3a96e4b47a8208a3",
+    "source\\src\\setcover\\__init__.py": "e137059bf6e476ebc88ae1f2f49d636ce06994663283f2ccd589125b6256945b",
+    "source\\src\\setcover\\__main__.py": "1c152baa00319d27da93cbd186731e26f80a7c2c3da7e4aaef7281e2acf1d111",
+    "source\\experiments\\configs\\demo.json": "09c10ab1628e4d266cbf579a32d379afa36aeb8c22c099b24cf3a1b157cf244b",
+    "source\\experiments\\configs\\engineering-v03.json": "42ea5cec63b62f8f534fdeb7a7ae8b60db2c2bc85d5a30217bfba494a329d0fe",
+    "source\\docs\\pesquisa\\desenho-experimental.md": "8ac80b47ce6e8b2605c0a4392a7c950f7a42c2357b4bd1c54795008f8e6407b2"
+  },
+  "result_write_s": 0.002559300000029907,
+  "total_wall_s_before_completion_write": 4.9040414000000965,
+  "completion_write_s": {
+    "value": null,
+    "missing_reason": "self_measurement_not_possible"
+  }
+}

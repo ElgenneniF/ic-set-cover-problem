@@ -1,0 +1,17 @@
+# Fichamento — Akgün et al. (2020): Discriminating Instance Generation from Abstract Specifications
+
+Estado: **validado (leitura integral)** | Responsável: Felipe / Apoio IA | Data: 15/12/2026
+
+- **Referência completa, DOI/URL e versão:** Akgün, Ö., Dang, N., Miguel, I., Salamon, A. Z., Spracklen, P., & Stone, C. (2020). *Discriminating Instance Generation from Abstract Specifications: A Case Study with CP and MIP*. CPAIOR 2020, LNCS, pp. 41–51. DOI: `10.1007/978-3-030-58942-4_3`.
+- **Arquivo original e SHA-256:** [Akg_n_2020_Discriminating_instance_recognition_CPAIOR_AAM (1).pdf](../fontes/pdfs/Akg_n_2020_Discriminating_instance_recognition_CPAIOR_AAM%20%281%29.pdf) · `db6d48ac0eb500d883048bc27a8bb2a980cf35f55cb0ef385595886e24fd453a` (manuscrito AAM de 11 pp.).
+- **Pergunta e contribuição:** Como gerar automaticamente instâncias *graduadas* (nem triviais, nem timeout) e *discriminantes* que evidenciem vantagens de um paradigma sobre outro (CP vs MIP) a partir de uma especificação abstrata? (pp. 1–2).
+- **Modelo, método e backend:** Especificação em `Essence`, traduzida por `Conjure` e `Savile Row` para o solver CP **Chuffed 0.10.3** e via **MiniZinc** para o solver MIP **CPLEX 12.9**. O gerador é buscado automaticamente com **irace** (5.000 avaliações, 48 h, 30 cores, p. 5) usando `minion` para instanciar configurações válidas (Seção 4.2, pp. 4–5).
+- **Instâncias e procedência:** Quatro classes da `CSPlib`/literatura: *Transshipment* (TP), *Progressive Party* (PPP, CSPlib 013), *Warehouse Location* (WLP, CSPlib 034) e *Capacitated Vehicle Routing* (CVRP) (Seção 4.1, p. 4).
+- **Propriedades controladas:** Parâmetros de entrada do gerador definidos na especificação `where` da linguagem `Essence`, otimizados por `irace` para maximizar a razão de tempo entre solver base e favorecido (p. 5).
+- **Propriedades apenas medidas:** 95 *features* de FlatZinc extraídas com `fzn2feat` (`mzn2feat`), analisadas via *Balanced Random Forest* (200 árvores, 5-fold CV) usando *Mean Decrease Impurity* (MDI) (Seção 6, pp. 6–8).
+- **Métricas, protocolo e tratamento de falhas:** Tempo de resolução (média de 3 execuções por instância), limites diferenciados (favorecido: 5 min; base: 10 s a 25 min), memória 7 GB e função de pontuação penalizada para *unsat*/timeout de tradução (Seção 4.2–4.3, pp. 4–5).
+- **Resultados relevantes:** Encontrou instâncias discriminantes nos dois sentidos para PPP e CVRP, enquanto CPLEX dominou totalmente TP e WLP nas instâncias médias/difíceis (Tabela 1, Fig. 1, pp. 6–7). Em PPP, `v_cv_domdeg_vars` (CV da razão domínio/grau) foi a *feature* mais discriminante (Fig. 2, p. 8).
+- **O que o artigo NÃO faz (Lacuna para a IC):** Não estuda o *Set Cover Problem*, não realiza desenho fatorial ortogonal de propriedades estruturais (usa busca evolutiva `irace` orientada à razão entre solvers), e não separa tempo até boa solução primal de tempo de prova de otimalidade.
+- **Relação com H1/H2 e decisão concreta para a IC (`D-021`, `D-023`):** Serve de referência metodológica para comparar dois paradigmas (**SCIP MIP** vs **OR-Tools CP-SAT**) usando métricas agnósticas de tempo e qualidade, porém com modelos diretos em Python (sem MiniZinc/Conjure) e sobre desenho fatorial controlado.
+- **Divergências em relação ao acervo anterior:** Versão local é manuscrito AAM (11 pp.); ao citar paginação editorial do livro, usar `41–51`.
+- **Pendências:** Nenhuma para o núcleo atual.

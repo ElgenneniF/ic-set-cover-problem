@@ -1,5 +1,25 @@
 # Lista de tarefas da pesquisa
 
+## Adendo técnico vigente — 04/11/2026
+
+Evidências: [relatório](verificacao-engenharia-v03.md), [suíte final](../../results/engineering/20261104-tests-final/execution.json) e exemplo completo. Esta tabela atualiza os itens homônimos da lista histórica abaixo, sem atribuir horas humanas à execução automatizada.
+
+| IDs | Estado atual e critério atendido/pendente |
+| --- | --- |
+| T04.04–T04.06 | **Concluídos no escopo técnico v0.3 provisório**: gerador separado, invariantes/extremos/rejeições, IDs por conteúdo, seed e tentativas |
+| T05.01–T05.03 | **Concluídos no escopo técnico**: modelo, verificador e seis comparações com enumeração |
+| T05.04 | **Parcial**: esquema/eventos/métricas implementados; decisão da escala temporal pendente |
+| T05.05 | **Verificado para estados internos/controlados**; tratamento externo pendente |
+| T05.06 | **Parcial**: diretórios exclusivos e repetição vinculada testados; morte abrupta/watchdog/política de campanha pendentes |
+| T05.07 | **Exemplo técnico concluído; aceite para piloto pendente** por relógio/recursos/revisão |
+| T03.09 | **Parcial**: ambiente novo instalado; cópia/restauração externa pendentes |
+| T03.08 / T04.07 / T06–T09 | **Pendentes**: orientação, custos nos tamanhos candidatos e etapas científicas |
+
+- [x] **T05.09 — engenharia** Preparar síntese e exemplo auditável, publicar testes/limitações. Não equivale ao aceite científico de ART-13.
+- [ ] **T05.10 — P1** Revisar escala temporal; testar watchdog/RSS/encerramento externo e preparar matriz/manifesto do piloto.
+
+Próxima ação humana: sessão de até 2 h para ler a síntese e reproduzir o exemplo; discutir escala temporal/recorte com a orientação. Horas reais de Felipe: **não informadas**, sem preenchimento retroativo.
+
 Versão 1.0 | 28/10/2026 | 4h semanais de Felipe | [Plano e calendário](plano-execucao.md) | [Entregas e aceitação](artefatos.md)
 
 ## Regras da lista

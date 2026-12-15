@@ -1,0 +1,575 @@
+test_boundary_full_support (test_factorial.FactorialTests.test_boundary_full_support) ... ok
+test_duplicate_draws_and_attempt_limit (test_factorial.FactorialTests.test_duplicate_draws_and_attempt_limit) ... ok
+test_exact_factors_across_small_cells (test_factorial.FactorialTests.test_exact_factors_across_small_cells) ... ok
+test_hand_calculated_all_pairs_of_three_rows (test_factorial.FactorialTests.test_hand_calculated_all_pairs_of_three_rows) ... ok
+test_infeasible_and_invalid_configs (test_factorial.FactorialTests.test_infeasible_and_invalid_configs) ... ok
+test_seed_derivation_stable_and_separate (test_factorial.FactorialTests.test_seed_derivation_stable_and_separate) ... ok
+test_seed_roundtrip (test_factorial.FactorialTests.test_seed_roundtrip) ... ok
+test_semantics_even_with_new_hash (test_factorial.FactorialTests.test_semantics_even_with_new_hash) ... ok
+test_whole_attempt_rejected_for_missing_rows (test_factorial.FactorialTests.test_whole_attempt_rejected_for_missing_rows) ... ok
+test_cli_preserves_existing_output (test_generator.GeneratorTests.test_cli_preserves_existing_output) ... ok
+test_coverage_and_density_across_seeds_and_boundaries (test_generator.GeneratorTests.test_coverage_and_density_across_seeds_and_boundaries) ... ok
+test_descriptors_against_hand_computed_example (test_generator.GeneratorTests.test_descriptors_against_hand_computed_example) ... ok
+test_different_seeds_change_instance (test_generator.GeneratorTests.test_different_seeds_change_instance) ... ok
+test_duplicates_distinguish_costs_and_empty_pairs (test_generator.GeneratorTests.test_duplicates_distinguish_costs_and_empty_pairs) ... ok
+test_hash_detects_tampering (test_generator.GeneratorTests.test_hash_detects_tampering) ... ok
+test_invalid_configurations (test_generator.GeneratorTests.test_invalid_configurations) ... ok
+test_same_seed_and_json_roundtrip (test_generator.GeneratorTests.test_same_seed_and_json_roundtrip) ... ok
+test_semantic_validation_even_with_recomputed_hash (test_generator.GeneratorTests.test_semantic_validation_even_with_recomputed_hash) ... ok
+test_infeasible_and_enumeration_guard (test_solution.SolutionTests.test_infeasible_and_enumeration_guard) ... ok
+test_lexicographic_then_index_tie (test_solution.SolutionTests.test_lexicographic_then_index_tie) ... ok
+test_multiple_optima_with_duplicates (test_solution.SolutionTests.test_multiple_optima_with_duplicates) ... ok
+test_reject_bad_values_coverage_cost (test_solution.SolutionTests.test_reject_bad_values_coverage_cost) ... ok
+test_callback_failure_is_not_timeout (test_solver.SolverTests.test_callback_failure_is_not_timeout) ... SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 2.000000e+00
+presolving:
+presolving (0 rounds: 0 fast, 0 medium, 0 exhaustive):
+ 0 deleted vars, 0 deleted constraints, 0 added constraints, 0 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolving was interrupted.
+Presolving Time: 0.00
+
+SCIP Status        : solving was interrupted [user interrupt]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +2.00000000000000e+00 (1 solutions)
+ok
+test_failures_are_saved_and_retry_is_linked (test_solver.SolverTests.test_failures_are_saved_and_retry_is_linked) ... SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 8.000000e+00
+presolving:
+(round 1, exhaustive) 0 del vars, 2 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 1 clqs, 0 implints
+(round 2, fast)       1 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 3, fast)       2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 4, exhaustive) 2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 5, exhaustive) 5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 6, fast)       5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) symmetry computation finished: 2 generators found (max: 1500, log10 of symmetry group size: 0.78) (symcode time: 0.00)
+dynamic symmetry handling statistics:
+   orbitopal reduction:       no components
+   orbital reduction:         no components
+   lexicographic reduction:   no permutations
+handled 1 out of 1 symmetry components
+(round 7, exhaustive) 5 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 5 clqs, 0 implints
+(round 8, medium)     7 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+presolving (9 rounds: 9 fast, 6 medium, 5 exhaustive):
+ 7 deleted vars, 8 deleted constraints, 2 added constraints, 0 tightened bounds, 0 added holes, 2 changed sides, 6 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 1 variables (1 bin, 0 int, 0 cont) and 0 constraints
+transformed objective value is always integral (scale: 1)
+Presolving Time: 0.00
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+t 0.0s|     1 |     0 |     0 |     - | trivial|   0 |   1 |   0 |   0 |   0 |  0 |   0 |   0 | 3.000000e+00 | 3.000000e+00 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 1
+Primal Bound       : +3.00000000000000e+00 (2 solutions)
+Dual Bound         : +3.00000000000000e+00
+Gap                : 0.00 %
+SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 8.000000e+00
+presolving:
+(round 1, exhaustive) 0 del vars, 2 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 1 clqs, 0 implints
+(round 2, fast)       1 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 3, fast)       2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 4, exhaustive) 2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 5, exhaustive) 5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 6, fast)       5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) symmetry computation finished: 2 generators found (max: 1500, log10 of symmetry group size: 0.78) (symcode time: 0.00)
+dynamic symmetry handling statistics:
+   orbitopal reduction:       no components
+   orbital reduction:         no components
+   lexicographic reduction:   no permutations
+handled 1 out of 1 symmetry components
+(round 7, exhaustive) 5 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 5 clqs, 0 implints
+(round 8, medium)     7 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+presolving (9 rounds: 9 fast, 6 medium, 5 exhaustive):
+ 7 deleted vars, 8 deleted constraints, 2 added constraints, 0 tightened bounds, 0 added holes, 2 changed sides, 6 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 1 variables (1 bin, 0 int, 0 cont) and 0 constraints
+transformed objective value is always integral (scale: 1)
+Presolving Time: 0.00
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+t 0.0s|     1 |     0 |     0 |     - | trivial|   0 |   1 |   0 |   0 |   0 |  0 |   0 |   0 | 3.000000e+00 | 3.000000e+00 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 1
+Primal Bound       : +3.00000000000000e+00 (2 solutions)
+Dual Bound         : +3.00000000000000e+00
+Gap                : 0.00 %
+SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 8.000000e+00
+presolving:
+(round 1, exhaustive) 0 del vars, 2 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 1 clqs, 0 implints
+(round 2, fast)       1 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 3, fast)       2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 4, exhaustive) 2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 5, exhaustive) 5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 6, fast)       5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) symmetry computation finished: 2 generators found (max: 1500, log10 of symmetry group size: 0.78) (symcode time: 0.00)
+dynamic symmetry handling statistics:
+   orbitopal reduction:       no components
+   orbital reduction:         no components
+   lexicographic reduction:   no permutations
+handled 1 out of 1 symmetry components
+(round 7, exhaustive) 5 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 5 clqs, 0 implints
+(round 8, medium)     7 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+presolving (9 rounds: 9 fast, 6 medium, 5 exhaustive):
+ 7 deleted vars, 8 deleted constraints, 2 added constraints, 0 tightened bounds, 0 added holes, 2 changed sides, 6 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 1 variables (1 bin, 0 int, 0 cont) and 0 constraints
+transformed objective value is always integral (scale: 1)
+Presolving Time: 0.00
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+t 0.0s|     1 |     0 |     0 |     - | trivial|   0 |   1 |   0 |   0 |   0 |  0 |   0 |   0 | 3.000000e+00 | 3.000000e+00 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 1
+Primal Bound       : +3.00000000000000e+00 (2 solutions)
+Dual Bound         : +3.00000000000000e+00
+Gap                : 0.00 %
+ok
+test_generation_failure_persisted_without_solver (test_solver.SolverTests.test_generation_failure_persisted_without_solver) ... ok
+test_objective_against_enumeration (test_solver.SolverTests.test_objective_against_enumeration) ... SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 1.000000e+00
+presolving:
+presolving (1 rounds: 1 fast, 0 medium, 0 exhaustive):
+ 1 deleted vars, 0 deleted constraints, 0 added constraints, 1 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolving solved problem
+Presolving Time: 0.00
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +1.00000000000000e+00 (1 solutions)
+Dual Bound         : +1.00000000000000e+00
+Gap                : 0.00 %
+SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 3.000000e+00
+presolving:
+(round 1, fast)       2 del vars, 2 del conss, 0 add conss, 1 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+presolving (2 rounds: 2 fast, 1 medium, 1 exhaustive):
+ 3 deleted vars, 2 deleted constraints, 0 added constraints, 1 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+transformed 1/2 original solutions to the transformed problem space
+presolving solved problem
+Presolving Time: 0.00
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +2.00000000000000e+00 (2 solutions)
+Dual Bound         : +2.00000000000000e+00
+Gap                : 0.00 %
+SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 3.000000e+00
+presolving:
+(round 1, exhaustive) 0 del vars, 0 del conss, 0 add conss, 0 chg bounds, 0 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) symmetry computation finished: 2 generators found (max: 1500, log10 of symmetry group size: 0.78) (symcode time: 0.00)
+dynamic symmetry handling statistics:
+   orbitopal reduction:       no components
+   orbital reduction:         no components
+   lexicographic reduction:   no permutations
+handled 1 out of 1 symmetry components
+(round 2, exhaustive) 0 del vars, 0 del conss, 2 add conss, 0 chg bounds, 0 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 5 clqs, 0 implints
+(round 3, medium)     2 del vars, 0 del conss, 2 add conss, 0 chg bounds, 0 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+presolving (4 rounds: 4 fast, 4 medium, 3 exhaustive):
+ 3 deleted vars, 5 deleted constraints, 2 added constraints, 1 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+transformed 1/2 original solutions to the transformed problem space
+presolving solved problem
+Presolving Time: 0.00
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +2.00000000000000e+00 (2 solutions)
+Dual Bound         : +2.00000000000000e+00
+Gap                : 0.00 %
+SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+presolving:
+presolving (1 rounds: 1 fast, 0 medium, 0 exhaustive):
+ 2 deleted vars, 0 deleted constraints, 0 added constraints, 0 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolving detected infeasibility
+Presolving Time: 0.00
+
+SCIP Status        : problem is solved [infeasible]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+Dual Bound         : +1.00000000000000e+20
+Gap                : 0.00 %
+SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 8.000000e+00
+presolving:
+(round 1, exhaustive) 0 del vars, 1 del conss, 0 add conss, 0 chg bounds, 1 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 2 clqs, 0 implints
+(round 2, exhaustive) 0 del vars, 1 del conss, 0 add conss, 0 chg bounds, 1 chg sides, 0 chg coeffs, 5 upgd conss, 0 impls, 2 clqs, 0 implints
+(round 3, exhaustive) 2 del vars, 1 del conss, 0 add conss, 0 chg bounds, 1 chg sides, 0 chg coeffs, 5 upgd conss, 0 impls, 2 clqs, 0 implints
+(round 4, fast)       2 del vars, 1 del conss, 0 add conss, 0 chg bounds, 1 chg sides, 4 chg coeffs, 5 upgd conss, 0 impls, 3 clqs, 0 implints
+(round 5, exhaustive) 3 del vars, 1 del conss, 0 add conss, 0 chg bounds, 1 chg sides, 4 chg coeffs, 5 upgd conss, 0 impls, 3 clqs, 0 implints
+(round 6, fast)       3 del vars, 1 del conss, 0 add conss, 0 chg bounds, 1 chg sides, 6 chg coeffs, 5 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) symmetry computation finished: 1 generators found (max: 1500, log10 of symmetry group size: 0.30) (symcode time: 0.00)
+dynamic symmetry handling statistics:
+   orbitopal reduction:       no components
+   orbital reduction:         no components
+   lexicographic reduction:   no permutations
+handled 1 out of 1 symmetry components
+(round 7, exhaustive) 3 del vars, 1 del conss, 1 add conss, 0 chg bounds, 1 chg sides, 6 chg coeffs, 5 upgd conss, 0 impls, 4 clqs, 0 implints
+(round 8, medium)     4 del vars, 1 del conss, 1 add conss, 0 chg bounds, 1 chg sides, 6 chg coeffs, 5 upgd conss, 0 impls, 2 clqs, 0 implints
+(round 9, fast)       5 del vars, 4 del conss, 1 add conss, 0 chg bounds, 1 chg sides, 6 chg coeffs, 5 upgd conss, 0 impls, 2 clqs, 0 implints
+(round 10, fast)       5 del vars, 4 del conss, 1 add conss, 0 chg bounds, 1 chg sides, 7 chg coeffs, 5 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+presolving (11 rounds: 11 fast, 7 medium, 6 exhaustive):
+ 5 deleted vars, 4 deleted constraints, 1 added constraints, 0 tightened bounds, 0 added holes, 1 changed sides, 7 changed coefficients
+ 0 implications, 3 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 3 variables (3 bin, 0 int, 0 cont) and 3 constraints
+      1 constraints of type <setppc>
+      2 constraints of type <logicor>
+transformed objective value is always integral (scale: 1)
+Presolving Time: 0.00
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+t 0.0s|     1 |     0 |     0 |     - | trivial|   0 |   3 |   3 |   0 |   0 |  0 |   0 |   0 | 1.000000e+00 | 4.000000e+00 | 300.00%| unknown
+p 0.0s|     1 |     0 |     0 |     - |  clique|   0 |   3 |   3 |   3 |   0 |  0 |   0 |   0 | 1.000000e+00 | 3.000000e+00 | 200.00%| unknown
+  0.0s|     1 |     0 |     0 |     - |   950k |   0 |   3 |   1 |   3 |   0 |  0 |   0 |   0 | 3.000000e+00 | 3.000000e+00 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 1
+Primal Bound       : +3.00000000000000e+00 (3 solutions)
+Dual Bound         : +3.00000000000000e+00
+Gap                : 0.00 %
+SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 8.000000e+00
+presolving:
+(round 1, exhaustive) 0 del vars, 2 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 1 clqs, 0 implints
+(round 2, fast)       1 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 3, fast)       2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 4, exhaustive) 2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 5, exhaustive) 5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 6, fast)       5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) symmetry computation finished: 2 generators found (max: 1500, log10 of symmetry group size: 0.78) (symcode time: 0.00)
+dynamic symmetry handling statistics:
+   orbitopal reduction:       no components
+   orbital reduction:         no components
+   lexicographic reduction:   no permutations
+handled 1 out of 1 symmetry components
+(round 7, exhaustive) 5 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 5 clqs, 0 implints
+(round 8, medium)     7 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+presolving (9 rounds: 9 fast, 6 medium, 5 exhaustive):
+ 7 deleted vars, 8 deleted constraints, 2 added constraints, 0 tightened bounds, 0 added holes, 2 changed sides, 6 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 1 variables (1 bin, 0 int, 0 cont) and 0 constraints
+transformed objective value is always integral (scale: 1)
+Presolving Time: 0.00
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+t 0.0s|     1 |     0 |     0 |     - | trivial|   0 |   1 |   0 |   0 |   0 |  0 |   0 |   0 | 3.000000e+00 | 3.000000e+00 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 1
+Primal Bound       : +3.00000000000000e+00 (2 solutions)
+Dual Bound         : +3.00000000000000e+00
+Gap                : 0.00 %
+ok
+test_presolve_and_search_events_and_clocks (test_solver.SolverTests.test_presolve_and_search_events_and_clocks) ... SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 8.000000e+00
+presolving:
+(round 1, exhaustive) 0 del vars, 2 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 1 clqs, 0 implints
+(round 2, fast)       1 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 3, fast)       2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 4, exhaustive) 2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 5, exhaustive) 5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 6, fast)       5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) symmetry computation finished: 2 generators found (max: 1500, log10 of symmetry group size: 0.78) (symcode time: 0.00)
+dynamic symmetry handling statistics:
+   orbitopal reduction:       no components
+   orbital reduction:         no components
+   lexicographic reduction:   no permutations
+handled 1 out of 1 symmetry components
+(round 7, exhaustive) 5 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 5 clqs, 0 implints
+(round 8, medium)     7 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+presolving (9 rounds: 9 fast, 6 medium, 5 exhaustive):
+ 7 deleted vars, 8 deleted constraints, 2 added constraints, 0 tightened bounds, 0 added holes, 2 changed sides, 6 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 1 variables (1 bin, 0 int, 0 cont) and 0 constraints
+transformed objective value is always integral (scale: 1)
+Presolving Time: 0.00
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+t 0.0s|     1 |     0 |     0 |     - | trivial|   0 |   1 |   0 |   0 |   0 |  0 |   0 |   0 | 3.000000e+00 | 3.000000e+00 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 1
+Primal Bound       : +3.00000000000000e+00 (2 solutions)
+Dual Bound         : +3.00000000000000e+00
+Gap                : 0.00 %
+ok
+test_real_internal_memory_limit (test_solver.SolverTests.test_real_internal_memory_limit) ... SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+presolving:
+presolving (0 rounds: 0 fast, 0 medium, 0 exhaustive):
+ 0 deleted vars, 0 deleted constraints, 0 added constraints, 0 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolving was interrupted.
+Presolving Time: 0.00
+
+SCIP Status        : solving was interrupted [memory limit reached]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+ok
+test_real_interrupt_and_timeout_with_incumbent (test_solver.SolverTests.test_real_interrupt_and_timeout_with_incumbent) ... SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 3.000000e+00
+presolving:
+presolving (0 rounds: 0 fast, 0 medium, 0 exhaustive):
+ 0 deleted vars, 0 deleted constraints, 0 added constraints, 0 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolving was interrupted.
+Presolving Time: 0.00
+
+SCIP Status        : solving was interrupted [user interrupt]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +3.00000000000000e+00 (1 solutions)
+SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 3.000000e+00
+presolving:
+presolving (0 rounds: 0 fast, 0 medium, 0 exhaustive):
+ 0 deleted vars, 0 deleted constraints, 0 added constraints, 0 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolving was interrupted.
+Presolving Time: 0.00
+
+SCIP Status        : solving was interrupted [time limit reached]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +3.00000000000000e+00 (1 solutions)
+ok
+test_runner_hashes_and_no_overwrite (test_solver.SolverTests.test_runner_hashes_and_no_overwrite) ... SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 8.000000e+00
+presolving:
+(round 1, exhaustive) 0 del vars, 2 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 1 clqs, 0 implints
+(round 2, fast)       1 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 3, fast)       2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 4, exhaustive) 2 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 5, exhaustive) 5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 0 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 6, fast)       5 del vars, 3 del conss, 0 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 3 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) symmetry computation finished: 2 generators found (max: 1500, log10 of symmetry group size: 0.78) (symcode time: 0.00)
+dynamic symmetry handling statistics:
+   orbitopal reduction:       no components
+   orbital reduction:         no components
+   lexicographic reduction:   no permutations
+handled 1 out of 1 symmetry components
+(round 7, exhaustive) 5 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 5 clqs, 0 implints
+(round 8, medium)     7 del vars, 3 del conss, 2 add conss, 0 chg bounds, 2 chg sides, 6 chg coeffs, 3 upgd conss, 0 impls, 0 clqs, 0 implints
+   (0.0s) probing cycle finished: starting next cycle
+presolving (9 rounds: 9 fast, 6 medium, 5 exhaustive):
+ 7 deleted vars, 8 deleted constraints, 2 added constraints, 0 tightened bounds, 0 added holes, 2 changed sides, 6 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 1 variables (1 bin, 0 int, 0 cont) and 0 constraints
+transformed objective value is always integral (scale: 1)
+Presolving Time: 0.00
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+t 0.0s|     1 |     0 |     0 |     - | trivial|   0 |   1 |   0 |   0 |   0 |  0 |   0 |   0 | 3.000000e+00 | 3.000000e+00 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.00
+Solving Nodes      : 1
+Primal Bound       : +3.00000000000000e+00 (2 solutions)
+Dual Bound         : +3.00000000000000e+00
+Gap                : 0.00 %
+ok
+test_status_mapping_does_not_turn_failures_into_timeout (test_solver.SolverTests.test_status_mapping_does_not_turn_failures_into_timeout) ... ok
+test_timeout_without_solution_real_solver (test_solver.SolverTests.test_timeout_without_solution_real_solver) ... SCIP version 10.0.2 [precision: 8 byte] [memory: block] [mode: optimized] [LP solver: SoPlex 8.0.2] [GitHash: NoGitInfo]
+Copyright (c) 2002-2026 Zuse Institute Berlin (ZIB)
+External libraries: 
+  SoPlex 8.0.2         Linear programming solver developed at Zuse Institute Berlin (soplex.zib.de) [GitHash: NoGitInf]
+  CppAD 20180000.0     Algorithmic Differentiation of C++ algorithms developed by B. Bell (github.com/coin-or/CppAD)
+  TinyCThread 1.2      small portable implementation of the C11 threads API (tinycthread.github.io)
+  AMPL/MP 4.0.4        AMPL .nl file reader library (github.com/ampl/mp)
+  Nauty 2.8.8          Computing Graph Automorphism Groups by Brendan D. McKay (users.cecs.anu.edu.au/~bdm/nauty)
+  sassy 2.1            Symmetry preprocessor by Markus Anders (github.com/markusa4/sassy)
+  Ipopt 3.14.19        Interior Point Optimizer developed by A. Waechter et.al. (github.com/coin-or/Ipopt)
+presolving:
+presolving (0 rounds: 0 fast, 0 medium, 0 exhaustive):
+ 0 deleted vars, 0 deleted constraints, 0 added constraints, 0 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolving was interrupted.
+Presolving Time: 0.00
+
+SCIP Status        : solving was interrupted [time limit reached]
+Solving Time (sec) : 0.00
+Solving Nodes      : 0
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 16.109s
+
+OK

@@ -1,0 +1,185 @@
+{
+  "schema_version": 2,
+  "generator_version": "0.3.0",
+  "config": {
+    "m": 6,
+    "n": 8,
+    "k": 3,
+    "rho": 0.5,
+    "seed": 20261104
+  },
+  "rng": "random.Random/MT19937",
+  "limits": {
+    "attempts": 100,
+    "draws_per_q": 100
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "draws": 4,
+      "rejections": [],
+      "missing_rows": [],
+      "reason": null,
+      "accepted": true
+    }
+  ],
+  "status": "generated",
+  "matrix": [
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ]
+  ],
+  "costs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "supports": [
+    [
+      1,
+      2,
+      5
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      4,
+      5
+    ]
+  ],
+  "classes": [
+    2,
+    2,
+    1,
+    0,
+    3,
+    0,
+    1,
+    3
+  ],
+  "representative_cover": [
+    3,
+    2,
+    0,
+    4
+  ],
+  "descriptors": {
+    "m": 6,
+    "n": 8,
+    "nonzeros": 24,
+    "density": 0.5,
+    "row_degrees": [
+      6,
+      4,
+      4,
+      4,
+      2,
+      4
+    ],
+    "column_degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "empty_columns": 0,
+    "mean_pairwise_jaccard": 0.3571428571428571,
+    "jaccard_pairs": 28,
+    "duplicate_column_excess": 4,
+    "equal_cost_duplicate_excess": 4,
+    "cost_min": 1,
+    "cost_max": 1,
+    "cost_mean": 1.0,
+    "q": 4,
+    "multiplicities": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "unique_mean_pairwise_jaccard": 0.25,
+    "duplicate_row_excess": 0,
+    "row_degree_summary": {
+      "min": 2,
+      "mean": 4,
+      "population_sd": 1.1547005383792515,
+      "max": 6
+    }
+  },
+  "sha256": "334619627e7ea1549d3c7f600792b43e3208720784f07008224a4053f8297bf0"
+}

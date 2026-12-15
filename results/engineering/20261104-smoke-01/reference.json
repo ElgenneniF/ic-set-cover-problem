@@ -1,0 +1,28 @@
+{
+  "version": "unit-greedy-lex-1",
+  "selection_order": [
+    0,
+    4,
+    2
+  ],
+  "certificate": {
+    "selected": [
+      0,
+      2,
+      4
+    ],
+    "values": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cost": 3,
+    "sha256": "9a240b1aef11d2ca8754e2afecda90d031d04adb7883ee5d52ff9754b784a99c"
+  },
+  "sha256": "842c5fa64cb55082677fbea998d378fe90810d8f7ede5a592d96f796916e9e1a"
+}

@@ -1,5 +1,13 @@
 # Acompanhamento da pesquisa sobre Set Cover Problem
 
+## Adendo de engenharia — 04/11/2026
+
+Implementados gerador v0.3 separado (esquema 2), referência gulosa, modelo SCIP, verificador independente e executor limitado a exemplos minúsculos. Ambiente novo: Python 3.13.2, PySCIPOpt 6.2.1, SCIP 10.0.2/SoPlex 8.0.2. **32 testes aprovados**, incluindo os nove históricos, objetivos por enumeração, eventos presolve/busca e estados de parada controlados. [Evidências e prontidão](verificacao-engenharia-v03.md).
+
+A sonda revelou saltos de 1 s no relógio interno, inadequados para distinguir eventos rápidos. Ambos os relógios foram preservados; escala externa é ajuste proposto para revisão, não decisão científica aprovada. Watchdog/RSS, manifesto do piloto, backup/restauração e revisão da orientação permanecem pendentes. Não houve piloto, campanha ou calibração de fatores. Síntese preparada, sem envio à orientação. Horas reais de Felipe não informadas.
+
+Próxima ação: ler a [síntese](sintese-orientacao-v03.md), reproduzir um exemplo e registrar as decisões de recorte/relógio. O [plano](plano-execucao.md) organiza o restante em sessões de até 2 h, 4 h/semana, até março de 2027. As fotografias anteriores abaixo são históricas.
+
 Versão 1.2 | Atualização em 28/10/2026 | Próxima revisão após fichamentos centrais e fechamento do recorte
 
 ## Atualização documental — 04/11/2026

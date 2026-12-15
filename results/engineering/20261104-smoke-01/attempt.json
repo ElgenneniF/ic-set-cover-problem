@@ -1,0 +1,17 @@
+{
+  "schema_version": 2,
+  "purpose": "engineering_only",
+  "attempt_id": "12e8702b-d249-48bd-8f86-1078dd78bbc0",
+  "previous_attempt": null,
+  "retry_reason": null,
+  "started_utc": "2026-11-04T12:08:22.484850+00:00",
+  "user_timezone": "America/Sao_Paulo",
+  "config": {
+    "m": 6,
+    "n": 8,
+    "k": 3,
+    "rho": 0.5,
+    "seed": 20261104
+  },
+  "state": "started"
+}

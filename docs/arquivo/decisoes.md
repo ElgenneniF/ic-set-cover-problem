@@ -17,3 +17,13 @@
 | D13 | 04/11/2026 | Revisar proposta para estudo exploratório de famílias na v0.3 | H2r bilateral compara diferenças nos tempos de referência/prova, com decomposição; não atribui efeito exclusivo à simetria. Diagnóstico do alvo, observabilidade por célula e orçamento externo detalhados; v0.2 preservada | Orientação revisa alcance, referência e critérios do piloto; nenhum experimento, instalação ou validação foi concluído |
 
 Escolhas provisórias permitem implementar a base técnica. Não equivalem à validação científica do protocolo pela orientação.
+
+## Adendo técnico — 04/11/2026
+
+| ID | Decisão e natureza | Evidência / revisão |
+| --- | --- | --- |
+| D14 | Preservar gerador/esquema 1 e adicionar gerador 0.3.0/esquema 2 separado | Testes históricos e novos aprovados; nenhum dado antigo reinterpretado |
+| D15 | Usar Python 3.13.2 disponível com PySCIPOpt 6.2.1; manter backend SCIP | Wheel instalado com SCIP 10.0.2/SoPlex 8.0.2; parâmetros exportados. Python 3.12 era candidato, não congelado |
+| D16 | Restringir executor entregue a m≤12,n≤20 e limite de 5 s de engenharia | Não executa piloto; níveis científicos permanecem os propostos para revisão |
+| D17 | Conservar relógios interno e externo; recomendar mudança da escala primária para monotônico externo | Sonda detectou saltos internos de 1 s. **Recomendação provisória**, decisão metodológica pendente; nenhum timestamp reconstruído |
+| D18 | Manter ART-13/15 e liberação do piloto pendentes apesar dos testes de engenharia | Faltam revisão, relógio, recursos externos, manifesto e recuperação. [Checklist](verificacao-engenharia-v03.md) |

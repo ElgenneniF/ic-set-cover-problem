@@ -1,0 +1,17 @@
+# Fichamento — Vasko et al. (2025): Filling the gap in weighted set covering problem test instances
+
+Estado: **validado (leitura integral)** | Responsável: Felipe / Apoio IA | Data: 15/12/2026
+
+- **Referência completa, DOI/URL e versão:** Vasko, F. J., Lu, Y., Song, M. S., & Rando, D. (2025). *Filling the gap in weighted set covering problem test instances: implications for both researchers and practitioners*. International Journal of Industrial Optimization (IJIO), Vol. 6, No. 1, pp. 17–27. DOI: `10.12928/ijio.v6i1.10836`.
+- **Arquivo original e SHA-256:** [filing the gaps.pdf](../fontes/pdfs/filing%20the%20gaps.pdf) · `1f17d5eaef7a9b1b62ddaf8155f2ae66b738dbd246b1a68c4c9787931ed9e00e`.
+- **Pergunta e contribuição:** Quanto tempo solvers MIP de propósito geral levam para resolver WSCPs com dimensões intermediárias entre $500 \times 5000$ (`NRE/NRF`) e $1000 \times 10000$ (`NRG/NRH`)? Introduz 40 novas instâncias (`NFG1`–`NFG8`) preenchendo essa lacuna de tamanho existente desde 1990 (pp. 17, 19–22).
+- **Modelo, método e backend:** Formulação WSCP binária ($\min \sum c_j x_j$ s.a. $\sum a_{ij} x_j \ge 1$, p. 18). Resolvido exatamente com **Gurobi 10.0** e **CPLEX 22.1.1** em configuração *default* (PC Intel Core i3-1005G1, 8 GB RAM, p. 20); `NFG1`–`NFG8` executadas com Gurobi 10.0 (p. 22).
+- **Instâncias e procedência:** 65 instâncias da **OR-Library** (Beasley, 1990: conjuntos `4`–`6`, `A`–`D`, `NRE`–`NRH`, Tabela 1, p. 19) + 40 instâncias `NFG1`–`NFG8` geradas pelo mesmo procedimento de Beasley: $m \in \{600, 700, 800, 900\}$, $n = 10m$, densidades $2\%$ e $5\%$, custos inteiros uniformes em $[1, 100]$, cada coluna cobre $\ge 1$ linha e cada linha é coberta por $\ge 2$ colunas (Tabela 4, p. 22; `github.com/dnr0915/WSCP/`).
+- **Propriedades controladas:** Apenas tamanho $(m, n)$ e densidade ($2\%, 5\%, 10\%, 20\%$ na OR-Library; $2\%, 5\%$ em `NFG`).
+- **Propriedades apenas medidas / fixas:** Custos aleatórios em $[1, 100]$; não mede sobreposição, graus realizados, simetria ou redundância.
+- **Métricas, protocolo e tratamento de falhas:** Tempo de execução até otimalidade provada (s), valor ótimo (Tabela 5, p. 23) e mínimo/média/máximo por conjunto (Tabela 6, p. 23). Limite de 24 h em `NRH` (sem ótimo) e erro de memória no CPLEX em `NRH` (p. 21).
+- **Resultados relevantes:** 55/65 instâncias da OR-Library resolvidas em $< 2\text{ min}$ (média Gurobi 6,07 s, Tabela 2, p. 21). `NRG` salta para média de 8.943 s no Gurobi (Tabela 3, p. 21). Nas 40 `NFG`, todas foram resolvidas; `NFG1–3` ficam $< 1\text{ min}$ na média, enquanto `NFG8` ($900\times 9000, 5\%$) chega a 69.590 s (~19,3 h) (Tabelas 5–6, p. 23).
+- **O que o artigo NÃO faz (Lacuna para a IC):** Não controla nem analisa sobreposição entre conjuntos, simetria, colunas (quase-)duplicadas ou estrutura de custos (unitário vs ponderado), nem separa tempo até encontrar boas soluções de tempo até provar otimalidade.
+- **Relação com H1/H2 e decisão concreta para a IC:** Calibra a faixa de tamanho/densidade onde instâncias aleatórias deixam de ser triviais, justifica incluir WSCP (`D-022`) e usar a OR-Library como validação externa.
+- **Divergências em relação ao acervo anterior:** A p. 24 (Conclusões) **não** contém citação literal sobre experimentos fatoriais de simetria/sobreposição; a proposta fatorial é contribuição própria da IC.
+- **Pendências:** Importar conjuntos `4–6`, `A–D`, `NRE–NRF` da OR-Library na Parte 3.

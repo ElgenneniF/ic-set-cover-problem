@@ -1,0 +1,19 @@
+{
+  "head": "e087a9b4e5ca21dc7286c39fea934db5ea9bf21a\n",
+  "status": "?? experiments/configs/engineering-v03.json\n?? requirements.txt\n?? results/engineering/\n?? src/setcover/factorial.py\n?? src/setcover/runner.py\n?? src/setcover/solution.py\n?? src/setcover/solver.py\n",
+  "diff": "",
+  "files": {
+    "src\\setcover\\factorial.py": "b3d08807dbf91b9b59933a2cef85c74d673d6ff8721b570a1b646612fa1a3b54",
+    "src\\setcover\\generator.py": "491890f277f4794b09974c3f97cc695f52db59b5e89def9b10f834eaa54305eb",
+    "src\\setcover\\runner.py": "70bf736715358e98808085575e650c36130a01210f9f9b6c2fd9dc72059090b6",
+    "src\\setcover\\solution.py": "530590a6170fc1cdcb17b6865d16f5175d71a492c0666302c9694d0364330426",
+    "src\\setcover\\solver.py": "dec47550ccfb911a60164d517a4dd8bb22d104604576e5ad3a96e4b47a8208a3",
+    "src\\setcover\\__init__.py": "e137059bf6e476ebc88ae1f2f49d636ce06994663283f2ccd589125b6256945b",
+    "src\\setcover\\__main__.py": "1c152baa00319d27da93cbd186731e26f80a7c2c3da7e4aaef7281e2acf1d111",
+    "tests\\test_generator.py": "002289145101b30d998c1053a6462360509006706c05428344e3876bb1c8ceee",
+    "experiments\\configs\\demo.json": "09c10ab1628e4d266cbf579a32d379afa36aeb8c22c099b24cf3a1b157cf244b",
+    "experiments\\configs\\engineering-v03.json": "42ea5cec63b62f8f534fdeb7a7ae8b60db2c2bc85d5a30217bfba494a329d0fe",
+    "requirements.txt": "8aea3987436e26d1327fc73dea318fcfff9a54dab241d9ba1c71229239a9a616",
+    "docs\\pesquisa\\desenho-experimental.md": "8ac80b47ce6e8b2605c0a4392a7c950f7a42c2357b4bd1c54795008f8e6407b2"
+  }
+}

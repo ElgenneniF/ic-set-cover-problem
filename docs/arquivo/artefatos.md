@@ -1,5 +1,11 @@
 # Mapa de artefatos da pesquisa
 
+## Estado técnico vigente — 04/11/2026
+
+O [relatório de engenharia](verificacao-engenharia-v03.md) atualiza o inventário histórico abaixo. **ART-12 e ART-14 implementados e verificados em exemplos minúsculos**, sob escolhas metodológicas provisórias. **ART-10 parcial**: ambiente novo validado, recuperação externa pendente. **ART-13/ART-15 parciais**: exemplo/testes/eventos/persistência verificados, mas relógio, watchdog/RSS, falhas externas e aceite do piloto pendentes. ART-06–ART-09 continuam parciais, sem revisão da orientação. ART-17–ART-23 não executados; nenhum resultado científico produzido.
+
+Apoio: [síntese](sintese-orientacao-v03.md), [instruções](reprodutibilidade.md), [esquema](esquema-registros.md), [testes](../../results/engineering/20261104-tests-final/execution.json) e [manifesto do exemplo final](../../results/engineering/20261104-smoke-02/completion.json). Os estados técnicos exigiram execução e inspeção, não apenas existência de código. A tabela de 28/10 permanece histórica.
+
 Versão 1.0 | Inventário em 28/10/2026 | Disponibilidade: 4h/semana
 
 Este é o registro das entregas: estado atual, evidência, destino e aceitação. A execução detalhada está em [tarefas.md](tarefas.md); calendário, orçamento e prioridades estão no [plano](plano-execucao.md). Responsável pelas entregas: Felipe, com apoio de ferramentas; revisão metodológica pela orientação nos marcos indicados.

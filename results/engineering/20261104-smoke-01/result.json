@@ -1,0 +1,179 @@
+{
+  "schema_version": 2,
+  "purpose": "engineering_only",
+  "attempt_id": "12e8702b-d249-48bd-8f86-1078dd78bbc0",
+  "previous_attempt": null,
+  "retry_reason": null,
+  "started_utc": "2026-11-04T12:08:22.484850+00:00",
+  "user_timezone": "America/Sao_Paulo",
+  "config": {
+    "m": 6,
+    "n": 8,
+    "k": 3,
+    "rho": 0.5,
+    "seed": 20261104
+  },
+  "state": "started",
+  "native_status": "optimal",
+  "status": "optimal",
+  "integrity_errors": [],
+  "final_solution": {
+    "selected": [
+      0,
+      3,
+      4
+    ],
+    "values": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cost": 3,
+    "sha256": "63a7340c11f3315ddeb5c0193c6e7e59179af008d036d3a4c61e91af92c1734a"
+  },
+  "events": [
+    {
+      "type": "BESTSOLFOUND",
+      "internal_s": 0.0,
+      "wall_s": 0.005509399999937159,
+      "stage": "PRESOLVING",
+      "certificate": {
+        "selected": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "cost": 8,
+        "sha256": "b1a97e173964561857426b6c0bb95de9049cd5b1c21776592d7c9869f0a19fe4"
+      },
+      "dual_bound": {
+        "value": null,
+        "missing_reason": "infinite_bound"
+      }
+    },
+    {
+      "type": "BESTSOLFOUND",
+      "internal_s": 0.0,
+      "wall_s": 0.049688699999933306,
+      "stage": "SOLVING",
+      "certificate": {
+        "selected": [
+          0,
+          3,
+          4
+        ],
+        "values": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "cost": 3,
+        "sha256": "63a7340c11f3315ddeb5c0193c6e7e59179af008d036d3a4c61e91af92c1734a"
+      },
+      "dual_bound": {
+        "value": 3.0,
+        "missing_reason": null
+      }
+    }
+  ],
+  "T_first": {
+    "value": 0.0,
+    "missing_reason": null
+  },
+  "T_G": {
+    "value": 0.0,
+    "missing_reason": null
+  },
+  "T_P": {
+    "value": 0.0,
+    "missing_reason": null
+  },
+  "U_final": {
+    "value": 3,
+    "missing_reason": null
+  },
+  "L_final": {
+    "value": 3.0,
+    "missing_reason": null
+  },
+  "gap_abs": {
+    "value": 0.0,
+    "missing_reason": null
+  },
+  "gap_rel": {
+    "value": 0.0,
+    "missing_reason": null
+  },
+  "gap_native": {
+    "value": 0.0,
+    "missing_reason": null
+  },
+  "build_s": 0.8834294999996928,
+  "solve_wall_s": 0.05266049999954703,
+  "solve_internal_s": 0.0,
+  "process_cpu_s": 0.015625,
+  "validation_s": 0.00026450000041222665,
+  "nodes": 1,
+  "lp_iterations": 0,
+  "original_variables": 8,
+  "original_constraints": 6,
+  "transformed_variables_final": 1,
+  "transformed_constraints_final": 0,
+  "presolve_s": {
+    "value": 0.0,
+    "missing_reason": null
+  },
+  "peak_rss_bytes": {
+    "value": null,
+    "missing_reason": "not_instrumented"
+  },
+  "scip_version": "10.0.2",
+  "requested_parameters": {
+    "parallel/maxnthreads": 1,
+    "lp/threads": 1,
+    "timing/clocktype": 2,
+    "limits/time": 5.0,
+    "limits/memory": 2048.0,
+    "limits/gap": 0.0,
+    "limits/absgap": 0.0,
+    "numerics/feastol": 1e-06,
+    "numerics/dualfeastol": 1e-07,
+    "randomization/randomseedshift": 0,
+    "randomization/permutationseed": 0,
+    "randomization/lpseed": 0
+  },
+  "instance_sha256": "334619627e7ea1549d3c7f600792b43e3208720784f07008224a4053f8297bf0",
+  "reference_sha256": "842c5fa64cb55082677fbea998d378fe90810d8f7ede5a592d96f796916e9e1a",
+  "external_timings": {
+    "generation_s": 0.00014999999984866008,
+    "descriptors_s": 0.0002849000002242974,
+    "load_s": 0.016880000000128348,
+    "reference_s": 0.00019579999934649095
+  },
+  "ended_utc": "2026-11-04T12:08:26.525846+00:00"
+}

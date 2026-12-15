@@ -12,7 +12,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.pagesizes import A4
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / 'docs/pesquisa/acompanhamento-pesquisa.md'
+SOURCE = ROOT / 'docs/arquivo/acompanhamento-pesquisa.md'
 TARGET = ROOT / 'reports/pdf/acompanhamento-pesquisa.pdf'
 source_text = SOURCE.read_text(encoding='utf-8')
 metadata = re.search(r'Versão ([\d.]+) \| Atualização em (\d{2}/\d{2}/\d{4})', source_text)

@@ -1,42 +1,43 @@
-# Pesquisa: estrutura e dificuldade do Set Cover Problem
+# IC — Estrutura e Dificuldade no Set Cover Problem (SCP)
 
-Pesquisa de iniciação científica sobre a influência de propriedades estruturais na resolução exata do SCP. Pergunta e H1/H2: [acompanhamento](docs/pesquisa/acompanhamento-pesquisa.md).
+Pesquisa de Iniciação Científica (Inteli, mar/2026 – mar/2027) conduzida pelo **Método de Orientação por Artefatos (MOA)**.
 
-## Por onde começar
+- **Aluno:** Felipe Elgenneni
+- **Orientação:** Ana Cristina Santos
+- **Objetivo até 20/12:** consolidar Desenho Experimental, fichamentos centrais, gerador/pipeline fatorial, análise piloto/bateria e validação externa (Artefatos 1–5).
 
-1. Ler o [plano da pesquisa](docs/pesquisa/plano-execucao.md), ajustado a **4h semanais**, e consultar o [mapa de artefatos](docs/pesquisa/artefatos.md) e a [lista do que foi feito e do que falta](docs/pesquisa/tarefas.md).
-2. Consultar o [protocolo preliminar](docs/pesquisa/desenho-experimental.md) e as [decisões](docs/pesquisa/decisoes.md).
-3. Colocar novos PDFs em [docs/bibliografia/fontes/pdfs/](docs/bibliografia/fontes/pdfs/). Há 13 citações no [BibTeX](docs/bibliografia/referencias.bib) e 12 PDFs inventariados; identidade, versões e pendências estão no [catálogo](docs/bibliografia/catalogo.md).
-4. Começar pelos fichamentos prioritários de Vasko e Bowly. A demonstração abaixo verifica a base técnica já implementada.
+## Pergunta de Pesquisa e Hipóteses
 
-## Organização
+> Como diferentes características estruturais de instâncias do *Set Cover Problem* — tamanho, densidade, sobreposição, simetria e estrutura de custos — influenciam o desempenho computacional de métodos exatos baseados em programação inteira, e quais exercem maior influência sobre a dificuldade de resolução?
 
-| Pasta | Conteúdo |
-| --- | --- |
-| `docs/pesquisa/` | Plano, acompanhamento e método |
-| `docs/bibliografia/` | Fontes originais e fichamentos |
-| `src/setcover/` | Gerador e descritores |
-| `tests/` | Verificação do gerador e dos registros |
-| `experiments/configs/` | Configurações versionadas |
-| `data/` | Instâncias externas, geradas e tabelas processadas |
-| `results/` | Piloto e estudo principal |
-| `reports/pdf/` | Relatórios e versões históricas |
-| `scripts/` | Apoio e exportação |
+- **H1:** A dificuldade é determinada mais pela combinação/interação de propriedades estruturais do que por qualquer propriedade isolada.
+- **H2:** Sob controle das demais propriedades, simetria e colunas quase-duplicadas degradam mais a capacidade de provar otimalidade do que a de encontrar boas soluções.
 
-## Executar a demonstração
+## Mapa do Repositório (MOA)
 
-Python 3.11 ou superior; o protótipo usa apenas a biblioteca padrão. Na raiz do repositório:
+| Caminho | Papel |
+| :--- | :--- |
+| [ExperimentalDesign.md](ExperimentalDesign.md) | Protocolo experimental v1 (10 itens do checklist MOA + estimand e análise) |
+| [DecisionLog.md](DecisionLog.md) | Registro unificado de decisões (`D-001..D-022`, `A-001..A-010` e decisões de engenharia `D01..D18`) |
+| [ResearchNotebook.md](ResearchNotebook.md) | Diário de sessões, checklist dos Artefatos 1–5 e próximos passos |
+| [docs/bibliografia/](docs/bibliografia/README.md) | `referencias.bib`, `catalogo.md`, `inventario-pdfs.json`, `fontes/pdfs/` e `fichamentos/` |
+| [docs/tecnico/](docs/tecnico/reprodutibilidade.md) | Guias técnicos de ambiente (`reprodutibilidade.md`) e esquema de logs (`esquema-registros.md`) |
+| [docs/arquivo/](docs/arquivo/) | Documentos históricos e versões anteriores (out–nov/2026), preservados para rastreabilidade |
+| `src/setcover/` | Geradores (`generator.py`, `factorial.py`), verificador/gulosa (`solution.py`), solver SCIP (`solver.py`) e executor (`runner.py`) |
+| `tests/` | Suíte de verificação unitária (32 testes) |
+| `experiments/configs/` | Configurações versionadas (`demo.json`, `engineering-v03.json`) |
+| `scripts/` | Utilitários de checagem de relógio, registro de testes e futuras análises/importadores |
+| `data/` e `results/` | Instâncias (`raw/`, `generated/`, `processed/`) e saídas (`engineering/`, `pilot/`, `main/`) |
+| [artigo/](artigo/README.md) | Espaço reservado para redação científica (SBPO 2027 / CPAIOR 2027) |
+
+## Execução Rápida (Ambiente Local `.venv`)
+
+Python 3.13.2 com `pyscipopt==6.2.1` (SCIP 10.0.2 / SoPlex 8.0.2). Na raiz do repositório:
 
 ```powershell
 $env:PYTHONPATH = 'src'
-python -m setcover --config experiments/configs/demo.json --output data/generated/demo.json
-python -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -m setcover --config experiments/configs/demo.json --output data/generated/demo.json
 ```
 
-O comando produz uma instância factível com seed, configuração, descritores realizados e hash. Recusa sobrescrever a saída: use outro nome numa nova execução. Os dados gerados são ignorados pelo Git; veja [armazenamento](data/README.md).
-
-A demonstração não resolve o SCP, não garante ótimo plantado e não controla sobreposição ou simetria. A distribuição introduz viés, descrito no protocolo. Não há piloto nem resultados científicos concluídos.
-
-## Documentos para leitura
-
-A [fotografia histórica v1.0](reports/pdf/acompanhamento-pesquisa-v1.0.pdf), de 06/10/2026, foi preservada. O Markdown contém o status atual. A exportação opcional usa `python scripts/gerar_acompanhamento.py`, requer ReportLab e fontes Calibri do Windows e produz `reports/pdf/acompanhamento-pesquisa.pdf`. O PDF atual só existe após a exportação.
+Detalhes completos de instalação, variáveis de thread e esquema de saída estão em [reprodutibilidade.md](docs/tecnico/reprodutibilidade.md) e [esquema-registros.md](docs/tecnico/esquema-registros.md).
