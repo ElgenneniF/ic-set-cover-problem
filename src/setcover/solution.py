@@ -1,5 +1,6 @@
 """Verificação inteira independente do solver; enumeração apenas minúscula."""
 
+from fractions import Fraction
 import math
 from itertools import product
 
@@ -34,18 +35,20 @@ def verify(matrix, costs, values, objective=None, tolerance=1e-6):
 
 def greedy(matrix, costs):
     check_problem(matrix, costs)
-    if any(c != 1 for c in costs):
-        raise ValueError("Referência v0.3 exige custos unitários")
     supports = [tuple(i for i, row in enumerate(matrix) if row[j]) for j in range(len(costs))]
     uncovered, selected = set(range(len(matrix))), []
     while uncovered:
-        j = min(range(len(costs)), key=lambda j: (-len(uncovered.intersection(supports[j])), supports[j], j))
+        j = min(
+            range(len(costs)),
+            key=lambda j: (-Fraction(len(uncovered.intersection(supports[j])), costs[j]), supports[j], j),
+        )
         if not uncovered.intersection(supports[j]):
             raise ValueError("Instância inviável")
         selected.append(j)
         uncovered.difference_update(supports[j])
     cert = verify(matrix, costs, [int(j in selected) for j in range(len(costs))])
-    result = {"version": "unit-greedy-lex-1", "selection_order": selected, "certificate": cert}
+    version = "unit-greedy-lex-1" if all(c == 1 for c in costs) else "chvatal-greedy-lex-2"
+    result = {"version": version, "selection_order": selected, "certificate": cert}
     result["sha256"] = fingerprint(result)
     return result
 

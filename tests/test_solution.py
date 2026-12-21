@@ -27,3 +27,12 @@ class SolutionTests(unittest.TestCase):
             greedy([[0, 0]], [1, 1])
         with self.assertRaises(ValueError):
             exhaustive([[1]*21], [1]*21)
+
+    def test_weighted_greedy_uses_chvatal_ratio(self):
+        # Col 0 covers 2 rows at cost 10 (ratio 0.2); Cols 1 & 2 cover 1 row each at cost 2 (ratio 0.5).
+        matrix = [[1, 1, 0], [1, 0, 1]]
+        costs = [10, 2, 2]
+        result = greedy(matrix, costs)
+        self.assertEqual(result["version"], "chvatal-greedy-lex-2")
+        self.assertEqual(result["selection_order"], [1, 2])
+        self.assertEqual(result["certificate"]["cost"], 4)

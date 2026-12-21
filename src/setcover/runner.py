@@ -3,18 +3,16 @@
 import argparse
 from datetime import datetime, timezone
 import hashlib
-import importlib.metadata
 import json
 import os
 from pathlib import Path
-import platform
 import subprocess
-import sys
 from time import perf_counter
 import traceback
 import uuid
 
 from .factorial import generate, validate
+from .resources import capture_resources
 from .solution import greedy
 
 THREAD_VARIABLES = ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS")
@@ -44,12 +42,28 @@ def provenance():
             "files": {str(p.relative_to(root)): sha_file(p) for p in paths}}
 
 
-def run(config, output, *, previous_attempt=None, retry_reason=None, overrides=None):
+def _merge_overrides(backend, workers, time_limit, overrides):
+    merged = dict(overrides or {})
+    if workers is not None:
+        if backend == "scip":
+            merged.setdefault("parallel/maxnthreads", int(workers))
+            merged.setdefault("lp/threads", int(workers))
+        else:
+            merged.setdefault("num_workers", int(workers))
+    if time_limit is not None:
+        key = "limits/time" if backend == "scip" else "max_time_in_seconds"
+        merged.setdefault(key, float(time_limit))
+    return merged or None
+
+
+def run(config, output, *, previous_attempt=None, retry_reason=None, overrides=None, mode="engineering", backend="scip", workers=1, time_limit=None):
     start = perf_counter()
     output = Path(output)
     output.mkdir(parents=True, exist_ok=False)
     attempt_id = str(uuid.uuid4())
-    initial = {"schema_version": 2, "purpose": "engineering_only", "attempt_id": attempt_id,
+    effective_overrides = _merge_overrides(backend, workers, time_limit, overrides)
+    initial = {"schema_version": 2, "purpose": mode, "backend": backend, "workers": int(workers),
+               "attempt_id": attempt_id,
                "previous_attempt": previous_attempt, "retry_reason": retry_reason,
                "started_utc": datetime.now(timezone.utc).isoformat(), "user_timezone": "America/Sao_Paulo",
                "config": config, "state": "started"}
@@ -57,12 +71,16 @@ def run(config, output, *, previous_attempt=None, retry_reason=None, overrides=N
     result = dict(initial)
     timings = {}
     try:
+        if mode not in ("engineering", "pilot", "main"):
+            raise ValueError("mode deve ser 'engineering', 'pilot' ou 'main'")
+        if backend not in ("scip", "cpsat"):
+            raise ValueError("backend deve ser 'scip' ou 'cpsat'")
         if (previous_attempt is None) != (retry_reason is None):
             raise ValueError("Nova tentativa vinculada exige ID anterior e motivo")
-        if config["m"] > 12 or config["n"] > 20:
+        if mode == "engineering" and (config["m"] > 12 or config["n"] > 20):
             raise ValueError("Executor restrito à engenharia: m<=12 e n<=20")
         for name in THREAD_VARIABLES:
-            os.environ[name] = "1"
+            os.environ[name] = str(int(workers))
         write_json(output / "source.json", provenance())
         # Preserve the exact sources, including untracked implementation files.
         root = Path(__file__).resolve().parents[2]
@@ -72,14 +90,13 @@ def run(config, output, *, previous_attempt=None, retry_reason=None, overrides=N
             destination.parent.mkdir(parents=True, exist_ok=True)
             with destination.open("xb") as stream:
                 stream.write((root / relative).read_bytes())
-        write_json(output / "environment.json", {
-            "python": sys.version, "executable": sys.executable, "platform": platform.platform(),
-            "machine": platform.machine(), "processor": platform.processor(), "logical_cpus": os.cpu_count(),
-            "packages": {d.metadata["Name"]: d.version for d in importlib.metadata.distributions()},
-            "thread_environment": {k: os.environ[k] for k in THREAD_VARIABLES},
-            "clock": vars(__import__("time").get_clock_info("perf_counter")),
-            "physical_ram_bytes": {"value": None, "missing_reason": "not_instrumented"},
-        })
+        eff_time = (effective_overrides or {}).get("limits/time" if backend == "scip" else "max_time_in_seconds", 5.0)
+        write_json(output / "environment.json", capture_resources(
+            workers=workers,
+            time_limit_s=eff_time,
+            memory_limit_mb=2048.0 if backend == "scip" else None,
+            thread_vars=THREAD_VARIABLES,
+        ))
         instance = generate(config, timings=timings)
         write_json(output / "instance.json", instance)
         if instance["status"] != "generated":
@@ -93,13 +110,16 @@ def run(config, output, *, previous_attempt=None, retry_reason=None, overrides=N
             reference = greedy(instance["matrix"], instance["costs"])
             timings["reference_s"] = perf_counter()-ref_start
             write_json(output / "reference.json", reference)
-            from .solver import solve
+            if backend == "scip":
+                from .solver import solve
+            else:
+                from .cpsat_solver import solve
             with (output / "events.jsonl").open("x", encoding="utf-8") as stream:
                 def sink(event):
                     stream.write(json.dumps(event, allow_nan=False) + "\n")
                     stream.flush()
                 result.update(solve(instance["matrix"], instance["costs"], reference["certificate"]["cost"],
-                                    output, overrides=overrides, event_sink=sink))
+                                    output, overrides=effective_overrides, event_sink=sink))
             result.update(instance_id="sha256:"+instance["sha256"], instance_sha256=instance["sha256"], reference_sha256=reference["sha256"])
     except KeyboardInterrupt:
         result.update(status="interrupted", exception="KeyboardInterrupt")
@@ -123,11 +143,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--mode", choices=("engineering", "pilot", "main"), default="engineering")
+    parser.add_argument("--backend", choices=("scip", "cpsat"), default="scip")
+    parser.add_argument("--workers", type=int, default=1)
+    parser.add_argument("--time-limit", type=float, default=None)
     parser.add_argument("--previous-attempt")
     parser.add_argument("--retry-reason")
     args = parser.parse_args()
     result = run(json.loads(args.config.read_text(encoding="utf-8")), args.output,
-                 previous_attempt=args.previous_attempt, retry_reason=args.retry_reason)
+                 previous_attempt=args.previous_attempt, retry_reason=args.retry_reason,
+                 mode=args.mode, backend=args.backend, workers=args.workers, time_limit=args.time_limit)
     print(json.dumps({"status": result["status"], "output": str(args.output)}, ensure_ascii=False))
     if result["status"] not in ("optimal", "timeout_with_solution", "timeout_without_solution"):
         raise SystemExit(1)

@@ -80,3 +80,28 @@ class FactorialTests(unittest.TestCase):
     def test_seed_derivation_stable_and_separate(self):
         self.assertEqual(derive_seed(42, "engineering", "6x8", "low", 1), derive_seed(42, "engineering", "6x8", "low", 1))
         self.assertNotEqual(derive_seed(42, "pilot", "6x8", "low", 1), derive_seed(42, "main", "6x8", "low", 1))
+
+    def test_weighted_class_preserves_equal_costs_within_duplicate_classes(self):
+        cfg = dict(CONFIG, cost_mode="weighted_class", cost_min=1, cost_max=50)
+        r = generate(cfg)
+        validate(r)
+        self.assertEqual(len(r["costs"]), 8)
+        self.assertTrue(all(1 <= c <= 50 for c in r["costs"]))
+        by_class = {}
+        for j, cls in enumerate(r["classes"]):
+            by_class.setdefault(cls, set()).add(r["costs"][j])
+        self.assertTrue(all(len(vals) == 1 for vals in by_class.values()))
+
+        tampered = copy.deepcopy(r)
+        first_cls = tampered["classes"][0]
+        other_j = next(j for j in range(1, 8) if tampered["classes"][j] == first_cls)
+        tampered["costs"][other_j] += 1
+        tampered["sha256"] = fingerprint(tampered)
+        with self.assertRaises(ValueError):
+            validate(tampered)
+
+    def test_weighted_independent_allows_distinct_costs(self):
+        cfg = dict(CONFIG, cost_mode="weighted_independent", cost_min=5, cost_max=20)
+        r = generate(cfg)
+        validate(r)
+        self.assertTrue(all(5 <= c <= 20 for c in r["costs"]))

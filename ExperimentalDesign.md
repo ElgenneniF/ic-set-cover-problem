@@ -18,7 +18,7 @@ Versão: 1.0 (consolidada em 15/12/2026 a partir da proposta v0.3 e do checklist
 | **Densidade ($d$)** | Fator controlado | Cardinalidade constante por coluna $k$, logo $d = k/m$ e $nnz = n \cdot k$ exatos (ex.: $d \in \{0{,}10; 0{,}20\}$). |
 | **Duplicação exata ($\rho$)** | Fator controlado | $q$ suportes distintos expandidos em $n$ colunas ($\rho = 0 \Rightarrow q=n$ com mult. 1; $\rho = 0{,}5 \Rightarrow q=n/2$ com mult. 2). |
 | **Tamanho ($m, n$)** | Fixado após piloto | Dimensões candidatas de calibração: $(100, 400)$, $(200, 800)$, ajustáveis uma vez em $(50,200)$, $(150,600)$ ou $(400,1600)$. |
-| **Estrutura de custos ($c_j$)** | Fixado no núcleo ($c_j=1$); ampliável | Custos unitários no núcleo para preservar equivalência entre cópias; custos heterogêneos $[1, 100]$ avaliados na validação externa (OR-Library / WSCP). |
+| **Estrutura de custos ($c_j$)** | Fator controlado (`D-022`) | **Regime Unitário (`unit`):** $c_j=1$; **Regime Ponderado (`weighted_class` / `weighted_independent`):** custos inteiros em $[1,100]$, mantendo custos iguais por classe de duplicata para preservar equivalência ou independentes para testar quebra de simetria por custo. |
 | **Sobreposição e graus** | Descritores medidos | Jaccard médio entre pares de colunas (matriz expandida e suportes únicos), graus de linha (mín/média/dp/máx) e excesso de linhas idênticas. |
 | **Quase-duplicação** | Extensão futura (`T04.08`) | Perturbação controlada de $1$–$2$ bits em cópias para evitar remoção trivial no *presolve* sem quebrar cobertura. |
 
@@ -37,10 +37,12 @@ Versão: 1.0 (consolidada em 15/12/2026 a partir da proposta v0.3 e do checklist
 
 ## 5. Solvers, Ambiente e Parâmetros
 
-- **Stack definida (Decisão D-021):** **SCIP / PySCIPOpt** como núcleo exato principal, com suporte adicional via **OR-Tools** (sem MiniZinc).
-- **Ambiente verificado localmente:** Windows 11 x64, Python `3.13.2`, `PySCIPOpt 6.2.1`, **SCIP `10.0.2`** com **SoPlex `8.0.2`**, `Nauty 2.8.8` e `sassy 2.1` (ver `requirements-lock.txt`).
-- **Configuração controlada:** 1 thread (`parallel/maxnthreads=1`, `lp/threads=1`, variáveis BLAS/OMP=1), `limits/gap=0`, `limits/absgap=0`, `numerics/feastol=1e-6`, `numerics/dualfeastol=1e-7`, `limits/memory=2048` MB, seeds do solver fixadas em `0`, *presolve*/cortes/simetria no padrão congelado (com diagnóstico opcional `presolve=OFF` no piloto para medir eliminação de duplicatas).
-- **Limites de tempo:** `120 s` no piloto de calibração; `600 s` como candidato na bateria principal (congelado após piloto).
+- **Stack definida (Decisões D-021 e D-023):** comparação pareada entre **SCIP / PySCIPOpt** (MIP) e **Google OR-Tools (`CP-SAT`)**, sem MiniZinc.
+- **Métricas comparáveis entre paradigmas:** `T_first_wall`, `T_G_wall`, `T_P_wall`, `solve_wall_s`, `U_final`, `L_final`, `gap_abs`, `gap_rel` e `status`. Métricas específicas de paradigma (`nodes` e `lp_iterations` no SCIP; `branches` e `conflicts` no CP-SAT) são registradas nos seus campos próprios sem imputação cruzada.
+- **Ambiente verificado localmente:** Windows 11 x64, Python `3.13.2`, `PySCIPOpt 6.2.1` (**SCIP `10.0.2`** / **SoPlex `8.0.2`**, com `Nauty 2.8.8` e `sassy 2.1`) e `ortools` (CP-SAT).
+- **Configuração controlada:** `8` *workers* paralelos (`parallel/maxnthreads=8`, `lp/threads=8` no SCIP; `num_workers=8` no CP-SAT; configurável via `--workers` em hardware de 12 CPUs lógicas / ~16 GB RAM), `limits/gap=0`, `limits/absgap=0`, `numerics/feastol=1e-6`, `numerics/dualfeastol=1e-7`, `limits/memory=2048` MB, seeds do solver fixadas em `0`, *presolve*/cortes/simetria no padrão congelado.
+- **Registro de recursos no início do experimento:** cada campanha grava `campaign_resources.json` (e cada execução grava `environment.json` + `peak_rss_bytes`) com CPU, RAM física total e disponível no início, *workers* alocados e *time limit*.
+- **Limites de tempo:** `300 s` no piloto de calibração (`(100, 400)` e `(150, 600)`, já que `(200, 800)` saturou `120 s` com 1 *worker*); `600 s` na bateria principal.
 
 ## 6. Geração de Instâncias e Regras de Controle
 
@@ -58,9 +60,8 @@ Implementada em `src/setcover/factorial.py` (`v0.3.0`, `schema_version=2`):
 
 ## 8. Delineamento Fatorial e Réplicas
 
-- **Piloto de calibração:** 2 tamanhos candidatos × 2 densidades × 2 níveis de $\rho$ × 3 réplicas = 24 execuções (`120 s`), mais até 12 execuções se houver 1 recalibração de tamanho/densidade + diagnóstico opcional de `presolve=OFF` (12 execuções).
-- **Critério de seleção do tamanho (sem p-hacking):** escolher o menor tamanho onde $\ge 3/12$ provem acima de `1 s`, $\ge 3/12$ provem dentro de `120 s` e $\ge 50\%$ alcancem o alvo $G$.
-- **Bateria principal:** 4 células ($2 \times 2$) × 20 réplicas independentes = **80 execuções** (`600 s`), ou 10 réplicas (40 execuções) com foco descritivo se o orçamento exigir. Ordem aleatorizada em blocos balanceados por célula.
+- **Piloto de calibração:** 2 tamanhos candidatos (`(100,400)` e `(150,600)`) × 2 densidades × 2 níveis de $\rho$ × 2 regimes de custo (`unit`, `weighted_class`) × 2 réplicas = 32 instâncias executadas em ambos os solvers (**SCIP** e **CP-SAT**, `workers=8`), com limite de `300 s`.
+- **Bateria principal:** 4 células ($2 \times 2$) × 2 regimes de custo (`unit` e `weighted_class`, opcionalmente `weighted_independent`) × 20 réplicas (ou 10 se orçamento exigir), executadas pareadamente em **SCIP** e **CP-SAT** (`600 s`). Ordem aleatorizada em blocos balanceados por célula.
 
 ## 9. Plano de Análise Estatística
 
@@ -68,7 +69,8 @@ Implementada em `src/setcover/factorial.py` (`v0.3.0`, `schema_version=2`):
 2. **Contrastes pré-especificados (em segundos restritos ao horizonte $\tau$):**
    - Interação H1r: $I_P = [\bar{Y}_P(d_H, 0{,}5) - \bar{Y}_P(d_H, 0)] - [\bar{Y}_P(d_L, 0{,}5) - \bar{Y}_P(d_L, 0)]$.
    - Decomposição H2r: $C = \Delta_P - \Delta_G$, sempre reportando $\Delta_P$ e $\Delta_G$ separadamente.
-3. **Incerteza auxiliar:** *bootstrap* estratificado por célula (10.000 reamostragens da instância inteira, IC 95% e 97,5% Bonferroni para $I_P$ e $C$), com análise de sensibilidade *leave-one-out* e salvaguarda descritiva caso haja $< 15$ observações válidas ou $< 5$ eventos/censuras em células mistas.
+3. **Comparação entre solvers (D-023):** *performance profiles* de Dolan & Moré (2002) em razão de tempo $T_P$ e $T_G$, testes pareados de Wilcoxon *signed-rank* (mesmas instâncias entre SCIP e CP-SAT) e taxas de resolução até $\tau$.
+4. **Incerteza auxiliar:** *bootstrap* estratificado por célula (10.000 reamostragens da instância inteira, IC 95% e 97,5% Bonferroni para $I_P$ e $C$), com análise de sensibilidade *leave-one-out* e salvaguarda descritiva caso haja $< 15$ observações válidas ou $< 5$ eventos/censuras em células mistas.
 
 ## 10. Plano de Reprodutibilidade
 

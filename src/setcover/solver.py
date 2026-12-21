@@ -6,6 +6,7 @@ from time import perf_counter, process_time
 
 from pyscipopt import Eventhdlr, Model, SCIP_EVENTTYPE, quicksum
 
+from .resources import get_peak_rss_bytes
 from .solution import check_problem, verify
 
 PARAMETERS = {
@@ -124,19 +125,23 @@ def _solve(model, matrix, costs, reference_cost, directory, *, start, overrides=
         integrity.append("inconsistent_bounds")
     if native == "optimal" and reference_cost is not None and target is None:
         integrity.append("missing_target_event_at_optimal_termination")
-    if target and target["internal_s"] > internal_s:
+    if target and target["wall_s"] > solve_wall_s + 1e-6:
         integrity.append("event_after_termination")
     model.writeStatistics(str(directory / "statistics.txt"))
     result = {
+        "backend": "scip",
         "native_status": native, "status": "instrumentation_failure" if integrity else normalize_status(native, final is not None),
         "integrity_errors": integrity, "final_solution": final, "events": events,
-        "T_first": observation(first["internal_s"]) if first else observation(reason=first_reason),
-        "T_G": observation(target["internal_s"]) if target else observation(reason=target_reason),
-        "T_P": observation(internal_s) if native == "optimal" and final else observation(reason="not_reached"),
+        "T_first": observation(first["wall_s"]) if first else observation(reason=first_reason),
+        "T_G": observation(target["wall_s"]) if target else observation(reason=target_reason),
+        "T_P": observation(solve_wall_s) if native == "optimal" and final else observation(reason="not_reached"),
         "T_first_wall": observation(first["wall_s"]) if first else observation(reason=first_reason),
         "T_G_wall": observation(target["wall_s"]) if target else observation(reason=target_reason),
         "T_P_wall": observation(solve_wall_s) if native == "optimal" and final else observation(reason="not_reached"),
-        "endpoint_clock": "internal_raw_pending_clock_review",
+        "T_first_internal": observation(first["internal_s"]) if first else observation(reason=first_reason),
+        "T_G_internal": observation(target["internal_s"]) if target else observation(reason=target_reason),
+        "T_P_internal": observation(internal_s) if native == "optimal" and final else observation(reason="not_reached"),
+        "endpoint_clock": "external_monotonic_perf_counter",
         "callback_total_s": handler.callback_s,
         "U_final": upper, "L_final": lower,
         "gap_abs": observation(gap, "bounds_unavailable"),
@@ -148,7 +153,7 @@ def _solve(model, matrix, costs, reference_cost, directory, *, start, overrides=
         "original_variables": len(costs), "original_constraints": len(matrix),
         "transformed_variables_final": model.getNVars(), "transformed_constraints_final": model.getNConss(),
         "presolve_s": observation(model.getPresolvingTime()),
-        "peak_rss_bytes": observation(reason="not_instrumented"),
+        "peak_rss_bytes": get_peak_rss_bytes(),
         "scip_version": ".".join(str(f()) for f in (model.getMajorVersion, model.getMinorVersion, model.getTechVersion)),
         "requested_parameters": parameters,
     }

@@ -10,11 +10,28 @@ from .generator import describe, fingerprint
 
 VERSION = "0.3.0"
 KEYS = {"m", "n", "k", "rho", "seed"}
+OPTIONAL_KEYS = {"cost_mode", "cost_min", "cost_max"}
+COST_MODES = ("unit", "weighted_class", "weighted_independent")
+
+
+def _cost_settings(config):
+    mode = config.get("cost_mode", "unit")
+    if mode not in COST_MODES:
+        raise ValueError(f"cost_mode deve ser um de {COST_MODES}")
+    cmin = config.get("cost_min", 1 if mode == "unit" else 1)
+    cmax = config.get("cost_max", 1 if mode == "unit" else 100)
+    if type(cmin) is not int or type(cmax) is not int or cmin < 1 or cmax < cmin:
+        raise ValueError("cost_min e cost_max devem ser inteiros positivos com cost_min <= cost_max")
+    if mode == "unit" and (cmin != 1 or cmax != 1):
+        raise ValueError("cost_mode='unit' exige custos iguais a 1")
+    return mode, cmin, cmax
 
 
 def check_config(config):
-    if not isinstance(config, dict) or set(config) != KEYS:
-        raise ValueError(f"Campos exigidos: {sorted(KEYS)}")
+    if not isinstance(config, dict):
+        raise ValueError("Configuração deve ser dicionário")
+    if not KEYS.issubset(config) or not set(config).issubset(KEYS | OPTIONAL_KEYS):
+        raise ValueError(f"Campos exigidos: {sorted(KEYS)}; opcionais: {sorted(OPTIONAL_KEYS)}")
     for key in KEYS - {"rho"}:
         if type(config[key]) is not int:
             raise ValueError(f"{key} deve ser inteiro")
@@ -29,6 +46,7 @@ def check_config(config):
     q = n if rho == 0 else n // 2
     if q > math.comb(m, k) or q * k < m:
         raise ValueError("Número de suportes ou cobertura matematicamente inviável")
+    _cost_settings(config)
     return q
 
 
@@ -81,9 +99,17 @@ def generate(config, *, timings=None):
         if reason is None:
             classes = [i for i in range(q) for _ in range(n // q)]
             rng.shuffle(classes)
+            mode, cmin, cmax = _cost_settings(config)
+            if mode == "unit":
+                costs = [1] * n
+            elif mode == "weighted_class":
+                class_costs = [rng.randint(cmin, cmax) for _ in range(q)]
+                costs = [class_costs[c] for c in classes]
+            else:
+                costs = [rng.randint(cmin, cmax) for _ in range(n)]
             matrix = [[int(i in seen_support) for seen_support in (supports[c] for c in classes)]
                       for i in range(m)]
-            record.update(status="generated", matrix=matrix, costs=[1] * n,
+            record.update(status="generated", matrix=matrix, costs=costs,
                           supports=[list(s) for s in supports], classes=classes,
                           representative_cover=[classes.index(c) for c in range(q)])
             desc_start = perf_counter()
@@ -107,8 +133,18 @@ def validate(record):
     matrix, costs = record["matrix"], record["costs"]
     if len(matrix) != m or any(len(row) != n or any(type(v) is not int or v not in (0, 1) for v in row) for row in matrix):
         raise ValueError("Matriz inválida")
-    if len(costs) != n or any(type(c) is not int or c != 1 for c in costs):
+    mode, cmin, cmax = _cost_settings(record["config"])
+    if len(costs) != n or any(type(c) is not int or not cmin <= c <= cmax for c in costs):
+        raise ValueError("Custos fora da faixa permitida")
+    if mode == "unit" and any(c != 1 for c in costs):
         raise ValueError("Custos devem ser unitários")
+    if mode == "weighted_class":
+        classes = record["classes"]
+        seen_class_cost = {}
+        for j, c in enumerate(classes):
+            if c in seen_class_cost and seen_class_cost[c] != costs[j]:
+                raise ValueError("Custos devem ser iguais dentro da mesma classe")
+            seen_class_cost[c] = costs[j]
     columns = [tuple(i for i in range(m) if matrix[i][j]) for j in range(n)]
     counts = Counter(columns)
     if any(len(s) != k for s in columns) or len(counts) != q or set(counts.values()) != {n // q}:

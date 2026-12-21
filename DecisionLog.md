@@ -30,7 +30,12 @@ Registro único de decisões metodológicas e técnicas. Consolida o **Canvas de
 | **D-018** | 12/08 | Recomendar formalização de plano de trabalho revisado com a coordenação | Pendência administrativa | 🟡 |
 | **D-019** | 12/08 | Criação do repositório com Ana e Leandro Mundim como colaboradores | Repositório GitHub | ✅ |
 | **D-020** | 15/12 | **Reorganização do repo pelo MOA e escopo até o marco de 20/12 (Artefatos 1–5):** limpar `tmp/`, arquivar docs redundantes em `docs/arquivo/`, centralizar na raiz sem commits automáticos | `README.md`, `ExperimentalDesign.md`, `ResearchNotebook.md`, `docs/arquivo/` | ✅ |
-| **D-021** | 15/12 | **Stack definitiva: SCIP/PySCIPOpt + OR-Tools (sem MiniZinc):** mantém base verificada do SCIP (`solver.py`, 32 testes) e adota apenas OR-Tools como complemento, removendo MiniZinc do escopo *(substitui D-004 e orienta A-003)* | `ExperimentalDesign.md`, `requirements.txt`, `src/setcover/` | 🟡 |
+| **D-021** | 15/12 | **Stack definitiva: SCIP/PySCIPOpt + OR-Tools CP-SAT (sem MiniZinc):** mantém base verificada do SCIP e compara diretamente com `OR-Tools CP-SAT` em métricas comuns *(substitui D-004)* | `ExperimentalDesign.md`, `requirements.txt`, `src/setcover/` | ✅ |
+| **D-022** | 17/12 | **Dois regimes de custo (Unitário e Ponderado/WSCP):** Experimento 1 com $c_j=1$ (isola duplicação/densidade); Experimento 2 com custos $[1,100]$ (`weighted_class` e `weighted_independent`) para comparar efeito da estrutura de custos e alinhar à OR-Library *(fecha A-002)* | `ExperimentalDesign.md`, `factorial.py`, `solution.py` | ✅ |
+| **D-023** | 17/12 | **Comparação acadêmica entre paradigmas (SCIP MIP vs OR-Tools CP-SAT):** comparação pareada por instância usando relógio monotônico externo (`perf_counter`), `T_G_wall`, `T_P_wall`, `U_final`, `L_final`, `gap` e *performance profiles* de Dolan & Moré (2002) *(fecha A-003)* | `ExperimentalDesign.md`, `cpsat_solver.py`, `solver.py` | ✅ |
+| **D-024** | 17/12 | **Definição oficial MIPLIB 2017 (`easy`/`hard`/`open`):** `easy` (< 1 h *default*), `hard` (factível, sem prova em 1 h), `open` (ótimo desconhecido, `*`) *(fecha A-008)* | `ExperimentalDesign.md` | ✅ |
+| **D-025** | 17/12 | **Propriedades controláveis de Bowly et al. (2020) e limites no SCP:** codificação primal-dual sofre degenerescência (32,5% em LP) e não garante otimalidade em SCP binário sem folga complementar nas linhas *(fecha A-010)* | `docs/bibliografia/fichamentos/bowly-2020.md` | ✅ |
+| **D-026** | 18/12 | **Paralelismo controlado (`workers=8`), horizonte `300 s`/`600 s` e registro de recursos no início:** após observar timeouts em `120 s` com 1 thread (`200x800`), adota-se `8` workers (em CPU de 12 threads / 15,7 GB RAM), piloto com `(100,400)` e `(150,600)` a `300 s`, principal a `600 s`, e captura automática de hardware/RAM/threads em `campaign_resources.json` e `environment.json` | `ExperimentalDesign.md`, `resources.py`, `pilot.json`, `main.json` | ✅ |
 
 ---
 
@@ -50,12 +55,12 @@ Registro único de decisões metodológicas e técnicas. Consolida o **Canvas de
 | ID | Questão | Status / Evidência levantada até 15/12 | Próxima ação |
 | :--- | :--- | :--- | :--- |
 | **A-001** | Contexto de aplicação (aeroportos / antivírus / M06) | Se não houver matriz real fechada até 20/12, usar subconjunto puro `set_covering` da MIPLIB 2017 (`MIPLIBing`) + OR-Library | Confirmar disponibilidade de dados reais ou fechar via `MIPLIBing` |
-| **A-002** | SCP clássico ($c=1$) ou ponderado (WSCP)? | Núcleo fatorial v0.3 usa $c=1$ para isolar simetria de colunas; OR-Library / Vasko (2025) usam WSCP $[1,100]$ | Confirmar se custos heterogêneos entram como braço extra ou apenas na validação externa |
-| **A-003** | Papel exato do OR-Tools junto ao SCIP/PySCIPOpt | MiniZinc descartado (`D-021`). Definir se OR-Tools entra com **CP-SAT** (comparação de tempos primal/prova) ou wrapper linear | Definir escopo do `ortools` antes da implementação do executor estendido |
+| **A-002** | SCP clássico ($c=1$) ou ponderado (WSCP)? | → **D-022** (ambos os regimes serão executados) | — |
+| **A-003** | Papel exato do OR-Tools junto ao SCIP/PySCIPOpt | → **D-023** (comparação pareada SCIP MIP vs OR-Tools CP-SAT) | — |
 | **A-004** | Nº de réplicas por célula do fatorial | Candidato em `ExperimentalDesign.md`: 3 no piloto, 20 (ou 10) na principal | Calibrar após piloto |
 | **A-005** | Limite de tempo por execução | Candidato: `120 s` (piloto), `600 s` (principal) | Calibrar após piloto e corrigir escala de relógio (`D17`) |
 | **A-006** | Autoria do artigo do CONIC | Projeto Frontera / Terras Raras separado (`D-002`) | Pendência externa |
 | **A-007** | Veículo definitivo de publicação | SBPO 2027 (alvo principal), CPAIOR 2027 ext. abstract (secundário) | Decidir após resultados |
-| **A-008** | Definição oficial `easy / hard / open` da MIPLIB 2017 | **Verificada:** `easy` (< 1 h com *default*), `hard` (factível, não provada em 1 h), `open` (ótimo desconhecido, marcado com `*`) | Documentado; pronto para migrar para `D-0xx` |
+| **A-008** | Definição oficial `easy / hard / open` da MIPLIB 2017 | → **D-024** | — |
 | **A-009** | Adequação da MIPLIB 2017 como benchmark externo de SCP | `thserra/MIPLIBing` filtra `tags=["set_covering"]` (~200 instâncias pós-presolve, muitas mistas) | Rodar script piloto `MIPLIBing` para contar instâncias *puras* de SCP |
-| **A-010** | Propriedades controláveis em Bowly et al. (2020) | **Verificada no PDF:** codificação primal-dual gera LPs contínuos com controle de densidade e graus, mas sofre degenerescência (32,5%) e não garante otimalidade em SCP binário sem folga complementar nas linhas | Documentado; pronto para fechar |
+| **A-010** | Propriedades controláveis em Bowly et al. (2020) | → **D-025** | — |

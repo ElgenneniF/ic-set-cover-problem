@@ -7,8 +7,8 @@ Painel operacional único no repositório, substituindo as tabelas dispersas de 
 Atualizado em **15/12/2026** (após análise dos materiais, verificação da suíte de testes e reorganização Parte 1):
 
 - **Parte 1 · Reorganização e Alinhamento MOA:** ●●●●● 100% (5 de 5 itens — estrutura limpa, docs raiz criados, refs atualizadas, testes validados; aguardando revisão para commit)
-- **Parte 2 · Bibliografia & Fichamentos:** ●○○○○ 20% (1 de 5 itens — 12 PDFs inventariados e 4 artigos centrais analisados; faltam os arquivos individuais em `docs/bibliografia/fichamentos/` e `matriz-literatura.md`)
-- **Parte 3 · Pipeline, Piloto & Validação Externa (até 20/12):** ●●○○○ 40% (2 de 5 itens — gerador v0.3 + modelo SCIP/verificador + 32 testes aprovados; faltam ajuste do relógio externo, piloto `MIPLIBing` / parser OR-Library, bateria fatorial e análise)
+- **Parte 2 · Bibliografia & Fichamentos:** ●●●●● 100% (5 de 5 itens — 5 fichamentos centrais validados em `docs/bibliografia/fichamentos/`, `matriz-literatura.md` criada, `referencias.bib` atualizado e `A-008`/`A-010` fechadas)
+- **Parte 3 · Pipeline, Piloto & Validação Externa (até 20/12):** ●●●●○ 80% (4 de 5 itens — `factorial.py` unitário+WSCP, `solution.py` Chvátal geral, `solver.py` com relógio externo, `cpsat_solver.py` OR-Tools, `run_campaign.py`, `orlibrary.py` + `run_orlibrary.py`, `pilot_miplibing.py` e `analyze_results.py` implementados e testados; falta executar a bateria completa e rodar validação externa com os arquivos baixados)
 
 ## 2. Trilha de Artefatos (Alvo até 20/12 = Artefatos 1–5)
 
@@ -29,20 +29,22 @@ Atualizado em **15/12/2026** (após análise dos materiais, verificação da su�
 - [x] Atualizar referências de caminho em `src/setcover/runner.py` e `scripts/gerar_acompanhamento.py`.
 - [x] Revalidar os 32 testes unitários.
 
-### Parte 2 — Fichamentos e Consolidação Bibliográfica *(Próxima)*
-- [ ] Produzir fichamentos individuais (1 página MOA) em `docs/bibliografia/fichamentos/` para **Vasko et al. (2025)**, **Bowly et al. (2020)**, **Akgün et al. (2020)**, **Chvátal (1979)** e **Bartz-Beielstein et al. (2020)**.
-- [ ] Consolidar `docs/bibliografia/matriz-literatura.md` e corrigir metadados pendentes em `referencias.bib` (Bowly 2020, Bartz-Beielstein v2, Vazirani 2001/2003).
-- [ ] Fechar decisões **A-008** e **A-010** no `DecisionLog.md` (migrar para `D-022`/`D-023`).
+### Parte 2 — Fichamentos e Consolidação Bibliográfica *(Concluída em 17/12)*
+- [x] Produzir fichamentos individuais (1 página MOA) em `docs/bibliografia/fichamentos/` para **Vasko et al. (2025)**, **Bowly et al. (2020)**, **Akgün et al. (2020)**, **Chvátal (1979)** e **Bartz-Beielstein et al. (2020)**.
+- [x] Consolidar `docs/bibliografia/matriz-literatura.md` e corrigir metadados pendentes em `referencias.bib` (Bowly 2020, Bartz-Beielstein v2, Dolan & Moré 2002, Beasley 1990, Efron 1979).
+- [x] Fechar decisões **A-002**, **A-003**, **A-008** e **A-010** no `DecisionLog.md` (`D-022` a `D-025`).
 
 ### Parte 3 — Piloto, Validação Externa e Bateria (Marco 20/12)
-- [ ] Fechar **A-001** (aplicação/MIPLIB), **A-002** (unitário vs WSCP) e **A-003** (papel do `OR-Tools` junto ao `SCIP`).
-- [ ] Corrigir escala primária de tempo em `solver.py` (`perf_counter` externo), remover trava `m<=12, n<=20` para modo piloto/campanha e adicionar medição básica de RSS/watchdog.
-- [ ] Criar `scripts/pilot_miplibing.py` (testar `set_covering` na MIPLIB 2017) e importador **OR-Library** (`scripts/` ou `src/setcover/`).
-- [ ] Executar piloto de calibração (`results/pilot/`), congelar parâmetros, rodar bateria principal (`results/main/`) e gerar tabelas/figuras de análise (`I_P`, `C`, curvas de ocorrência e validação externa).
+- [x] Fechar **A-002** (`D-022`: unitário + ponderado) e **A-003** (`D-023`: SCIP MIP vs OR-Tools CP-SAT).
+- [x] Corrigir escala primária de tempo em `solver.py` (`perf_counter` externo), liberar modo `pilot`/`main` em `runner.py` e implementar `cpsat_solver.py`.
+- [x] Criar `scripts/pilot_miplibing.py`, `src/setcover/orlibrary.py`, `scripts/run_orlibrary.py`, `scripts/run_campaign.py` e `scripts/analyze_results.py`.
+- [ ] Baixar instâncias OR-Library para `data/raw/orlibrary/` (ou instalar `MIPLIBing`) e fechar **A-001** / **A-009**.
+- [ ] Executar piloto completo (`results/pilot/`), calibrar dimensões $(m, n)$ e rodar bateria principal (`results/main/`) + `analyze_results.py`.
 
 ## 4. Registro de Sessões
 
 | Data | O que foi verificado / produzido | Próximo passo |
 | :--- | :--- | :--- |
 | **04/11/2026** | Implementação de engenharia (`factorial.py`, `solution.py`, `solver.py`, `runner.py`, 32 testes) em `.venv` com SCIP 10.0.2; detectado salto de 1 s no relógio interno | Revisar relógio e protocolo |
-| **15/12/2026** | Análise completa do acervo + buscas externas (`MIPLIBing`, OR-Library, refs ausentes) no artefato de conhecimento; Parte 1 de reorganização do repositório executada (sem commit) | Revisar reorganização + confirmar papel exato do OR-Tools (`A-003`) e iniciar Parte 2 (fichamentos) |
+| **18/12/2026** | Multi-worker (`workers=8`), horizonte `300 s`/`600 s` e registro automático de recursos (`resources.py`); execução do piloto `v2` (64 runs) | Analisar piloto `v2` |
+| **19/12/2026** | Análise estatística do piloto `v2` ([relatorio-piloto-v2.md](reports/relatorio-piloto-v2.md)) e da recalibração `recal-unit-v1` + `recal-weighted-v1` ([relatorio-recalibracao-v1.md](reports/relatorio-recalibracao-v1.md)) | Congelar configs finais de `main` e rodar bateria principal + validação externa |
