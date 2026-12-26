@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "purpose": "pilot",
+  "backend": "cpsat",
+  "workers": 8,
+  "attempt_id": "34f06d75-4928-4c02-a9aa-79e2724cf7ac",
+  "previous_attempt": null,
+  "retry_reason": null,
+  "started_utc": "2026-12-19T15:53:00.011117+00:00",
+  "user_timezone": "America/Sao_Paulo",
+  "config": {
+    "m": 60,
+    "n": 240,
+    "k": 12,
+    "rho": 0.5,
+    "seed": 1702218212617184484,
+    "cost_mode": "unit"
+  },
+  "state": "started"
+}

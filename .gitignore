@@ -10,7 +10,6 @@ __pycache__/
 !/data/generated/.gitkeep
 /data/processed/*
 !/data/processed/.gitkeep
-/results/pilot/*
-!/results/pilot/.gitkeep
+/results/pilot/v1/
 /results/main/*
 !/results/main/.gitkeep

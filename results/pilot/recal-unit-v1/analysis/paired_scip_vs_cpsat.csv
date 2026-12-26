@@ -1,0 +1,2 @@
+metric,paired_instances,scip_mean,cpsat_mean,scip_median,cpsat_median,scip_faster_count,cpsat_faster_count,tie_count
+Y_P,16,55.6249996062503,161.42697221249983,25.978565200000048,160.23608999999988,11,4,1

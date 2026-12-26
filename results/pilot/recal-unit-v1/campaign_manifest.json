@@ -1,0 +1,364 @@
+{
+  "campaign": {
+    "phase": "pilot",
+    "master_seed": 202612191,
+    "workers": 8,
+    "time_limit_s": 300.0,
+    "replicates": 2,
+    "backends": [
+      "scip",
+      "cpsat"
+    ],
+    "sizes": [
+      {
+        "name": "60x240",
+        "m": 60,
+        "n": 240
+      },
+      {
+        "name": "80x320",
+        "m": 80,
+        "n": 320
+      }
+    ],
+    "densities": [
+      0.1,
+      0.2
+    ],
+    "rhos": [
+      0,
+      0.5
+    ],
+    "cost_regimes": [
+      {
+        "name": "unit",
+        "cost_mode": "unit"
+      }
+    ]
+  },
+  "effective_workers": 8,
+  "effective_time_limit_s": 300.0,
+  "initial_resources": {
+    "captured_utc": "2026-12-19T15:20:33Z",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "executable": "C:\\Users\\felip\\Documentos\\GitHub\\ic-set-cover-problem\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "logical_cpus": 12,
+    "allocated_resources": {
+      "workers": 8,
+      "time_limit_s": 300.0,
+      "memory_limit_mb": 2048.0
+    },
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "clock": {
+      "implementation": "QueryPerformanceCounter()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-07
+    },
+    "packages": {
+      "absl-py": "2.5.1",
+      "immutabledict": "4.3.1",
+      "numpy": "2.5.4",
+      "ortools": "9.15.6755",
+      "pandas": "3.1.2",
+      "pip": "24.3.1",
+      "protobuf": "6.33.6",
+      "PySCIPOpt": "6.2.1",
+      "python-dateutil": "4.0.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6"
+    },
+    "physical_ram_bytes": {
+      "value": 16849293312,
+      "missing_reason": null
+    },
+    "available_ram_bytes_at_start": {
+      "value": 8639479808,
+      "missing_reason": null
+    },
+    "memory_load_percent_at_start": 48
+  },
+  "total_instances": 16,
+  "schedule": [
+    {
+      "phase": "pilot",
+      "size": "80x320",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "80x320__d0.10__rho0__cost-unit",
+      "config": {
+        "m": 80,
+        "n": 320,
+        "k": 8,
+        "rho": 0,
+        "seed": 14203882707798607228,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "80x320",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "80x320__d0.10__rho0.5__cost-unit",
+      "config": {
+        "m": 80,
+        "n": 320,
+        "k": 8,
+        "rho": 0.5,
+        "seed": 10948695048226560542,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "60x240",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "60x240__d0.20__rho0.5__cost-unit",
+      "config": {
+        "m": 60,
+        "n": 240,
+        "k": 12,
+        "rho": 0.5,
+        "seed": 13873304590358002701,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "60x240",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "60x240__d0.10__rho0.5__cost-unit",
+      "config": {
+        "m": 60,
+        "n": 240,
+        "k": 6,
+        "rho": 0.5,
+        "seed": 6063090100744006038,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "80x320",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "80x320__d0.20__rho0.5__cost-unit",
+      "config": {
+        "m": 80,
+        "n": 320,
+        "k": 16,
+        "rho": 0.5,
+        "seed": 12068225722248787989,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "80x320",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "80x320__d0.20__rho0__cost-unit",
+      "config": {
+        "m": 80,
+        "n": 320,
+        "k": 16,
+        "rho": 0,
+        "seed": 5951790472796961490,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "60x240",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "60x240__d0.10__rho0__cost-unit",
+      "config": {
+        "m": 60,
+        "n": 240,
+        "k": 6,
+        "rho": 0,
+        "seed": 2944015830850587685,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "60x240",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "60x240__d0.20__rho0__cost-unit",
+      "config": {
+        "m": 60,
+        "n": 240,
+        "k": 12,
+        "rho": 0,
+        "seed": 10262459342602100099,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "60x240",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "60x240__d0.20__rho0.5__cost-unit",
+      "config": {
+        "m": 60,
+        "n": 240,
+        "k": 12,
+        "rho": 0.5,
+        "seed": 1702218212617184484,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "80x320",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "80x320__d0.20__rho0__cost-unit",
+      "config": {
+        "m": 80,
+        "n": 320,
+        "k": 16,
+        "rho": 0,
+        "seed": 11933918997995881141,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "80x320",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "80x320__d0.10__rho0__cost-unit",
+      "config": {
+        "m": 80,
+        "n": 320,
+        "k": 8,
+        "rho": 0,
+        "seed": 11151698483264274328,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "60x240",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "60x240__d0.20__rho0__cost-unit",
+      "config": {
+        "m": 60,
+        "n": 240,
+        "k": 12,
+        "rho": 0,
+        "seed": 11735930804204095717,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "80x320",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "80x320__d0.10__rho0.5__cost-unit",
+      "config": {
+        "m": 80,
+        "n": 320,
+        "k": 8,
+        "rho": 0.5,
+        "seed": 13314801691843182629,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "60x240",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "60x240__d0.10__rho0.5__cost-unit",
+      "config": {
+        "m": 60,
+        "n": 240,
+        "k": 6,
+        "rho": 0.5,
+        "seed": 8748376211009150730,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "80x320",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "80x320__d0.20__rho0.5__cost-unit",
+      "config": {
+        "m": 80,
+        "n": 320,
+        "k": 16,
+        "rho": 0.5,
+        "seed": 11956857128346379942,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "60x240",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "60x240__d0.10__rho0__cost-unit",
+      "config": {
+        "m": 60,
+        "n": 240,
+        "k": 6,
+        "rho": 0,
+        "seed": 5948535567594517286,
+        "cost_mode": "unit"
+      }
+    }
+  ]
+}

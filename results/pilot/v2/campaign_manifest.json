@@ -1,0 +1,674 @@
+{
+  "campaign": {
+    "phase": "pilot",
+    "master_seed": 20261217,
+    "workers": 8,
+    "time_limit_s": 300.0,
+    "replicates": 2,
+    "backends": [
+      "scip",
+      "cpsat"
+    ],
+    "sizes": [
+      {
+        "name": "100x400",
+        "m": 100,
+        "n": 400
+      },
+      {
+        "name": "150x600",
+        "m": 150,
+        "n": 600
+      }
+    ],
+    "densities": [
+      0.1,
+      0.2
+    ],
+    "rhos": [
+      0,
+      0.5
+    ],
+    "cost_regimes": [
+      {
+        "name": "unit",
+        "cost_mode": "unit"
+      },
+      {
+        "name": "weighted_class",
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    ]
+  },
+  "effective_workers": 8,
+  "effective_time_limit_s": 300.0,
+  "initial_resources": {
+    "captured_utc": "2026-12-18T11:56:39Z",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "executable": "C:\\Users\\felip\\Documentos\\GitHub\\ic-set-cover-problem\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "logical_cpus": 12,
+    "allocated_resources": {
+      "workers": 8,
+      "time_limit_s": 300.0,
+      "memory_limit_mb": 2048.0
+    },
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "clock": {
+      "implementation": "QueryPerformanceCounter()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-07
+    },
+    "packages": {
+      "absl-py": "2.5.1",
+      "immutabledict": "4.3.1",
+      "numpy": "2.5.4",
+      "ortools": "9.15.6755",
+      "pandas": "3.1.2",
+      "pip": "24.3.1",
+      "protobuf": "6.33.6",
+      "PySCIPOpt": "6.2.1",
+      "python-dateutil": "4.0.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6"
+    },
+    "physical_ram_bytes": {
+      "value": 16849293312,
+      "missing_reason": null
+    },
+    "available_ram_bytes_at_start": {
+      "value": 10310840320,
+      "missing_reason": null
+    },
+    "memory_load_percent_at_start": 38
+  },
+  "total_instances": 32,
+  "schedule": [
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "150x600__d0.10__rho0__cost-unit",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 15,
+        "rho": 0,
+        "seed": 11918179139986151144,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "150x600__d0.20__rho0__cost-unit",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 30,
+        "rho": 0,
+        "seed": 6204697367882512684,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "150x600__d0.20__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 30,
+        "rho": 0.5,
+        "seed": 6245697435850530164,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "150x600__d0.20__rho0.5__cost-unit",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 30,
+        "rho": 0.5,
+        "seed": 12322523415493967920,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "150x600__d0.20__rho0__cost-weighted_class",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 30,
+        "rho": 0,
+        "seed": 14529828767815249825,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "100x400__d0.20__rho0__cost-weighted_class",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 20,
+        "rho": 0,
+        "seed": 9472758876179395585,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "100x400__d0.20__rho0__cost-unit",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 20,
+        "rho": 0,
+        "seed": 10419195151656847814,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "100x400__d0.20__rho0.5__cost-unit",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 20,
+        "rho": 0.5,
+        "seed": 213128797471785605,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "100x400__d0.10__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 10,
+        "rho": 0.5,
+        "seed": 17533989571688856294,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "150x600__d0.10__rho0__cost-weighted_class",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 15,
+        "rho": 0,
+        "seed": 882645245225591505,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "100x400__d0.10__rho0.5__cost-unit",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 10,
+        "rho": 0.5,
+        "seed": 17112141444349579505,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "100x400__d0.10__rho0__cost-unit",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 10,
+        "rho": 0,
+        "seed": 3360652497470611905,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 1,
+      "cell_id": "150x600__d0.10__rho0.5__cost-unit",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 15,
+        "rho": 0.5,
+        "seed": 4559793597736257656,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "100x400__d0.10__rho0__cost-weighted_class",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 10,
+        "rho": 0,
+        "seed": 15571981666481561606,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "150x600__d0.10__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 15,
+        "rho": 0.5,
+        "seed": 1662756643748169055,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "100x400__d0.20__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 20,
+        "rho": 0.5,
+        "seed": 5345878024528884132,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "150x600__d0.20__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 30,
+        "rho": 0.5,
+        "seed": 17317294742964792264,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "100x400__d0.20__rho0__cost-unit",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 20,
+        "rho": 0,
+        "seed": 12154293700747710625,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "100x400__d0.10__rho0.5__cost-unit",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 10,
+        "rho": 0.5,
+        "seed": 15001112071018945593,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "100x400__d0.20__rho0__cost-weighted_class",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 20,
+        "rho": 0,
+        "seed": 600131716600345185,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "100x400__d0.10__rho0__cost-weighted_class",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 10,
+        "rho": 0,
+        "seed": 4520757411070728324,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "100x400__d0.10__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 10,
+        "rho": 0.5,
+        "seed": 2944924762396909591,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "150x600__d0.10__rho0.5__cost-unit",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 15,
+        "rho": 0.5,
+        "seed": 17788784862076369332,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "100x400__d0.10__rho0__cost-unit",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 10,
+        "rho": 0,
+        "seed": 15355373519790174214,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "100x400__d0.20__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 20,
+        "rho": 0.5,
+        "seed": 740820846555486838,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "150x600__d0.20__rho0__cost-weighted_class",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 30,
+        "rho": 0,
+        "seed": 12762141025177182549,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "150x600__d0.20__rho0.5__cost-unit",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 30,
+        "rho": 0.5,
+        "seed": 15465892455869633252,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "150x600__d0.10__rho0__cost-weighted_class",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 15,
+        "rho": 0,
+        "seed": 8360953174757017244,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "100x400",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "100x400__d0.20__rho0.5__cost-unit",
+      "config": {
+        "m": 100,
+        "n": 400,
+        "k": 20,
+        "rho": 0.5,
+        "seed": 3350562113283047584,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "150x600__d0.20__rho0__cost-unit",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 30,
+        "rho": 0,
+        "seed": 4015457884499092446,
+        "cost_mode": "unit"
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "150x600__d0.10__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 15,
+        "rho": 0.5,
+        "seed": 1825067590585412077,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "150x600",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "unit",
+      "replicate": 2,
+      "cell_id": "150x600__d0.10__rho0__cost-unit",
+      "config": {
+        "m": 150,
+        "n": 600,
+        "k": 15,
+        "rho": 0,
+        "seed": 17221016112934372775,
+        "cost_mode": "unit"
+      }
+    }
+  ]
+}

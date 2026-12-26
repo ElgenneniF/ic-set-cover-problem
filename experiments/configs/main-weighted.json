@@ -1,0 +1,18 @@
+{
+  "phase": "main",
+  "status": "awaiting_go_nogo_approval",
+  "master_seed": 202612262,
+  "workers": 8,
+  "time_limit_s": 300.0,
+  "replicates": 15,
+  "backends": ["scip", "cpsat"],
+  "sizes": [
+    {"name": "400x1600", "m": 400, "n": 1600}
+  ],
+  "densities": [0.10, 0.20],
+  "rhos": [0, 0.5],
+  "cost_regimes": [
+    {"name": "weighted_class", "cost_mode": "weighted_class", "cost_min": 1, "cost_max": 100},
+    {"name": "weighted_independent", "cost_mode": "weighted_independent", "cost_min": 1, "cost_max": 100}
+  ]
+}

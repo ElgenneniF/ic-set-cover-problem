@@ -1,0 +1,17 @@
+{
+  "phase": "pilot",
+  "master_seed": 202612191,
+  "workers": 8,
+  "time_limit_s": 300.0,
+  "replicates": 2,
+  "backends": ["scip", "cpsat"],
+  "sizes": [
+    {"name": "60x240", "m": 60, "n": 240},
+    {"name": "80x320", "m": 80, "n": 320}
+  ],
+  "densities": [0.10, 0.20],
+  "rhos": [0, 0.5],
+  "cost_regimes": [
+    {"name": "unit", "cost_mode": "unit"}
+  ]
+}

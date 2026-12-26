@@ -1,0 +1,48 @@
+{
+  "captured_utc": "2026-12-18T13:17:52Z",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "C:\\Users\\felip\\Documentos\\GitHub\\ic-set-cover-problem\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "logical_cpus": 12,
+  "allocated_resources": {
+    "workers": 8,
+    "time_limit_s": 300.0,
+    "memory_limit_mb": null
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8",
+    "NUMEXPR_NUM_THREADS": "8"
+  },
+  "clock": {
+    "implementation": "QueryPerformanceCounter()",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-07
+  },
+  "packages": {
+    "absl-py": "2.5.1",
+    "immutabledict": "4.3.1",
+    "numpy": "2.5.4",
+    "ortools": "9.15.6755",
+    "pandas": "3.1.2",
+    "pip": "24.3.1",
+    "protobuf": "6.33.6",
+    "PySCIPOpt": "6.2.1",
+    "python-dateutil": "4.0.0",
+    "typing_extensions": "4.16.0",
+    "tzdata": "2026.6"
+  },
+  "physical_ram_bytes": {
+    "value": 16849293312,
+    "missing_reason": null
+  },
+  "available_ram_bytes_at_start": {
+    "value": 5426642944,
+    "missing_reason": null
+  },
+  "memory_load_percent_at_start": 67
+}

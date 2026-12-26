@@ -1,0 +1,708 @@
+{
+  "campaign": {
+    "phase": "pilot",
+    "master_seed": 202612192,
+    "workers": 8,
+    "time_limit_s": 300.0,
+    "replicates": 2,
+    "backends": [
+      "scip",
+      "cpsat"
+    ],
+    "sizes": [
+      {
+        "name": "300x1200",
+        "m": 300,
+        "n": 1200
+      },
+      {
+        "name": "400x1600",
+        "m": 400,
+        "n": 1600
+      }
+    ],
+    "densities": [
+      0.1,
+      0.2
+    ],
+    "rhos": [
+      0,
+      0.5
+    ],
+    "cost_regimes": [
+      {
+        "name": "weighted_class",
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      },
+      {
+        "name": "weighted_independent",
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    ]
+  },
+  "effective_workers": 8,
+  "effective_time_limit_s": 300.0,
+  "initial_resources": {
+    "captured_utc": "2026-12-19T16:18:58Z",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "executable": "C:\\Users\\felip\\Documentos\\GitHub\\ic-set-cover-problem\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "logical_cpus": 12,
+    "allocated_resources": {
+      "workers": 8,
+      "time_limit_s": 300.0,
+      "memory_limit_mb": 2048.0
+    },
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "clock": {
+      "implementation": "QueryPerformanceCounter()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-07
+    },
+    "packages": {
+      "absl-py": "2.5.1",
+      "immutabledict": "4.3.1",
+      "numpy": "2.5.4",
+      "ortools": "9.15.6755",
+      "pandas": "3.1.2",
+      "pip": "24.3.1",
+      "protobuf": "6.33.6",
+      "PySCIPOpt": "6.2.1",
+      "python-dateutil": "4.0.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6"
+    },
+    "physical_ram_bytes": {
+      "value": 16849293312,
+      "missing_reason": null
+    },
+    "available_ram_bytes_at_start": {
+      "value": 9900576768,
+      "missing_reason": null
+    },
+    "memory_load_percent_at_start": 41
+  },
+  "total_instances": 32,
+  "schedule": [
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "300x1200__d0.10__rho0__cost-weighted_class",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 30,
+        "rho": 0,
+        "seed": 16310978347441534233,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_independent",
+      "replicate": 1,
+      "cell_id": "300x1200__d0.10__rho0.5__cost-weighted_independent",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 30,
+        "rho": 0.5,
+        "seed": 8738995823463678108,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "300x1200__d0.10__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 30,
+        "rho": 0.5,
+        "seed": 10478799171615493234,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_independent",
+      "replicate": 1,
+      "cell_id": "400x1600__d0.20__rho0.5__cost-weighted_independent",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 80,
+        "rho": 0.5,
+        "seed": 7667287510711899471,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_independent",
+      "replicate": 1,
+      "cell_id": "400x1600__d0.10__rho0__cost-weighted_independent",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 40,
+        "rho": 0,
+        "seed": 2615233217613002106,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "400x1600__d0.10__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 40,
+        "rho": 0.5,
+        "seed": 5319694356637336346,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_independent",
+      "replicate": 1,
+      "cell_id": "400x1600__d0.10__rho0.5__cost-weighted_independent",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 40,
+        "rho": 0.5,
+        "seed": 42394730964263361,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_independent",
+      "replicate": 1,
+      "cell_id": "300x1200__d0.20__rho0__cost-weighted_independent",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 60,
+        "rho": 0,
+        "seed": 12462916813660478308,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "400x1600__d0.20__rho0__cost-weighted_class",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 80,
+        "rho": 0,
+        "seed": 17881458240415088395,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "300x1200__d0.20__rho0__cost-weighted_class",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 60,
+        "rho": 0,
+        "seed": 265574921017181332,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_independent",
+      "replicate": 1,
+      "cell_id": "300x1200__d0.10__rho0__cost-weighted_independent",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 30,
+        "rho": 0,
+        "seed": 17040766810238773731,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "400x1600__d0.10__rho0__cost-weighted_class",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 40,
+        "rho": 0,
+        "seed": 6231107208230332493,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "400x1600__d0.20__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 80,
+        "rho": 0.5,
+        "seed": 15754631354944457505,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 1,
+      "cell_id": "300x1200__d0.20__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 60,
+        "rho": 0.5,
+        "seed": 10914526605699561021,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_independent",
+      "replicate": 1,
+      "cell_id": "400x1600__d0.20__rho0__cost-weighted_independent",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 80,
+        "rho": 0,
+        "seed": 969269401338355387,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_independent",
+      "replicate": 1,
+      "cell_id": "300x1200__d0.20__rho0.5__cost-weighted_independent",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 60,
+        "rho": 0.5,
+        "seed": 13359031639047352238,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "400x1600__d0.20__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 80,
+        "rho": 0.5,
+        "seed": 7804680454683292201,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "400x1600__d0.10__rho0__cost-weighted_class",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 40,
+        "rho": 0,
+        "seed": 17756745796829577429,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_independent",
+      "replicate": 2,
+      "cell_id": "400x1600__d0.20__rho0.5__cost-weighted_independent",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 80,
+        "rho": 0.5,
+        "seed": 11850111992015127836,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "300x1200__d0.20__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 60,
+        "rho": 0.5,
+        "seed": 8123554492836249713,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "300x1200__d0.20__rho0__cost-weighted_class",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 60,
+        "rho": 0,
+        "seed": 10053751260411943224,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_independent",
+      "replicate": 2,
+      "cell_id": "400x1600__d0.10__rho0.5__cost-weighted_independent",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 40,
+        "rho": 0.5,
+        "seed": 9386210226255546076,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "300x1200__d0.10__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 30,
+        "rho": 0.5,
+        "seed": 6255464026506844987,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_independent",
+      "replicate": 2,
+      "cell_id": "300x1200__d0.10__rho0__cost-weighted_independent",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 30,
+        "rho": 0,
+        "seed": 18215815215024850644,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_independent",
+      "replicate": 2,
+      "cell_id": "300x1200__d0.10__rho0.5__cost-weighted_independent",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 30,
+        "rho": 0.5,
+        "seed": 1465233438785172421,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_independent",
+      "replicate": 2,
+      "cell_id": "400x1600__d0.10__rho0__cost-weighted_independent",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 40,
+        "rho": 0,
+        "seed": 17197302343779007578,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_independent",
+      "replicate": 2,
+      "cell_id": "400x1600__d0.20__rho0__cost-weighted_independent",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 80,
+        "rho": 0,
+        "seed": 18180966794086449036,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_independent",
+      "replicate": 2,
+      "cell_id": "300x1200__d0.20__rho0__cost-weighted_independent",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 60,
+        "rho": 0,
+        "seed": 16919072955997440548,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.2,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "400x1600__d0.20__rho0__cost-weighted_class",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 80,
+        "rho": 0,
+        "seed": 8569621205327009335,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.2,
+      "rho": 0.5,
+      "cost_regime": "weighted_independent",
+      "replicate": 2,
+      "cell_id": "300x1200__d0.20__rho0.5__cost-weighted_independent",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 60,
+        "rho": 0.5,
+        "seed": 5493029924910334136,
+        "cost_mode": "weighted_independent",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "400x1600",
+      "density": 0.1,
+      "rho": 0.5,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "400x1600__d0.10__rho0.5__cost-weighted_class",
+      "config": {
+        "m": 400,
+        "n": 1600,
+        "k": 40,
+        "rho": 0.5,
+        "seed": 16578111160794355915,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    },
+    {
+      "phase": "pilot",
+      "size": "300x1200",
+      "density": 0.1,
+      "rho": 0,
+      "cost_regime": "weighted_class",
+      "replicate": 2,
+      "cell_id": "300x1200__d0.10__rho0__cost-weighted_class",
+      "config": {
+        "m": 300,
+        "n": 1200,
+        "k": 30,
+        "rho": 0,
+        "seed": 9709562031277635081,
+        "cost_mode": "weighted_class",
+        "cost_min": 1,
+        "cost_max": 100
+      }
+    }
+  ]
+}

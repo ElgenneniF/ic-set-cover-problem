@@ -36,6 +36,7 @@ Registro único de decisões metodológicas e técnicas. Consolida o **Canvas de
 | **D-024** | 17/12 | **Definição oficial MIPLIB 2017 (`easy`/`hard`/`open`):** `easy` (< 1 h *default*), `hard` (factível, sem prova em 1 h), `open` (ótimo desconhecido, `*`) *(fecha A-008)* | `ExperimentalDesign.md` | ✅ |
 | **D-025** | 17/12 | **Propriedades controláveis de Bowly et al. (2020) e limites no SCP:** codificação primal-dual sofre degenerescência (32,5% em LP) e não garante otimalidade em SCP binário sem folga complementar nas linhas *(fecha A-010)* | `docs/bibliografia/fichamentos/bowly-2020.md` | ✅ |
 | **D-026** | 18/12 | **Paralelismo controlado (`workers=8`), horizonte `300 s`/`600 s` e registro de recursos no início:** após observar timeouts em `120 s` com 1 thread (`200x800`), adota-se `8` workers (em CPU de 12 threads / 15,7 GB RAM), piloto com `(100,400)` e `(150,600)` a `300 s`, principal a `600 s`, e captura automática de hardware/RAM/threads em `campaign_resources.json` e `environment.json` | `ExperimentalDesign.md`, `resources.py`, `pilot.json`, `main.json` | ✅ |
+| **D-027** | 26/12 | **Disponibilização dos dados brutos dos pilotos e formalização do parecer Go/No-Go:** `.gitignore` ajustado para versionar `results/pilot/v2`, `recal-unit-v1` e `recal-weighted-v1` (mantendo `v1/` abortado ignorado); criado `reports/parecer-go-nogo-piloto.md` e configs candidatas `main-unit.json` / `main-weighted.json` aguardando aprovação da orientação (`A-011`) | `.gitignore`, `reports/parecer-go-nogo-piloto.md`, `experiments/configs/` | 🟡 |
 
 ---
 
@@ -64,3 +65,4 @@ Registro único de decisões metodológicas e técnicas. Consolida o **Canvas de
 | **A-008** | Definição oficial `easy / hard / open` da MIPLIB 2017 | → **D-024** | — |
 | **A-009** | Adequação da MIPLIB 2017 como benchmark externo de SCP | `thserra/MIPLIBing` filtra `tags=["set_covering"]` (~200 instâncias pós-presolve, muitas mistas) | Rodar script piloto `MIPLIBing` para contar instâncias *puras* de SCP |
 | **A-010** | Propriedades controláveis em Bowly et al. (2020) | → **D-025** | — |
+| **A-011** | Aprovação formal Go/No-Go da orientação para executar a bateria principal (`main-unit` e `main-weighted`) | Parecer consolidado em [parecer-go-nogo-piloto.md](reports/parecer-go-nogo-piloto.md) | Revisar com Ana Cristina Santos antes de rodar `scripts/run_main.py` |

@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "purpose": "pilot",
+  "backend": "scip",
+  "workers": 8,
+  "attempt_id": "ec4da104-55c1-44df-9587-cde8adce57a2",
+  "previous_attempt": null,
+  "retry_reason": null,
+  "started_utc": "2026-12-18T13:37:21.349858+00:00",
+  "user_timezone": "America/Sao_Paulo",
+  "config": {
+    "m": 150,
+    "n": 600,
+    "k": 15,
+    "rho": 0.5,
+    "seed": 17788784862076369332,
+    "cost_mode": "unit"
+  },
+  "state": "started"
+}

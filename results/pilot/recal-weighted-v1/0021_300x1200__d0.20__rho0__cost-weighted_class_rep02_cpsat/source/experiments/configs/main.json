@@ -1,0 +1,18 @@
+{
+  "phase": "main",
+  "status": "pending_pilot_calibration",
+  "master_seed": 20261220,
+  "workers": 8,
+  "time_limit_s": 600.0,
+  "replicates": 20,
+  "backends": ["scip", "cpsat"],
+  "sizes": [
+    {"name": "100x400_candidate", "m": 100, "n": 400}
+  ],
+  "densities": [0.10, 0.20],
+  "rhos": [0, 0.5],
+  "cost_regimes": [
+    {"name": "unit", "cost_mode": "unit"},
+    {"name": "weighted_class", "cost_mode": "weighted_class", "cost_min": 1, "cost_max": 100}
+  ]
+}

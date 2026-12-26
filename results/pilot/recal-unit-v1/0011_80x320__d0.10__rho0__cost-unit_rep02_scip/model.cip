@@ -1,0 +1,409 @@
+STATISTICS
+  Problem name     : scp-engineering
+  Variables        : 320 (320 binary, 0 integer, 0 implicit integer, 0 continuous)
+  Constraints      : 0 initial, 80 maximal
+OBJECTIVE
+  Sense            : minimize
+VARIABLES
+  [binary] <x_0>: obj=1, original bounds=[0,1]
+  [binary] <x_1>: obj=1, original bounds=[0,1]
+  [binary] <x_2>: obj=1, original bounds=[0,1]
+  [binary] <x_3>: obj=1, original bounds=[0,1]
+  [binary] <x_4>: obj=1, original bounds=[0,1]
+  [binary] <x_5>: obj=1, original bounds=[0,1]
+  [binary] <x_6>: obj=1, original bounds=[0,1]
+  [binary] <x_7>: obj=1, original bounds=[0,1]
+  [binary] <x_8>: obj=1, original bounds=[0,1]
+  [binary] <x_9>: obj=1, original bounds=[0,1]
+  [binary] <x_10>: obj=1, original bounds=[0,1]
+  [binary] <x_11>: obj=1, original bounds=[0,1]
+  [binary] <x_12>: obj=1, original bounds=[0,1]
+  [binary] <x_13>: obj=1, original bounds=[0,1]
+  [binary] <x_14>: obj=1, original bounds=[0,1]
+  [binary] <x_15>: obj=1, original bounds=[0,1]
+  [binary] <x_16>: obj=1, original bounds=[0,1]
+  [binary] <x_17>: obj=1, original bounds=[0,1]
+  [binary] <x_18>: obj=1, original bounds=[0,1]
+  [binary] <x_19>: obj=1, original bounds=[0,1]
+  [binary] <x_20>: obj=1, original bounds=[0,1]
+  [binary] <x_21>: obj=1, original bounds=[0,1]
+  [binary] <x_22>: obj=1, original bounds=[0,1]
+  [binary] <x_23>: obj=1, original bounds=[0,1]
+  [binary] <x_24>: obj=1, original bounds=[0,1]
+  [binary] <x_25>: obj=1, original bounds=[0,1]
+  [binary] <x_26>: obj=1, original bounds=[0,1]
+  [binary] <x_27>: obj=1, original bounds=[0,1]
+  [binary] <x_28>: obj=1, original bounds=[0,1]
+  [binary] <x_29>: obj=1, original bounds=[0,1]
+  [binary] <x_30>: obj=1, original bounds=[0,1]
+  [binary] <x_31>: obj=1, original bounds=[0,1]
+  [binary] <x_32>: obj=1, original bounds=[0,1]
+  [binary] <x_33>: obj=1, original bounds=[0,1]
+  [binary] <x_34>: obj=1, original bounds=[0,1]
+  [binary] <x_35>: obj=1, original bounds=[0,1]
+  [binary] <x_36>: obj=1, original bounds=[0,1]
+  [binary] <x_37>: obj=1, original bounds=[0,1]
+  [binary] <x_38>: obj=1, original bounds=[0,1]
+  [binary] <x_39>: obj=1, original bounds=[0,1]
+  [binary] <x_40>: obj=1, original bounds=[0,1]
+  [binary] <x_41>: obj=1, original bounds=[0,1]
+  [binary] <x_42>: obj=1, original bounds=[0,1]
+  [binary] <x_43>: obj=1, original bounds=[0,1]
+  [binary] <x_44>: obj=1, original bounds=[0,1]
+  [binary] <x_45>: obj=1, original bounds=[0,1]
+  [binary] <x_46>: obj=1, original bounds=[0,1]
+  [binary] <x_47>: obj=1, original bounds=[0,1]
+  [binary] <x_48>: obj=1, original bounds=[0,1]
+  [binary] <x_49>: obj=1, original bounds=[0,1]
+  [binary] <x_50>: obj=1, original bounds=[0,1]
+  [binary] <x_51>: obj=1, original bounds=[0,1]
+  [binary] <x_52>: obj=1, original bounds=[0,1]
+  [binary] <x_53>: obj=1, original bounds=[0,1]
+  [binary] <x_54>: obj=1, original bounds=[0,1]
+  [binary] <x_55>: obj=1, original bounds=[0,1]
+  [binary] <x_56>: obj=1, original bounds=[0,1]
+  [binary] <x_57>: obj=1, original bounds=[0,1]
+  [binary] <x_58>: obj=1, original bounds=[0,1]
+  [binary] <x_59>: obj=1, original bounds=[0,1]
+  [binary] <x_60>: obj=1, original bounds=[0,1]
+  [binary] <x_61>: obj=1, original bounds=[0,1]
+  [binary] <x_62>: obj=1, original bounds=[0,1]
+  [binary] <x_63>: obj=1, original bounds=[0,1]
+  [binary] <x_64>: obj=1, original bounds=[0,1]
+  [binary] <x_65>: obj=1, original bounds=[0,1]
+  [binary] <x_66>: obj=1, original bounds=[0,1]
+  [binary] <x_67>: obj=1, original bounds=[0,1]
+  [binary] <x_68>: obj=1, original bounds=[0,1]
+  [binary] <x_69>: obj=1, original bounds=[0,1]
+  [binary] <x_70>: obj=1, original bounds=[0,1]
+  [binary] <x_71>: obj=1, original bounds=[0,1]
+  [binary] <x_72>: obj=1, original bounds=[0,1]
+  [binary] <x_73>: obj=1, original bounds=[0,1]
+  [binary] <x_74>: obj=1, original bounds=[0,1]
+  [binary] <x_75>: obj=1, original bounds=[0,1]
+  [binary] <x_76>: obj=1, original bounds=[0,1]
+  [binary] <x_77>: obj=1, original bounds=[0,1]
+  [binary] <x_78>: obj=1, original bounds=[0,1]
+  [binary] <x_79>: obj=1, original bounds=[0,1]
+  [binary] <x_80>: obj=1, original bounds=[0,1]
+  [binary] <x_81>: obj=1, original bounds=[0,1]
+  [binary] <x_82>: obj=1, original bounds=[0,1]
+  [binary] <x_83>: obj=1, original bounds=[0,1]
+  [binary] <x_84>: obj=1, original bounds=[0,1]
+  [binary] <x_85>: obj=1, original bounds=[0,1]
+  [binary] <x_86>: obj=1, original bounds=[0,1]
+  [binary] <x_87>: obj=1, original bounds=[0,1]
+  [binary] <x_88>: obj=1, original bounds=[0,1]
+  [binary] <x_89>: obj=1, original bounds=[0,1]
+  [binary] <x_90>: obj=1, original bounds=[0,1]
+  [binary] <x_91>: obj=1, original bounds=[0,1]
+  [binary] <x_92>: obj=1, original bounds=[0,1]
+  [binary] <x_93>: obj=1, original bounds=[0,1]
+  [binary] <x_94>: obj=1, original bounds=[0,1]
+  [binary] <x_95>: obj=1, original bounds=[0,1]
+  [binary] <x_96>: obj=1, original bounds=[0,1]
+  [binary] <x_97>: obj=1, original bounds=[0,1]
+  [binary] <x_98>: obj=1, original bounds=[0,1]
+  [binary] <x_99>: obj=1, original bounds=[0,1]
+  [binary] <x_100>: obj=1, original bounds=[0,1]
+  [binary] <x_101>: obj=1, original bounds=[0,1]
+  [binary] <x_102>: obj=1, original bounds=[0,1]
+  [binary] <x_103>: obj=1, original bounds=[0,1]
+  [binary] <x_104>: obj=1, original bounds=[0,1]
+  [binary] <x_105>: obj=1, original bounds=[0,1]
+  [binary] <x_106>: obj=1, original bounds=[0,1]
+  [binary] <x_107>: obj=1, original bounds=[0,1]
+  [binary] <x_108>: obj=1, original bounds=[0,1]
+  [binary] <x_109>: obj=1, original bounds=[0,1]
+  [binary] <x_110>: obj=1, original bounds=[0,1]
+  [binary] <x_111>: obj=1, original bounds=[0,1]
+  [binary] <x_112>: obj=1, original bounds=[0,1]
+  [binary] <x_113>: obj=1, original bounds=[0,1]
+  [binary] <x_114>: obj=1, original bounds=[0,1]
+  [binary] <x_115>: obj=1, original bounds=[0,1]
+  [binary] <x_116>: obj=1, original bounds=[0,1]
+  [binary] <x_117>: obj=1, original bounds=[0,1]
+  [binary] <x_118>: obj=1, original bounds=[0,1]
+  [binary] <x_119>: obj=1, original bounds=[0,1]
+  [binary] <x_120>: obj=1, original bounds=[0,1]
+  [binary] <x_121>: obj=1, original bounds=[0,1]
+  [binary] <x_122>: obj=1, original bounds=[0,1]
+  [binary] <x_123>: obj=1, original bounds=[0,1]
+  [binary] <x_124>: obj=1, original bounds=[0,1]
+  [binary] <x_125>: obj=1, original bounds=[0,1]
+  [binary] <x_126>: obj=1, original bounds=[0,1]
+  [binary] <x_127>: obj=1, original bounds=[0,1]
+  [binary] <x_128>: obj=1, original bounds=[0,1]
+  [binary] <x_129>: obj=1, original bounds=[0,1]
+  [binary] <x_130>: obj=1, original bounds=[0,1]
+  [binary] <x_131>: obj=1, original bounds=[0,1]
+  [binary] <x_132>: obj=1, original bounds=[0,1]
+  [binary] <x_133>: obj=1, original bounds=[0,1]
+  [binary] <x_134>: obj=1, original bounds=[0,1]
+  [binary] <x_135>: obj=1, original bounds=[0,1]
+  [binary] <x_136>: obj=1, original bounds=[0,1]
+  [binary] <x_137>: obj=1, original bounds=[0,1]
+  [binary] <x_138>: obj=1, original bounds=[0,1]
+  [binary] <x_139>: obj=1, original bounds=[0,1]
+  [binary] <x_140>: obj=1, original bounds=[0,1]
+  [binary] <x_141>: obj=1, original bounds=[0,1]
+  [binary] <x_142>: obj=1, original bounds=[0,1]
+  [binary] <x_143>: obj=1, original bounds=[0,1]
+  [binary] <x_144>: obj=1, original bounds=[0,1]
+  [binary] <x_145>: obj=1, original bounds=[0,1]
+  [binary] <x_146>: obj=1, original bounds=[0,1]
+  [binary] <x_147>: obj=1, original bounds=[0,1]
+  [binary] <x_148>: obj=1, original bounds=[0,1]
+  [binary] <x_149>: obj=1, original bounds=[0,1]
+  [binary] <x_150>: obj=1, original bounds=[0,1]
+  [binary] <x_151>: obj=1, original bounds=[0,1]
+  [binary] <x_152>: obj=1, original bounds=[0,1]
+  [binary] <x_153>: obj=1, original bounds=[0,1]
+  [binary] <x_154>: obj=1, original bounds=[0,1]
+  [binary] <x_155>: obj=1, original bounds=[0,1]
+  [binary] <x_156>: obj=1, original bounds=[0,1]
+  [binary] <x_157>: obj=1, original bounds=[0,1]
+  [binary] <x_158>: obj=1, original bounds=[0,1]
+  [binary] <x_159>: obj=1, original bounds=[0,1]
+  [binary] <x_160>: obj=1, original bounds=[0,1]
+  [binary] <x_161>: obj=1, original bounds=[0,1]
+  [binary] <x_162>: obj=1, original bounds=[0,1]
+  [binary] <x_163>: obj=1, original bounds=[0,1]
+  [binary] <x_164>: obj=1, original bounds=[0,1]
+  [binary] <x_165>: obj=1, original bounds=[0,1]
+  [binary] <x_166>: obj=1, original bounds=[0,1]
+  [binary] <x_167>: obj=1, original bounds=[0,1]
+  [binary] <x_168>: obj=1, original bounds=[0,1]
+  [binary] <x_169>: obj=1, original bounds=[0,1]
+  [binary] <x_170>: obj=1, original bounds=[0,1]
+  [binary] <x_171>: obj=1, original bounds=[0,1]
+  [binary] <x_172>: obj=1, original bounds=[0,1]
+  [binary] <x_173>: obj=1, original bounds=[0,1]
+  [binary] <x_174>: obj=1, original bounds=[0,1]
+  [binary] <x_175>: obj=1, original bounds=[0,1]
+  [binary] <x_176>: obj=1, original bounds=[0,1]
+  [binary] <x_177>: obj=1, original bounds=[0,1]
+  [binary] <x_178>: obj=1, original bounds=[0,1]
+  [binary] <x_179>: obj=1, original bounds=[0,1]
+  [binary] <x_180>: obj=1, original bounds=[0,1]
+  [binary] <x_181>: obj=1, original bounds=[0,1]
+  [binary] <x_182>: obj=1, original bounds=[0,1]
+  [binary] <x_183>: obj=1, original bounds=[0,1]
+  [binary] <x_184>: obj=1, original bounds=[0,1]
+  [binary] <x_185>: obj=1, original bounds=[0,1]
+  [binary] <x_186>: obj=1, original bounds=[0,1]
+  [binary] <x_187>: obj=1, original bounds=[0,1]
+  [binary] <x_188>: obj=1, original bounds=[0,1]
+  [binary] <x_189>: obj=1, original bounds=[0,1]
+  [binary] <x_190>: obj=1, original bounds=[0,1]
+  [binary] <x_191>: obj=1, original bounds=[0,1]
+  [binary] <x_192>: obj=1, original bounds=[0,1]
+  [binary] <x_193>: obj=1, original bounds=[0,1]
+  [binary] <x_194>: obj=1, original bounds=[0,1]
+  [binary] <x_195>: obj=1, original bounds=[0,1]
+  [binary] <x_196>: obj=1, original bounds=[0,1]
+  [binary] <x_197>: obj=1, original bounds=[0,1]
+  [binary] <x_198>: obj=1, original bounds=[0,1]
+  [binary] <x_199>: obj=1, original bounds=[0,1]
+  [binary] <x_200>: obj=1, original bounds=[0,1]
+  [binary] <x_201>: obj=1, original bounds=[0,1]
+  [binary] <x_202>: obj=1, original bounds=[0,1]
+  [binary] <x_203>: obj=1, original bounds=[0,1]
+  [binary] <x_204>: obj=1, original bounds=[0,1]
+  [binary] <x_205>: obj=1, original bounds=[0,1]
+  [binary] <x_206>: obj=1, original bounds=[0,1]
+  [binary] <x_207>: obj=1, original bounds=[0,1]
+  [binary] <x_208>: obj=1, original bounds=[0,1]
+  [binary] <x_209>: obj=1, original bounds=[0,1]
+  [binary] <x_210>: obj=1, original bounds=[0,1]
+  [binary] <x_211>: obj=1, original bounds=[0,1]
+  [binary] <x_212>: obj=1, original bounds=[0,1]
+  [binary] <x_213>: obj=1, original bounds=[0,1]
+  [binary] <x_214>: obj=1, original bounds=[0,1]
+  [binary] <x_215>: obj=1, original bounds=[0,1]
+  [binary] <x_216>: obj=1, original bounds=[0,1]
+  [binary] <x_217>: obj=1, original bounds=[0,1]
+  [binary] <x_218>: obj=1, original bounds=[0,1]
+  [binary] <x_219>: obj=1, original bounds=[0,1]
+  [binary] <x_220>: obj=1, original bounds=[0,1]
+  [binary] <x_221>: obj=1, original bounds=[0,1]
+  [binary] <x_222>: obj=1, original bounds=[0,1]
+  [binary] <x_223>: obj=1, original bounds=[0,1]
+  [binary] <x_224>: obj=1, original bounds=[0,1]
+  [binary] <x_225>: obj=1, original bounds=[0,1]
+  [binary] <x_226>: obj=1, original bounds=[0,1]
+  [binary] <x_227>: obj=1, original bounds=[0,1]
+  [binary] <x_228>: obj=1, original bounds=[0,1]
+  [binary] <x_229>: obj=1, original bounds=[0,1]
+  [binary] <x_230>: obj=1, original bounds=[0,1]
+  [binary] <x_231>: obj=1, original bounds=[0,1]
+  [binary] <x_232>: obj=1, original bounds=[0,1]
+  [binary] <x_233>: obj=1, original bounds=[0,1]
+  [binary] <x_234>: obj=1, original bounds=[0,1]
+  [binary] <x_235>: obj=1, original bounds=[0,1]
+  [binary] <x_236>: obj=1, original bounds=[0,1]
+  [binary] <x_237>: obj=1, original bounds=[0,1]
+  [binary] <x_238>: obj=1, original bounds=[0,1]
+  [binary] <x_239>: obj=1, original bounds=[0,1]
+  [binary] <x_240>: obj=1, original bounds=[0,1]
+  [binary] <x_241>: obj=1, original bounds=[0,1]
+  [binary] <x_242>: obj=1, original bounds=[0,1]
+  [binary] <x_243>: obj=1, original bounds=[0,1]
+  [binary] <x_244>: obj=1, original bounds=[0,1]
+  [binary] <x_245>: obj=1, original bounds=[0,1]
+  [binary] <x_246>: obj=1, original bounds=[0,1]
+  [binary] <x_247>: obj=1, original bounds=[0,1]
+  [binary] <x_248>: obj=1, original bounds=[0,1]
+  [binary] <x_249>: obj=1, original bounds=[0,1]
+  [binary] <x_250>: obj=1, original bounds=[0,1]
+  [binary] <x_251>: obj=1, original bounds=[0,1]
+  [binary] <x_252>: obj=1, original bounds=[0,1]
+  [binary] <x_253>: obj=1, original bounds=[0,1]
+  [binary] <x_254>: obj=1, original bounds=[0,1]
+  [binary] <x_255>: obj=1, original bounds=[0,1]
+  [binary] <x_256>: obj=1, original bounds=[0,1]
+  [binary] <x_257>: obj=1, original bounds=[0,1]
+  [binary] <x_258>: obj=1, original bounds=[0,1]
+  [binary] <x_259>: obj=1, original bounds=[0,1]
+  [binary] <x_260>: obj=1, original bounds=[0,1]
+  [binary] <x_261>: obj=1, original bounds=[0,1]
+  [binary] <x_262>: obj=1, original bounds=[0,1]
+  [binary] <x_263>: obj=1, original bounds=[0,1]
+  [binary] <x_264>: obj=1, original bounds=[0,1]
+  [binary] <x_265>: obj=1, original bounds=[0,1]
+  [binary] <x_266>: obj=1, original bounds=[0,1]
+  [binary] <x_267>: obj=1, original bounds=[0,1]
+  [binary] <x_268>: obj=1, original bounds=[0,1]
+  [binary] <x_269>: obj=1, original bounds=[0,1]
+  [binary] <x_270>: obj=1, original bounds=[0,1]
+  [binary] <x_271>: obj=1, original bounds=[0,1]
+  [binary] <x_272>: obj=1, original bounds=[0,1]
+  [binary] <x_273>: obj=1, original bounds=[0,1]
+  [binary] <x_274>: obj=1, original bounds=[0,1]
+  [binary] <x_275>: obj=1, original bounds=[0,1]
+  [binary] <x_276>: obj=1, original bounds=[0,1]
+  [binary] <x_277>: obj=1, original bounds=[0,1]
+  [binary] <x_278>: obj=1, original bounds=[0,1]
+  [binary] <x_279>: obj=1, original bounds=[0,1]
+  [binary] <x_280>: obj=1, original bounds=[0,1]
+  [binary] <x_281>: obj=1, original bounds=[0,1]
+  [binary] <x_282>: obj=1, original bounds=[0,1]
+  [binary] <x_283>: obj=1, original bounds=[0,1]
+  [binary] <x_284>: obj=1, original bounds=[0,1]
+  [binary] <x_285>: obj=1, original bounds=[0,1]
+  [binary] <x_286>: obj=1, original bounds=[0,1]
+  [binary] <x_287>: obj=1, original bounds=[0,1]
+  [binary] <x_288>: obj=1, original bounds=[0,1]
+  [binary] <x_289>: obj=1, original bounds=[0,1]
+  [binary] <x_290>: obj=1, original bounds=[0,1]
+  [binary] <x_291>: obj=1, original bounds=[0,1]
+  [binary] <x_292>: obj=1, original bounds=[0,1]
+  [binary] <x_293>: obj=1, original bounds=[0,1]
+  [binary] <x_294>: obj=1, original bounds=[0,1]
+  [binary] <x_295>: obj=1, original bounds=[0,1]
+  [binary] <x_296>: obj=1, original bounds=[0,1]
+  [binary] <x_297>: obj=1, original bounds=[0,1]
+  [binary] <x_298>: obj=1, original bounds=[0,1]
+  [binary] <x_299>: obj=1, original bounds=[0,1]
+  [binary] <x_300>: obj=1, original bounds=[0,1]
+  [binary] <x_301>: obj=1, original bounds=[0,1]
+  [binary] <x_302>: obj=1, original bounds=[0,1]
+  [binary] <x_303>: obj=1, original bounds=[0,1]
+  [binary] <x_304>: obj=1, original bounds=[0,1]
+  [binary] <x_305>: obj=1, original bounds=[0,1]
+  [binary] <x_306>: obj=1, original bounds=[0,1]
+  [binary] <x_307>: obj=1, original bounds=[0,1]
+  [binary] <x_308>: obj=1, original bounds=[0,1]
+  [binary] <x_309>: obj=1, original bounds=[0,1]
+  [binary] <x_310>: obj=1, original bounds=[0,1]
+  [binary] <x_311>: obj=1, original bounds=[0,1]
+  [binary] <x_312>: obj=1, original bounds=[0,1]
+  [binary] <x_313>: obj=1, original bounds=[0,1]
+  [binary] <x_314>: obj=1, original bounds=[0,1]
+  [binary] <x_315>: obj=1, original bounds=[0,1]
+  [binary] <x_316>: obj=1, original bounds=[0,1]
+  [binary] <x_317>: obj=1, original bounds=[0,1]
+  [binary] <x_318>: obj=1, original bounds=[0,1]
+  [binary] <x_319>: obj=1, original bounds=[0,1]
+CONSTRAINTS
+  [linear] <cover_0>: <x_10>[B] +<x_14>[B] +<x_22>[B] +<x_25>[B] +<x_43>[B] +<x_47>[B] +<x_66>[B] +<x_79>[B] +<x_90>[B] +<x_91>[B] +<x_100>[B] +<x_104>[B] +<x_118>[B] +<x_139>[B] +<x_163>[B] +<x_164>[B] +<x_175>[B] +<x_179>[B] +<x_187>[B] +<x_194>[B] +<x_209>[B] +<x_231>[B] +<x_236>[B] +<x_254>[B] +<x_267>[B] +<x_272>[B] +<x_284>[B] +<x_301>[B] >= 1;
+  [linear] <cover_1>: <x_5>[B] +<x_18>[B] +<x_36>[B] +<x_42>[B] +<x_46>[B] +<x_63>[B] +<x_66>[B] +<x_78>[B] +<x_80>[B] +<x_82>[B] +<x_105>[B] +<x_146>[B] +<x_147>[B] +<x_151>[B] +<x_165>[B] +<x_177>[B] +<x_183>[B] +<x_187>[B] +<x_197>[B] +<x_200>[B] +<x_225>[B] +<x_230>[B] +<x_236>[B] +<x_258>[B] +<x_275>[B] +<x_280>[B] +<x_282>[B] +<x_285>[B] +<x_299>[B] +<x_300>[B] +<x_318>[B] +<x_319>[B] >= 1;
+  [linear] <cover_2>: <x_22>[B] +<x_27>[B] +<x_40>[B] +<x_46>[B] +<x_48>[B] +<x_62>[B] +<x_72>[B] +<x_77>[B] +<x_99>[B] +<x_100>[B] +<x_120>[B] +<x_121>[B] +<x_123>[B] +<x_131>[B] +<x_158>[B] +<x_165>[B] +<x_169>[B] +<x_180>[B] +<x_202>[B] +<x_209>[B] +<x_216>[B] +<x_219>[B] +<x_220>[B] +<x_232>[B] +<x_237>[B] +<x_263>[B] +<x_264>[B] +<x_297>[B] +<x_314>[B] >= 1;
+  [linear] <cover_3>: <x_2>[B] +<x_4>[B] +<x_12>[B] +<x_19>[B] +<x_25>[B] +<x_31>[B] +<x_35>[B] +<x_37>[B] +<x_42>[B] +<x_43>[B] +<x_56>[B] +<x_58>[B] +<x_83>[B] +<x_84>[B] +<x_95>[B] +<x_104>[B] +<x_105>[B] +<x_106>[B] +<x_111>[B] +<x_130>[B] +<x_144>[B] +<x_150>[B] +<x_151>[B] +<x_158>[B] +<x_174>[B] +<x_182>[B] +<x_203>[B] +<x_228>[B] +<x_233>[B] +<x_234>[B] +<x_236>[B] +<x_242>[B] +<x_243>[B] +<x_244>[B] +<x_258>[B] +<x_265>[B] +<x_278>[B] +<x_314>[B] >= 1;
+  [linear] <cover_4>: <x_1>[B] +<x_13>[B] +<x_20>[B] +<x_34>[B] +<x_55>[B] +<x_70>[B] +<x_77>[B] +<x_91>[B] +<x_97>[B] +<x_110>[B] +<x_122>[B] +<x_123>[B] +<x_132>[B] +<x_153>[B] +<x_172>[B] +<x_188>[B] +<x_189>[B] +<x_199>[B] +<x_208>[B] +<x_210>[B] +<x_213>[B] +<x_239>[B] +<x_242>[B] +<x_248>[B] +<x_251>[B] +<x_254>[B] +<x_262>[B] +<x_263>[B] +<x_267>[B] +<x_268>[B] +<x_285>[B] +<x_296>[B] +<x_300>[B] +<x_306>[B] >= 1;
+  [linear] <cover_5>: <x_16>[B] +<x_20>[B] +<x_21>[B] +<x_31>[B] +<x_33>[B] +<x_59>[B] +<x_66>[B] +<x_89>[B] +<x_95>[B] +<x_112>[B] +<x_113>[B] +<x_119>[B] +<x_161>[B] +<x_163>[B] +<x_166>[B] +<x_183>[B] +<x_191>[B] +<x_197>[B] +<x_204>[B] +<x_206>[B] +<x_207>[B] +<x_211>[B] +<x_222>[B] +<x_227>[B] +<x_235>[B] +<x_251>[B] +<x_256>[B] +<x_260>[B] +<x_262>[B] +<x_293>[B] +<x_297>[B] +<x_301>[B] +<x_314>[B] >= 1;
+  [linear] <cover_6>: <x_0>[B] +<x_6>[B] +<x_7>[B] +<x_39>[B] +<x_49>[B] +<x_54>[B] +<x_64>[B] +<x_69>[B] +<x_74>[B] +<x_84>[B] +<x_86>[B] +<x_92>[B] +<x_94>[B] +<x_95>[B] +<x_113>[B] +<x_114>[B] +<x_121>[B] +<x_134>[B] +<x_136>[B] +<x_137>[B] +<x_139>[B] +<x_142>[B] +<x_144>[B] +<x_159>[B] +<x_164>[B] +<x_176>[B] +<x_177>[B] +<x_198>[B] +<x_213>[B] +<x_215>[B] +<x_216>[B] +<x_229>[B] +<x_272>[B] +<x_282>[B] +<x_287>[B] +<x_290>[B] +<x_298>[B] >= 1;
+  [linear] <cover_7>: <x_13>[B] +<x_23>[B] +<x_38>[B] +<x_45>[B] +<x_53>[B] +<x_74>[B] +<x_76>[B] +<x_79>[B] +<x_83>[B] +<x_87>[B] +<x_103>[B] +<x_104>[B] +<x_124>[B] +<x_128>[B] +<x_132>[B] +<x_141>[B] +<x_143>[B] +<x_155>[B] +<x_167>[B] +<x_174>[B] +<x_190>[B] +<x_232>[B] +<x_233>[B] +<x_234>[B] +<x_242>[B] +<x_260>[B] +<x_271>[B] +<x_292>[B] +<x_293>[B] +<x_301>[B] +<x_304>[B] >= 1;
+  [linear] <cover_8>: <x_10>[B] +<x_19>[B] +<x_38>[B] +<x_44>[B] +<x_47>[B] +<x_51>[B] +<x_67>[B] +<x_71>[B] +<x_74>[B] +<x_83>[B] +<x_102>[B] +<x_109>[B] +<x_119>[B] +<x_124>[B] +<x_125>[B] +<x_128>[B] +<x_130>[B] +<x_142>[B] +<x_150>[B] +<x_157>[B] +<x_177>[B] +<x_198>[B] +<x_202>[B] +<x_210>[B] +<x_247>[B] +<x_251>[B] +<x_253>[B] +<x_258>[B] +<x_261>[B] +<x_270>[B] +<x_293>[B] +<x_296>[B] +<x_317>[B] >= 1;
+  [linear] <cover_9>: <x_37>[B] +<x_48>[B] +<x_62>[B] +<x_70>[B] +<x_75>[B] +<x_77>[B] +<x_85>[B] +<x_87>[B] +<x_100>[B] +<x_107>[B] +<x_124>[B] +<x_128>[B] +<x_129>[B] +<x_130>[B] +<x_137>[B] +<x_139>[B] +<x_145>[B] +<x_172>[B] +<x_179>[B] +<x_185>[B] +<x_189>[B] +<x_192>[B] +<x_208>[B] +<x_221>[B] +<x_225>[B] +<x_230>[B] +<x_242>[B] +<x_266>[B] +<x_270>[B] +<x_273>[B] +<x_276>[B] +<x_280>[B] +<x_284>[B] +<x_306>[B] +<x_310>[B] +<x_311>[B] +<x_312>[B] +<x_313>[B] >= 1;
+  [linear] <cover_10>: <x_0>[B] +<x_11>[B] +<x_20>[B] +<x_32>[B] +<x_33>[B] +<x_36>[B] +<x_39>[B] +<x_59>[B] +<x_65>[B] +<x_70>[B] +<x_93>[B] +<x_94>[B] +<x_108>[B] +<x_113>[B] +<x_137>[B] +<x_157>[B] +<x_170>[B] +<x_184>[B] +<x_195>[B] +<x_215>[B] +<x_216>[B] +<x_228>[B] +<x_250>[B] +<x_251>[B] +<x_265>[B] +<x_279>[B] +<x_287>[B] +<x_289>[B] +<x_300>[B] >= 1;
+  [linear] <cover_11>: <x_6>[B] +<x_31>[B] +<x_40>[B] +<x_44>[B] +<x_50>[B] +<x_66>[B] +<x_67>[B] +<x_110>[B] +<x_122>[B] +<x_158>[B] +<x_171>[B] +<x_193>[B] +<x_199>[B] +<x_203>[B] +<x_204>[B] +<x_219>[B] +<x_238>[B] +<x_241>[B] +<x_245>[B] +<x_246>[B] +<x_250>[B] +<x_256>[B] +<x_257>[B] +<x_267>[B] +<x_269>[B] +<x_280>[B] +<x_283>[B] +<x_284>[B] +<x_296>[B] +<x_297>[B] +<x_299>[B] +<x_302>[B] +<x_316>[B] +<x_319>[B] >= 1;
+  [linear] <cover_12>: <x_1>[B] +<x_28>[B] +<x_29>[B] +<x_54>[B] +<x_65>[B] +<x_68>[B] +<x_71>[B] +<x_75>[B] +<x_77>[B] +<x_88>[B] +<x_99>[B] +<x_102>[B] +<x_103>[B] +<x_116>[B] +<x_123>[B] +<x_134>[B] +<x_138>[B] +<x_152>[B] +<x_161>[B] +<x_178>[B] +<x_203>[B] +<x_204>[B] +<x_208>[B] +<x_209>[B] +<x_214>[B] +<x_243>[B] +<x_246>[B] +<x_256>[B] +<x_262>[B] +<x_272>[B] +<x_288>[B] +<x_312>[B] +<x_313>[B] +<x_319>[B] >= 1;
+  [linear] <cover_13>: <x_28>[B] +<x_46>[B] +<x_49>[B] +<x_53>[B] +<x_87>[B] +<x_103>[B] +<x_108>[B] +<x_109>[B] +<x_110>[B] +<x_119>[B] +<x_120>[B] +<x_122>[B] +<x_124>[B] +<x_133>[B] +<x_142>[B] +<x_144>[B] +<x_147>[B] +<x_163>[B] +<x_171>[B] +<x_173>[B] +<x_179>[B] +<x_221>[B] +<x_232>[B] +<x_260>[B] +<x_270>[B] +<x_273>[B] +<x_293>[B] +<x_303>[B] +<x_311>[B] +<x_317>[B] >= 1;
+  [linear] <cover_14>: <x_15>[B] +<x_18>[B] +<x_21>[B] +<x_22>[B] +<x_32>[B] +<x_33>[B] +<x_34>[B] +<x_44>[B] +<x_96>[B] +<x_97>[B] +<x_127>[B] +<x_135>[B] +<x_140>[B] +<x_155>[B] +<x_168>[B] +<x_176>[B] +<x_178>[B] +<x_180>[B] +<x_182>[B] +<x_184>[B] +<x_189>[B] +<x_201>[B] +<x_202>[B] +<x_203>[B] +<x_206>[B] +<x_215>[B] +<x_223>[B] +<x_226>[B] +<x_234>[B] +<x_244>[B] +<x_255>[B] +<x_257>[B] +<x_263>[B] +<x_271>[B] +<x_278>[B] +<x_282>[B] +<x_283>[B] >= 1;
+  [linear] <cover_15>: <x_12>[B] +<x_34>[B] +<x_52>[B] +<x_54>[B] +<x_56>[B] +<x_58>[B] +<x_64>[B] +<x_65>[B] +<x_67>[B] +<x_81>[B] +<x_107>[B] +<x_136>[B] +<x_197>[B] +<x_213>[B] +<x_241>[B] +<x_249>[B] +<x_258>[B] +<x_270>[B] +<x_292>[B] +<x_295>[B] >= 1;
+  [linear] <cover_16>: <x_5>[B] +<x_14>[B] +<x_62>[B] +<x_69>[B] +<x_96>[B] +<x_107>[B] +<x_108>[B] +<x_113>[B] +<x_118>[B] +<x_119>[B] +<x_122>[B] +<x_147>[B] +<x_154>[B] +<x_175>[B] +<x_176>[B] +<x_184>[B] +<x_191>[B] +<x_201>[B] +<x_204>[B] +<x_223>[B] +<x_237>[B] +<x_246>[B] +<x_255>[B] +<x_265>[B] +<x_277>[B] +<x_278>[B] +<x_280>[B] +<x_291>[B] +<x_299>[B] >= 1;
+  [linear] <cover_17>: <x_3>[B] +<x_5>[B] +<x_6>[B] +<x_10>[B] +<x_12>[B] +<x_14>[B] +<x_24>[B] +<x_34>[B] +<x_57>[B] +<x_58>[B] +<x_61>[B] +<x_63>[B] +<x_99>[B] +<x_113>[B] +<x_132>[B] +<x_148>[B] +<x_152>[B] +<x_153>[B] +<x_156>[B] +<x_164>[B] +<x_178>[B] +<x_188>[B] +<x_189>[B] +<x_193>[B] +<x_198>[B] +<x_212>[B] +<x_226>[B] +<x_228>[B] +<x_234>[B] +<x_252>[B] +<x_265>[B] +<x_266>[B] +<x_274>[B] +<x_285>[B] +<x_288>[B] +<x_291>[B] +<x_295>[B] +<x_309>[B] >= 1;
+  [linear] <cover_18>: <x_14>[B] +<x_29>[B] +<x_32>[B] +<x_33>[B] +<x_36>[B] +<x_43>[B] +<x_50>[B] +<x_57>[B] +<x_60>[B] +<x_68>[B] +<x_69>[B] +<x_78>[B] +<x_95>[B] +<x_100>[B] +<x_112>[B] +<x_138>[B] +<x_147>[B] +<x_149>[B] +<x_153>[B] +<x_155>[B] +<x_174>[B] +<x_183>[B] +<x_221>[B] +<x_242>[B] +<x_245>[B] +<x_261>[B] +<x_281>[B] +<x_291>[B] +<x_295>[B] +<x_305>[B] +<x_310>[B] +<x_317>[B] >= 1;
+  [linear] <cover_19>: <x_4>[B] +<x_17>[B] +<x_20>[B] +<x_25>[B] +<x_59>[B] +<x_61>[B] +<x_74>[B] +<x_105>[B] +<x_109>[B] +<x_115>[B] +<x_121>[B] +<x_153>[B] +<x_159>[B] +<x_160>[B] +<x_180>[B] +<x_185>[B] +<x_218>[B] +<x_229>[B] +<x_235>[B] +<x_240>[B] +<x_247>[B] +<x_250>[B] +<x_270>[B] +<x_276>[B] +<x_298>[B] +<x_308>[B] >= 1;
+  [linear] <cover_20>: <x_2>[B] +<x_14>[B] +<x_45>[B] +<x_56>[B] +<x_62>[B] +<x_65>[B] +<x_70>[B] +<x_73>[B] +<x_86>[B] +<x_91>[B] +<x_93>[B] +<x_105>[B] +<x_117>[B] +<x_125>[B] +<x_128>[B] +<x_134>[B] +<x_157>[B] +<x_162>[B] +<x_172>[B] +<x_174>[B] +<x_188>[B] +<x_194>[B] +<x_199>[B] +<x_204>[B] +<x_208>[B] +<x_211>[B] +<x_214>[B] +<x_224>[B] +<x_226>[B] +<x_227>[B] +<x_231>[B] +<x_244>[B] +<x_245>[B] +<x_261>[B] +<x_273>[B] +<x_281>[B] +<x_293>[B] +<x_307>[B] +<x_313>[B] +<x_316>[B] +<x_319>[B] >= 1;
+  [linear] <cover_21>: <x_7>[B] +<x_17>[B] +<x_35>[B] +<x_48>[B] +<x_53>[B] +<x_76>[B] +<x_135>[B] +<x_139>[B] +<x_148>[B] +<x_158>[B] +<x_168>[B] +<x_169>[B] +<x_171>[B] +<x_177>[B] +<x_190>[B] +<x_201>[B] +<x_212>[B] +<x_239>[B] +<x_240>[B] +<x_253>[B] +<x_274>[B] +<x_281>[B] +<x_286>[B] +<x_290>[B] +<x_291>[B] +<x_292>[B] +<x_303>[B] +<x_315>[B] >= 1;
+  [linear] <cover_22>: <x_9>[B] +<x_11>[B] +<x_17>[B] +<x_32>[B] +<x_39>[B] +<x_41>[B] +<x_43>[B] +<x_45>[B] +<x_57>[B] +<x_61>[B] +<x_71>[B] +<x_81>[B] +<x_129>[B] +<x_164>[B] +<x_169>[B] +<x_178>[B] +<x_183>[B] +<x_207>[B] +<x_209>[B] +<x_218>[B] +<x_235>[B] +<x_240>[B] +<x_245>[B] +<x_251>[B] +<x_265>[B] +<x_271>[B] +<x_272>[B] +<x_276>[B] +<x_301>[B] +<x_312>[B] +<x_313>[B] >= 1;
+  [linear] <cover_23>: <x_9>[B] +<x_16>[B] +<x_26>[B] +<x_41>[B] +<x_51>[B] +<x_57>[B] +<x_70>[B] +<x_85>[B] +<x_106>[B] +<x_111>[B] +<x_115>[B] +<x_125>[B] +<x_152>[B] +<x_153>[B] +<x_155>[B] +<x_160>[B] +<x_162>[B] +<x_169>[B] +<x_189>[B] +<x_197>[B] +<x_212>[B] +<x_239>[B] +<x_241>[B] +<x_243>[B] +<x_254>[B] +<x_255>[B] +<x_264>[B] +<x_267>[B] +<x_269>[B] +<x_286>[B] +<x_296>[B] +<x_297>[B] +<x_299>[B] +<x_307>[B] +<x_314>[B] +<x_316>[B] >= 1;
+  [linear] <cover_24>: <x_8>[B] +<x_11>[B] +<x_34>[B] +<x_48>[B] +<x_52>[B] +<x_75>[B] +<x_78>[B] +<x_84>[B] +<x_111>[B] +<x_132>[B] +<x_153>[B] +<x_158>[B] +<x_161>[B] +<x_163>[B] +<x_166>[B] +<x_192>[B] +<x_200>[B] +<x_205>[B] +<x_206>[B] +<x_218>[B] +<x_222>[B] +<x_224>[B] +<x_234>[B] +<x_238>[B] +<x_253>[B] +<x_269>[B] +<x_272>[B] +<x_287>[B] +<x_306>[B] +<x_315>[B] +<x_318>[B] >= 1;
+  [linear] <cover_25>: <x_0>[B] +<x_2>[B] +<x_8>[B] +<x_23>[B] +<x_25>[B] +<x_30>[B] +<x_31>[B] +<x_34>[B] +<x_41>[B] +<x_46>[B] +<x_73>[B] +<x_131>[B] +<x_142>[B] +<x_152>[B] +<x_167>[B] +<x_194>[B] +<x_205>[B] +<x_219>[B] +<x_239>[B] +<x_248>[B] +<x_252>[B] +<x_255>[B] +<x_256>[B] +<x_271>[B] +<x_287>[B] +<x_298>[B] +<x_318>[B] >= 1;
+  [linear] <cover_26>: <x_9>[B] +<x_26>[B] +<x_36>[B] +<x_38>[B] +<x_39>[B] +<x_45>[B] +<x_61>[B] +<x_79>[B] +<x_93>[B] +<x_97>[B] +<x_99>[B] +<x_108>[B] +<x_109>[B] +<x_121>[B] +<x_123>[B] +<x_144>[B] +<x_150>[B] +<x_166>[B] +<x_182>[B] +<x_185>[B] +<x_193>[B] +<x_195>[B] +<x_197>[B] +<x_199>[B] +<x_200>[B] +<x_205>[B] +<x_222>[B] +<x_229>[B] +<x_238>[B] +<x_250>[B] +<x_294>[B] +<x_307>[B] +<x_310>[B] +<x_312>[B] >= 1;
+  [linear] <cover_27>: <x_8>[B] +<x_15>[B] +<x_19>[B] +<x_52>[B] +<x_65>[B] +<x_74>[B] +<x_84>[B] +<x_87>[B] +<x_90>[B] +<x_106>[B] +<x_116>[B] +<x_134>[B] +<x_193>[B] +<x_211>[B] +<x_219>[B] +<x_224>[B] +<x_228>[B] +<x_256>[B] +<x_272>[B] +<x_284>[B] +<x_289>[B] +<x_298>[B] +<x_315>[B] >= 1;
+  [linear] <cover_28>: <x_29>[B] +<x_39>[B] +<x_50>[B] +<x_63>[B] +<x_73>[B] +<x_81>[B] +<x_97>[B] +<x_117>[B] +<x_129>[B] +<x_140>[B] +<x_143>[B] +<x_149>[B] +<x_160>[B] +<x_173>[B] +<x_187>[B] +<x_191>[B] +<x_194>[B] +<x_201>[B] +<x_202>[B] +<x_218>[B] +<x_227>[B] +<x_230>[B] +<x_256>[B] +<x_290>[B] +<x_293>[B] +<x_311>[B] +<x_319>[B] >= 1;
+  [linear] <cover_29>: <x_0>[B] +<x_13>[B] +<x_22>[B] +<x_26>[B] +<x_32>[B] +<x_34>[B] +<x_37>[B] +<x_57>[B] +<x_59>[B] +<x_63>[B] +<x_64>[B] +<x_71>[B] +<x_88>[B] +<x_91>[B] +<x_105>[B] +<x_130>[B] +<x_134>[B] +<x_142>[B] +<x_160>[B] +<x_165>[B] +<x_186>[B] +<x_201>[B] +<x_203>[B] +<x_225>[B] +<x_231>[B] +<x_247>[B] +<x_257>[B] +<x_268>[B] +<x_271>[B] +<x_280>[B] +<x_300>[B] +<x_318>[B] >= 1;
+  [linear] <cover_30>: <x_1>[B] +<x_4>[B] +<x_7>[B] +<x_9>[B] +<x_12>[B] +<x_19>[B] +<x_29>[B] +<x_30>[B] +<x_59>[B] +<x_78>[B] +<x_84>[B] +<x_86>[B] +<x_89>[B] +<x_99>[B] +<x_102>[B] +<x_119>[B] +<x_129>[B] +<x_135>[B] +<x_168>[B] +<x_177>[B] +<x_191>[B] +<x_204>[B] +<x_223>[B] +<x_226>[B] +<x_235>[B] +<x_236>[B] +<x_238>[B] +<x_242>[B] +<x_265>[B] +<x_274>[B] +<x_284>[B] +<x_293>[B] +<x_296>[B] >= 1;
+  [linear] <cover_31>: <x_5>[B] +<x_16>[B] +<x_37>[B] +<x_61>[B] +<x_70>[B] +<x_76>[B] +<x_83>[B] +<x_84>[B] +<x_87>[B] +<x_90>[B] +<x_94>[B] +<x_115>[B] +<x_117>[B] +<x_122>[B] +<x_123>[B] +<x_134>[B] +<x_138>[B] +<x_140>[B] +<x_141>[B] +<x_145>[B] +<x_149>[B] +<x_154>[B] +<x_165>[B] +<x_167>[B] +<x_170>[B] +<x_187>[B] +<x_194>[B] +<x_195>[B] +<x_212>[B] +<x_226>[B] +<x_263>[B] +<x_265>[B] +<x_268>[B] +<x_279>[B] +<x_281>[B] +<x_285>[B] +<x_291>[B] +<x_296>[B] +<x_303>[B] +<x_312>[B] >= 1;
+  [linear] <cover_32>: <x_5>[B] +<x_18>[B] +<x_23>[B] +<x_29>[B] +<x_45>[B] +<x_55>[B] +<x_60>[B] +<x_72>[B] +<x_89>[B] +<x_101>[B] +<x_110>[B] +<x_120>[B] +<x_141>[B] +<x_146>[B] +<x_149>[B] +<x_159>[B] +<x_163>[B] +<x_167>[B] +<x_170>[B] +<x_189>[B] +<x_190>[B] +<x_209>[B] +<x_210>[B] +<x_214>[B] +<x_219>[B] +<x_222>[B] +<x_229>[B] +<x_231>[B] +<x_248>[B] +<x_257>[B] +<x_264>[B] +<x_266>[B] +<x_275>[B] +<x_278>[B] +<x_306>[B] +<x_313>[B] +<x_317>[B] >= 1;
+  [linear] <cover_33>: <x_38>[B] +<x_43>[B] +<x_51>[B] +<x_53>[B] +<x_68>[B] +<x_81>[B] +<x_88>[B] +<x_98>[B] +<x_104>[B] +<x_145>[B] +<x_157>[B] +<x_158>[B] +<x_162>[B] +<x_170>[B] +<x_184>[B] +<x_193>[B] +<x_197>[B] +<x_205>[B] +<x_241>[B] +<x_250>[B] +<x_262>[B] +<x_281>[B] +<x_289>[B] +<x_306>[B] >= 1;
+  [linear] <cover_34>: <x_1>[B] +<x_8>[B] +<x_21>[B] +<x_35>[B] +<x_39>[B] +<x_40>[B] +<x_43>[B] +<x_56>[B] +<x_62>[B] +<x_73>[B] +<x_79>[B] +<x_81>[B] +<x_100>[B] +<x_113>[B] +<x_129>[B] +<x_130>[B] +<x_140>[B] +<x_177>[B] +<x_188>[B] +<x_192>[B] +<x_195>[B] +<x_207>[B] +<x_212>[B] +<x_220>[B] +<x_254>[B] +<x_266>[B] +<x_275>[B] +<x_285>[B] +<x_315>[B] >= 1;
+  [linear] <cover_35>: <x_23>[B] +<x_82>[B] +<x_87>[B] +<x_95>[B] +<x_101>[B] +<x_112>[B] +<x_125>[B] +<x_133>[B] +<x_142>[B] +<x_155>[B] +<x_169>[B] +<x_170>[B] +<x_176>[B] +<x_182>[B] +<x_185>[B] +<x_201>[B] +<x_202>[B] +<x_211>[B] +<x_214>[B] +<x_218>[B] +<x_220>[B] +<x_233>[B] +<x_262>[B] +<x_279>[B] +<x_290>[B] +<x_296>[B] +<x_311>[B] +<x_312>[B] >= 1;
+  [linear] <cover_36>: <x_25>[B] +<x_61>[B] +<x_68>[B] +<x_95>[B] +<x_99>[B] +<x_108>[B] +<x_114>[B] +<x_129>[B] +<x_134>[B] +<x_144>[B] +<x_161>[B] +<x_176>[B] +<x_179>[B] +<x_214>[B] +<x_223>[B] +<x_228>[B] +<x_238>[B] +<x_239>[B] +<x_267>[B] +<x_286>[B] +<x_291>[B] +<x_303>[B] +<x_316>[B] >= 1;
+  [linear] <cover_37>: <x_3>[B] +<x_30>[B] +<x_45>[B] +<x_55>[B] +<x_56>[B] +<x_76>[B] +<x_94>[B] +<x_109>[B] +<x_115>[B] +<x_117>[B] +<x_135>[B] +<x_148>[B] +<x_163>[B] +<x_209>[B] +<x_213>[B] +<x_236>[B] +<x_246>[B] +<x_254>[B] +<x_256>[B] +<x_260>[B] +<x_261>[B] +<x_272>[B] +<x_284>[B] +<x_288>[B] +<x_301>[B] +<x_306>[B] +<x_311>[B] >= 1;
+  [linear] <cover_38>: <x_47>[B] +<x_50>[B] +<x_62>[B] +<x_67>[B] +<x_80>[B] +<x_83>[B] +<x_100>[B] +<x_108>[B] +<x_111>[B] +<x_117>[B] +<x_124>[B] +<x_133>[B] +<x_136>[B] +<x_141>[B] +<x_176>[B] +<x_186>[B] +<x_212>[B] +<x_248>[B] +<x_252>[B] +<x_253>[B] +<x_270>[B] +<x_274>[B] +<x_280>[B] +<x_285>[B] +<x_286>[B] +<x_295>[B] +<x_300>[B] +<x_314>[B] +<x_317>[B] >= 1;
+  [linear] <cover_39>: <x_3>[B] +<x_10>[B] +<x_15>[B] +<x_41>[B] +<x_43>[B] +<x_47>[B] +<x_56>[B] +<x_59>[B] +<x_85>[B] +<x_88>[B] +<x_97>[B] +<x_103>[B] +<x_124>[B] +<x_130>[B] +<x_135>[B] +<x_137>[B] +<x_160>[B] +<x_161>[B] +<x_164>[B] +<x_165>[B] +<x_169>[B] +<x_174>[B] +<x_185>[B] +<x_217>[B] +<x_230>[B] +<x_243>[B] +<x_250>[B] +<x_253>[B] +<x_267>[B] +<x_268>[B] +<x_273>[B] +<x_276>[B] +<x_294>[B] +<x_295>[B] +<x_302>[B] +<x_304>[B] +<x_307>[B] >= 1;
+  [linear] <cover_40>: <x_5>[B] +<x_14>[B] +<x_15>[B] +<x_34>[B] +<x_49>[B] +<x_54>[B] +<x_71>[B] +<x_86>[B] +<x_92>[B] +<x_98>[B] +<x_100>[B] +<x_103>[B] +<x_111>[B] +<x_112>[B] +<x_117>[B] +<x_119>[B] +<x_123>[B] +<x_133>[B] +<x_134>[B] +<x_151>[B] +<x_167>[B] +<x_190>[B] +<x_192>[B] +<x_195>[B] +<x_217>[B] +<x_247>[B] +<x_279>[B] +<x_299>[B] +<x_305>[B] >= 1;
+  [linear] <cover_41>: <x_6>[B] +<x_13>[B] +<x_30>[B] +<x_48>[B] +<x_50>[B] +<x_51>[B] +<x_67>[B] +<x_78>[B] +<x_88>[B] +<x_92>[B] +<x_138>[B] +<x_139>[B] +<x_141>[B] +<x_150>[B] +<x_154>[B] +<x_156>[B] +<x_161>[B] +<x_168>[B] +<x_169>[B] +<x_174>[B] +<x_180>[B] +<x_224>[B] +<x_239>[B] +<x_247>[B] +<x_249>[B] +<x_257>[B] +<x_258>[B] +<x_276>[B] +<x_278>[B] +<x_283>[B] +<x_287>[B] +<x_297>[B] +<x_302>[B] +<x_309>[B] >= 1;
+  [linear] <cover_42>: <x_16>[B] +<x_17>[B] +<x_23>[B] +<x_24>[B] +<x_41>[B] +<x_47>[B] +<x_54>[B] +<x_60>[B] +<x_67>[B] +<x_73>[B] +<x_90>[B] +<x_94>[B] +<x_96>[B] +<x_98>[B] +<x_101>[B] +<x_103>[B] +<x_106>[B] +<x_116>[B] +<x_124>[B] +<x_130>[B] +<x_140>[B] +<x_156>[B] +<x_162>[B] +<x_172>[B] +<x_178>[B] +<x_196>[B] +<x_200>[B] +<x_215>[B] +<x_217>[B] +<x_252>[B] +<x_255>[B] +<x_259>[B] +<x_275>[B] +<x_277>[B] +<x_287>[B] +<x_292>[B] >= 1;
+  [linear] <cover_43>: <x_3>[B] +<x_15>[B] +<x_28>[B] +<x_29>[B] +<x_32>[B] +<x_53>[B] +<x_69>[B] +<x_80>[B] +<x_98>[B] +<x_104>[B] +<x_105>[B] +<x_114>[B] +<x_121>[B] +<x_125>[B] +<x_126>[B] +<x_150>[B] +<x_156>[B] +<x_189>[B] +<x_194>[B] +<x_205>[B] +<x_215>[B] +<x_216>[B] +<x_219>[B] +<x_234>[B] +<x_237>[B] +<x_251>[B] +<x_258>[B] +<x_303>[B] +<x_318>[B] >= 1;
+  [linear] <cover_44>: <x_8>[B] +<x_20>[B] +<x_23>[B] +<x_30>[B] +<x_55>[B] +<x_72>[B] +<x_90>[B] +<x_97>[B] +<x_111>[B] +<x_137>[B] +<x_147>[B] +<x_151>[B] +<x_167>[B] +<x_175>[B] +<x_181>[B] +<x_191>[B] +<x_196>[B] +<x_206>[B] +<x_209>[B] +<x_214>[B] +<x_220>[B] +<x_222>[B] +<x_257>[B] +<x_259>[B] +<x_260>[B] +<x_261>[B] +<x_268>[B] +<x_283>[B] +<x_284>[B] +<x_296>[B] +<x_303>[B] +<x_309>[B] +<x_318>[B] +<x_319>[B] >= 1;
+  [linear] <cover_45>: <x_4>[B] +<x_5>[B] +<x_21>[B] +<x_23>[B] +<x_24>[B] +<x_39>[B] +<x_46>[B] +<x_51>[B] +<x_66>[B] +<x_82>[B] +<x_116>[B] +<x_117>[B] +<x_128>[B] +<x_143>[B] +<x_151>[B] +<x_153>[B] +<x_192>[B] +<x_207>[B] +<x_211>[B] +<x_221>[B] +<x_233>[B] +<x_235>[B] +<x_236>[B] +<x_253>[B] +<x_259>[B] +<x_274>[B] +<x_302>[B] +<x_303>[B] +<x_308>[B] >= 1;
+  [linear] <cover_46>: <x_20>[B] +<x_40>[B] +<x_50>[B] +<x_53>[B] +<x_55>[B] +<x_63>[B] +<x_68>[B] +<x_72>[B] +<x_74>[B] +<x_83>[B] +<x_85>[B] +<x_88>[B] +<x_91>[B] +<x_106>[B] +<x_108>[B] +<x_110>[B] +<x_114>[B] +<x_116>[B] +<x_119>[B] +<x_122>[B] +<x_128>[B] +<x_132>[B] +<x_165>[B] +<x_183>[B] +<x_186>[B] +<x_208>[B] +<x_212>[B] +<x_233>[B] +<x_239>[B] +<x_241>[B] +<x_264>[B] +<x_279>[B] +<x_283>[B] +<x_292>[B] +<x_298>[B] +<x_299>[B] +<x_306>[B] >= 1;
+  [linear] <cover_47>: <x_11>[B] +<x_20>[B] +<x_38>[B] +<x_41>[B] +<x_49>[B] +<x_50>[B] +<x_57>[B] +<x_69>[B] +<x_73>[B] +<x_106>[B] +<x_121>[B] +<x_131>[B] +<x_143>[B] +<x_152>[B] +<x_171>[B] +<x_176>[B] +<x_188>[B] +<x_193>[B] +<x_196>[B] +<x_223>[B] +<x_227>[B] +<x_238>[B] +<x_249>[B] +<x_252>[B] +<x_260>[B] +<x_297>[B] +<x_315>[B] +<x_317>[B] >= 1;
+  [linear] <cover_48>: <x_10>[B] +<x_27>[B] +<x_37>[B] +<x_65>[B] +<x_89>[B] +<x_114>[B] +<x_131>[B] +<x_145>[B] +<x_161>[B] +<x_179>[B] +<x_187>[B] +<x_220>[B] +<x_221>[B] +<x_229>[B] +<x_236>[B] +<x_242>[B] +<x_261>[B] +<x_292>[B] >= 1;
+  [linear] <cover_49>: <x_9>[B] +<x_28>[B] +<x_36>[B] +<x_44>[B] +<x_55>[B] +<x_63>[B] +<x_67>[B] +<x_82>[B] +<x_85>[B] +<x_88>[B] +<x_94>[B] +<x_103>[B] +<x_118>[B] +<x_153>[B] +<x_154>[B] +<x_156>[B] +<x_170>[B] +<x_181>[B] +<x_193>[B] +<x_196>[B] +<x_200>[B] +<x_285>[B] +<x_305>[B] +<x_307>[B] +<x_316>[B] >= 1;
+  [linear] <cover_50>: <x_4>[B] +<x_9>[B] +<x_18>[B] +<x_24>[B] +<x_27>[B] +<x_28>[B] +<x_36>[B] +<x_54>[B] +<x_68>[B] +<x_82>[B] +<x_106>[B] +<x_111>[B] +<x_115>[B] +<x_127>[B] +<x_129>[B] +<x_139>[B] +<x_148>[B] +<x_154>[B] +<x_171>[B] +<x_173>[B] +<x_178>[B] +<x_186>[B] +<x_194>[B] +<x_196>[B] +<x_207>[B] +<x_210>[B] +<x_213>[B] +<x_216>[B] +<x_217>[B] +<x_221>[B] +<x_236>[B] +<x_241>[B] +<x_254>[B] +<x_292>[B] +<x_297>[B] +<x_301>[B] +<x_316>[B] >= 1;
+  [linear] <cover_51>: <x_2>[B] +<x_12>[B] +<x_13>[B] +<x_26>[B] +<x_31>[B] +<x_35>[B] +<x_54>[B] +<x_64>[B] +<x_66>[B] +<x_76>[B] +<x_78>[B] +<x_95>[B] +<x_102>[B] +<x_105>[B] +<x_110>[B] +<x_114>[B] +<x_115>[B] +<x_136>[B] +<x_145>[B] +<x_147>[B] +<x_149>[B] +<x_155>[B] +<x_163>[B] +<x_184>[B] +<x_187>[B] +<x_188>[B] +<x_198>[B] +<x_217>[B] +<x_223>[B] +<x_241>[B] +<x_251>[B] +<x_263>[B] +<x_269>[B] +<x_273>[B] +<x_275>[B] +<x_276>[B] +<x_283>[B] +<x_289>[B] +<x_314>[B] >= 1;
+  [linear] <cover_52>: <x_3>[B] +<x_19>[B] +<x_24>[B] +<x_76>[B] +<x_80>[B] +<x_92>[B] +<x_112>[B] +<x_116>[B] +<x_118>[B] +<x_127>[B] +<x_137>[B] +<x_141>[B] +<x_167>[B] +<x_171>[B] +<x_172>[B] +<x_175>[B] +<x_179>[B] +<x_195>[B] +<x_203>[B] +<x_211>[B] +<x_217>[B] +<x_229>[B] +<x_230>[B] +<x_237>[B] +<x_244>[B] +<x_247>[B] +<x_277>[B] +<x_288>[B] +<x_290>[B] +<x_295>[B] +<x_300>[B] +<x_308>[B] >= 1;
+  [linear] <cover_53>: <x_21>[B] +<x_35>[B] +<x_60>[B] +<x_70>[B] +<x_72>[B] +<x_79>[B] +<x_93>[B] +<x_114>[B] +<x_115>[B] +<x_131>[B] +<x_148>[B] +<x_154>[B] +<x_165>[B] +<x_188>[B] +<x_198>[B] +<x_206>[B] +<x_216>[B] +<x_217>[B] +<x_227>[B] +<x_237>[B] +<x_239>[B] +<x_243>[B] +<x_247>[B] +<x_248>[B] +<x_260>[B] +<x_268>[B] +<x_287>[B] +<x_302>[B] +<x_305>[B] +<x_307>[B] +<x_309>[B] +<x_317>[B] >= 1;
+  [linear] <cover_54>: <x_2>[B] +<x_5>[B] +<x_19>[B] +<x_21>[B] +<x_22>[B] +<x_24>[B] +<x_37>[B] +<x_59>[B] +<x_65>[B] +<x_71>[B] +<x_79>[B] +<x_83>[B] +<x_92>[B] +<x_107>[B] +<x_118>[B] +<x_122>[B] +<x_126>[B] +<x_135>[B] +<x_136>[B] +<x_140>[B] +<x_158>[B] +<x_160>[B] +<x_170>[B] +<x_195>[B] +<x_200>[B] +<x_208>[B] +<x_212>[B] +<x_225>[B] +<x_227>[B] +<x_231>[B] +<x_241>[B] +<x_261>[B] +<x_269>[B] +<x_270>[B] +<x_277>[B] +<x_288>[B] +<x_289>[B] +<x_291>[B] +<x_302>[B] >= 1;
+  [linear] <cover_55>: <x_13>[B] +<x_16>[B] +<x_25>[B] +<x_38>[B] +<x_52>[B] +<x_58>[B] +<x_60>[B] +<x_93>[B] +<x_101>[B] +<x_113>[B] +<x_131>[B] +<x_133>[B] +<x_135>[B] +<x_140>[B] +<x_146>[B] +<x_163>[B] +<x_171>[B] +<x_175>[B] +<x_191>[B] +<x_215>[B] +<x_216>[B] +<x_218>[B] +<x_233>[B] +<x_266>[B] +<x_267>[B] +<x_276>[B] +<x_280>[B] +<x_281>[B] +<x_289>[B] +<x_302>[B] +<x_310>[B] >= 1;
+  [linear] <cover_56>: <x_4>[B] +<x_15>[B] +<x_17>[B] +<x_18>[B] +<x_46>[B] +<x_52>[B] +<x_64>[B] +<x_78>[B] +<x_101>[B] +<x_113>[B] +<x_125>[B] +<x_133>[B] +<x_156>[B] +<x_165>[B] +<x_168>[B] +<x_180>[B] +<x_181>[B] +<x_189>[B] +<x_205>[B] +<x_210>[B] +<x_243>[B] +<x_248>[B] +<x_250>[B] +<x_288>[B] +<x_305>[B] >= 1;
+  [linear] <cover_57>: <x_1>[B] +<x_2>[B] +<x_10>[B] +<x_26>[B] +<x_38>[B] +<x_59>[B] +<x_63>[B] +<x_64>[B] +<x_74>[B] +<x_76>[B] +<x_81>[B] +<x_91>[B] +<x_120>[B] +<x_138>[B] +<x_144>[B] +<x_150>[B] +<x_162>[B] +<x_164>[B] +<x_202>[B] +<x_210>[B] +<x_215>[B] +<x_224>[B] +<x_230>[B] +<x_233>[B] +<x_249>[B] +<x_259>[B] +<x_267>[B] +<x_290>[B] +<x_291>[B] +<x_294>[B] +<x_295>[B] +<x_297>[B] +<x_309>[B] +<x_311>[B] +<x_314>[B] +<x_317>[B] >= 1;
+  [linear] <cover_58>: <x_8>[B] +<x_9>[B] +<x_19>[B] +<x_40>[B] +<x_53>[B] +<x_71>[B] +<x_78>[B] +<x_90>[B] +<x_92>[B] +<x_101>[B] +<x_110>[B] +<x_112>[B] +<x_118>[B] +<x_126>[B] +<x_145>[B] +<x_147>[B] +<x_152>[B] +<x_158>[B] +<x_172>[B] +<x_181>[B] +<x_194>[B] +<x_196>[B] +<x_202>[B] +<x_208>[B] +<x_222>[B] +<x_244>[B] +<x_255>[B] +<x_263>[B] +<x_311>[B] >= 1;
+  [linear] <cover_59>: <x_2>[B] +<x_27>[B] +<x_41>[B] +<x_49>[B] +<x_51>[B] +<x_58>[B] +<x_60>[B] +<x_64>[B] +<x_68>[B] +<x_71>[B] +<x_77>[B] +<x_80>[B] +<x_93>[B] +<x_130>[B] +<x_151>[B] +<x_156>[B] +<x_162>[B] +<x_172>[B] +<x_174>[B] +<x_191>[B] +<x_192>[B] +<x_207>[B] +<x_215>[B] +<x_223>[B] +<x_232>[B] +<x_240>[B] +<x_246>[B] +<x_249>[B] +<x_263>[B] +<x_272>[B] +<x_282>[B] +<x_286>[B] +<x_298>[B] +<x_302>[B] +<x_304>[B] +<x_308>[B] +<x_309>[B] +<x_313>[B] >= 1;
+  [linear] <cover_60>: <x_7>[B] +<x_11>[B] +<x_32>[B] +<x_35>[B] +<x_61>[B] +<x_80>[B] +<x_82>[B] +<x_96>[B] +<x_97>[B] +<x_107>[B] +<x_109>[B] +<x_116>[B] +<x_148>[B] +<x_173>[B] +<x_192>[B] +<x_206>[B] +<x_214>[B] +<x_219>[B] +<x_232>[B] +<x_233>[B] +<x_235>[B] +<x_243>[B] +<x_247>[B] +<x_257>[B] +<x_263>[B] +<x_268>[B] +<x_271>[B] +<x_281>[B] +<x_285>[B] +<x_287>[B] +<x_294>[B] +<x_304>[B] +<x_306>[B] >= 1;
+  [linear] <cover_61>: <x_0>[B] +<x_26>[B] +<x_28>[B] +<x_31>[B] +<x_33>[B] +<x_39>[B] +<x_49>[B] +<x_54>[B] +<x_64>[B] +<x_82>[B] +<x_84>[B] +<x_112>[B] +<x_141>[B] +<x_145>[B] +<x_149>[B] +<x_157>[B] +<x_159>[B] +<x_179>[B] +<x_183>[B] +<x_196>[B] +<x_204>[B] +<x_209>[B] +<x_213>[B] +<x_217>[B] +<x_229>[B] +<x_262>[B] +<x_270>[B] +<x_273>[B] +<x_278>[B] +<x_281>[B] +<x_316>[B] >= 1;
+  [linear] <cover_62>: <x_2>[B] +<x_12>[B] +<x_13>[B] +<x_40>[B] +<x_72>[B] +<x_94>[B] +<x_104>[B] +<x_126>[B] +<x_157>[B] +<x_173>[B] +<x_182>[B] +<x_185>[B] +<x_190>[B] +<x_193>[B] +<x_200>[B] +<x_225>[B] +<x_231>[B] +<x_240>[B] +<x_249>[B] +<x_261>[B] +<x_269>[B] +<x_279>[B] +<x_308>[B] +<x_310>[B] +<x_315>[B] +<x_319>[B] >= 1;
+  [linear] <cover_63>: <x_8>[B] +<x_18>[B] +<x_21>[B] +<x_22>[B] +<x_29>[B] +<x_30>[B] +<x_52>[B] +<x_55>[B] +<x_58>[B] +<x_75>[B] +<x_89>[B] +<x_102>[B] +<x_107>[B] +<x_116>[B] +<x_127>[B] +<x_131>[B] +<x_145>[B] +<x_151>[B] +<x_157>[B] +<x_180>[B] +<x_181>[B] +<x_184>[B] +<x_202>[B] +<x_240>[B] +<x_244>[B] +<x_262>[B] +<x_264>[B] +<x_266>[B] +<x_273>[B] +<x_274>[B] +<x_290>[B] +<x_300>[B] +<x_304>[B] +<x_305>[B] +<x_307>[B] +<x_310>[B] >= 1;
+  [linear] <cover_64>: <x_22>[B] +<x_33>[B] +<x_36>[B] +<x_46>[B] +<x_61>[B] +<x_79>[B] +<x_80>[B] +<x_81>[B] +<x_86>[B] +<x_104>[B] +<x_127>[B] +<x_132>[B] +<x_146>[B] +<x_160>[B] +<x_164>[B] +<x_169>[B] +<x_186>[B] +<x_228>[B] +<x_237>[B] +<x_249>[B] +<x_275>[B] +<x_283>[B] +<x_312>[B] >= 1;
+  [linear] <cover_65>: <x_0>[B] +<x_3>[B] +<x_12>[B] +<x_40>[B] +<x_42>[B] +<x_44>[B] +<x_46>[B] +<x_55>[B] +<x_56>[B] +<x_68>[B] +<x_81>[B] +<x_84>[B] +<x_98>[B] +<x_111>[B] +<x_123>[B] +<x_131>[B] +<x_144>[B] +<x_154>[B] +<x_155>[B] +<x_170>[B] +<x_177>[B] +<x_180>[B] +<x_204>[B] +<x_237>[B] +<x_240>[B] +<x_252>[B] +<x_258>[B] +<x_259>[B] +<x_264>[B] +<x_269>[B] +<x_284>[B] +<x_286>[B] +<x_289>[B] +<x_308>[B] >= 1;
+  [linear] <cover_66>: <x_0>[B] +<x_14>[B] +<x_22>[B] +<x_44>[B] +<x_51>[B] +<x_65>[B] +<x_75>[B] +<x_77>[B] +<x_94>[B] +<x_102>[B] +<x_115>[B] +<x_125>[B] +<x_143>[B] +<x_175>[B] +<x_177>[B] +<x_180>[B] +<x_183>[B] +<x_184>[B] +<x_186>[B] +<x_187>[B] +<x_188>[B] +<x_192>[B] +<x_205>[B] +<x_207>[B] +<x_226>[B] +<x_235>[B] +<x_244>[B] +<x_245>[B] +<x_253>[B] +<x_254>[B] +<x_258>[B] +<x_264>[B] +<x_275>[B] +<x_278>[B] +<x_304>[B] +<x_313>[B] >= 1;
+  [linear] <cover_67>: <x_1>[B] +<x_3>[B] +<x_7>[B] +<x_28>[B] +<x_36>[B] +<x_41>[B] +<x_45>[B] +<x_52>[B] +<x_58>[B] +<x_69>[B] +<x_75>[B] +<x_85>[B] +<x_86>[B] +<x_89>[B] +<x_101>[B] +<x_102>[B] +<x_105>[B] +<x_143>[B] +<x_147>[B] +<x_159>[B] +<x_161>[B] +<x_173>[B] +<x_176>[B] +<x_181>[B] +<x_185>[B] +<x_198>[B] +<x_213>[B] +<x_218>[B] +<x_222>[B] +<x_228>[B] +<x_232>[B] +<x_244>[B] +<x_251>[B] +<x_252>[B] +<x_280>[B] +<x_293>[B] +<x_294>[B] +<x_300>[B] +<x_308>[B] +<x_309>[B] >= 1;
+  [linear] <cover_68>: <x_6>[B] +<x_10>[B] +<x_20>[B] +<x_23>[B] +<x_27>[B] +<x_35>[B] +<x_47>[B] +<x_48>[B] +<x_50>[B] +<x_52>[B] +<x_75>[B] +<x_121>[B] +<x_124>[B] +<x_126>[B] +<x_138>[B] +<x_143>[B] +<x_144>[B] +<x_148>[B] +<x_157>[B] +<x_159>[B] +<x_166>[B] +<x_167>[B] +<x_179>[B] +<x_183>[B] +<x_190>[B] +<x_191>[B] +<x_196>[B] +<x_200>[B] +<x_206>[B] +<x_210>[B] +<x_220>[B] +<x_298>[B] +<x_301>[B] +<x_318>[B] >= 1;
+  [linear] <cover_69>: <x_7>[B] +<x_9>[B] +<x_17>[B] +<x_28>[B] +<x_45>[B] +<x_66>[B] +<x_69>[B] +<x_83>[B] +<x_86>[B] +<x_90>[B] +<x_95>[B] +<x_97>[B] +<x_98>[B] +<x_101>[B] +<x_106>[B] +<x_119>[B] +<x_126>[B] +<x_140>[B] +<x_155>[B] +<x_164>[B] +<x_166>[B] +<x_181>[B] +<x_198>[B] +<x_229>[B] +<x_243>[B] +<x_248>[B] +<x_249>[B] +<x_264>[B] +<x_268>[B] +<x_282>[B] +<x_294>[B] +<x_303>[B] +<x_304>[B] +<x_313>[B] >= 1;
+  [linear] <cover_70>: <x_3>[B] +<x_15>[B] +<x_16>[B] +<x_17>[B] +<x_18>[B] +<x_24>[B] +<x_31>[B] +<x_42>[B] +<x_53>[B] +<x_62>[B] +<x_70>[B] +<x_72>[B] +<x_74>[B] +<x_79>[B] +<x_85>[B] +<x_88>[B] +<x_89>[B] +<x_96>[B] +<x_99>[B] +<x_100>[B] +<x_102>[B] +<x_128>[B] +<x_136>[B] +<x_146>[B] +<x_166>[B] +<x_168>[B] +<x_174>[B] +<x_182>[B] +<x_219>[B] +<x_225>[B] +<x_246>[B] +<x_256>[B] +<x_259>[B] +<x_265>[B] +<x_269>[B] +<x_277>[B] +<x_292>[B] +<x_294>[B] >= 1;
+  [linear] <cover_71>: <x_27>[B] +<x_32>[B] +<x_33>[B] +<x_35>[B] +<x_37>[B] +<x_40>[B] +<x_60>[B] +<x_66>[B] +<x_72>[B] +<x_85>[B] +<x_91>[B] +<x_92>[B] +<x_96>[B] +<x_110>[B] +<x_128>[B] +<x_132>[B] +<x_136>[B] +<x_139>[B] +<x_149>[B] +<x_152>[B] +<x_159>[B] +<x_166>[B] +<x_175>[B] +<x_182>[B] +<x_184>[B] +<x_190>[B] +<x_195>[B] +<x_201>[B] +<x_223>[B] +<x_225>[B] +<x_240>[B] +<x_245>[B] +<x_252>[B] +<x_260>[B] +<x_262>[B] +<x_266>[B] +<x_277>[B] +<x_308>[B] +<x_312>[B] >= 1;
+  [linear] <cover_72>: <x_1>[B] +<x_4>[B] +<x_6>[B] +<x_14>[B] +<x_49>[B] +<x_73>[B] +<x_87>[B] +<x_96>[B] +<x_108>[B] +<x_120>[B] +<x_122>[B] +<x_126>[B] +<x_127>[B] +<x_132>[B] +<x_136>[B] +<x_152>[B] +<x_181>[B] +<x_186>[B] +<x_199>[B] +<x_203>[B] +<x_211>[B] +<x_216>[B] +<x_221>[B] +<x_257>[B] +<x_271>[B] +<x_275>[B] +<x_282>[B] +<x_290>[B] +<x_310>[B] +<x_314>[B] +<x_316>[B] +<x_318>[B] >= 1;
+  [linear] <cover_73>: <x_21>[B] +<x_27>[B] +<x_38>[B] +<x_42>[B] +<x_48>[B] +<x_58>[B] +<x_86>[B] +<x_107>[B] +<x_118>[B] +<x_125>[B] +<x_126>[B] +<x_127>[B] +<x_133>[B] +<x_146>[B] +<x_148>[B] +<x_150>[B] +<x_159>[B] +<x_168>[B] +<x_187>[B] +<x_197>[B] +<x_199>[B] +<x_210>[B] +<x_214>[B] +<x_224>[B] +<x_232>[B] +<x_235>[B] +<x_242>[B] +<x_250>[B] +<x_255>[B] +<x_271>[B] +<x_273>[B] +<x_277>[B] +<x_286>[B] >= 1;
+  [linear] <cover_74>: <x_0>[B] +<x_11>[B] +<x_12>[B] +<x_24>[B] +<x_29>[B] +<x_33>[B] +<x_42>[B] +<x_47>[B] +<x_76>[B] +<x_90>[B] +<x_98>[B] +<x_112>[B] +<x_117>[B] +<x_133>[B] +<x_138>[B] +<x_139>[B] +<x_143>[B] +<x_146>[B] +<x_149>[B] +<x_154>[B] +<x_172>[B] +<x_173>[B] +<x_190>[B] +<x_199>[B] +<x_203>[B] +<x_227>[B] +<x_228>[B] +<x_232>[B] +<x_234>[B] +<x_254>[B] +<x_255>[B] +<x_274>[B] +<x_288>[B] +<x_304>[B] +<x_305>[B] >= 1;
+  [linear] <cover_75>: <x_1>[B] +<x_6>[B] +<x_11>[B] +<x_17>[B] +<x_25>[B] +<x_26>[B] +<x_42>[B] +<x_44>[B] +<x_47>[B] +<x_57>[B] +<x_91>[B] +<x_98>[B] +<x_99>[B] +<x_120>[B] +<x_135>[B] +<x_137>[B] +<x_141>[B] +<x_142>[B] +<x_150>[B] +<x_166>[B] +<x_168>[B] +<x_173>[B] +<x_178>[B] +<x_201>[B] +<x_206>[B] +<x_222>[B] +<x_230>[B] +<x_237>[B] +<x_238>[B] +<x_245>[B] +<x_246>[B] +<x_266>[B] +<x_279>[B] +<x_282>[B] +<x_286>[B] +<x_289>[B] +<x_299>[B] +<x_305>[B] +<x_315>[B] >= 1;
+  [linear] <cover_76>: <x_7>[B] +<x_25>[B] +<x_27>[B] +<x_31>[B] +<x_37>[B] +<x_42>[B] +<x_49>[B] +<x_57>[B] +<x_80>[B] +<x_92>[B] +<x_109>[B] +<x_118>[B] +<x_121>[B] +<x_138>[B] +<x_151>[B] +<x_178>[B] +<x_185>[B] +<x_198>[B] +<x_199>[B] +<x_208>[B] +<x_211>[B] +<x_226>[B] +<x_231>[B] +<x_234>[B] +<x_277>[B] +<x_279>[B] +<x_298>[B] +<x_301>[B] +<x_307>[B] >= 1;
+  [linear] <cover_77>: <x_7>[B] +<x_16>[B] +<x_30>[B] +<x_43>[B] +<x_77>[B] +<x_87>[B] +<x_93>[B] +<x_103>[B] +<x_114>[B] +<x_129>[B] +<x_137>[B] +<x_162>[B] +<x_205>[B] +<x_213>[B] +<x_218>[B] +<x_221>[B] +<x_224>[B] +<x_227>[B] +<x_231>[B] +<x_246>[B] +<x_299>[B] >= 1;
+  [linear] <cover_78>: <x_4>[B] +<x_8>[B] +<x_11>[B] +<x_13>[B] +<x_16>[B] +<x_18>[B] +<x_19>[B] +<x_30>[B] +<x_44>[B] +<x_48>[B] +<x_56>[B] +<x_62>[B] +<x_63>[B] +<x_67>[B] +<x_69>[B] +<x_75>[B] +<x_82>[B] +<x_96>[B] +<x_104>[B] +<x_120>[B] +<x_142>[B] +<x_156>[B] +<x_160>[B] +<x_162>[B] +<x_182>[B] +<x_186>[B] +<x_197>[B] +<x_207>[B] +<x_220>[B] +<x_226>[B] +<x_238>[B] +<x_259>[B] +<x_278>[B] +<x_283>[B] +<x_288>[B] +<x_309>[B] +<x_310>[B] +<x_311>[B] +<x_315>[B] +<x_319>[B] >= 1;
+  [linear] <cover_79>: <x_6>[B] +<x_10>[B] +<x_15>[B] +<x_26>[B] +<x_51>[B] +<x_60>[B] +<x_73>[B] +<x_77>[B] +<x_89>[B] +<x_93>[B] +<x_107>[B] +<x_109>[B] +<x_120>[B] +<x_123>[B] +<x_127>[B] +<x_146>[B] +<x_171>[B] +<x_175>[B] +<x_220>[B] +<x_224>[B] +<x_225>[B] +<x_230>[B] +<x_245>[B] +<x_248>[B] +<x_253>[B] +<x_259>[B] +<x_274>[B] +<x_276>[B] +<x_282>[B] +<x_294>[B] +<x_295>[B] >= 1;
+END

@@ -1,0 +1,17 @@
+{
+  "phase": "main",
+  "status": "awaiting_go_nogo_approval",
+  "master_seed": 202612261,
+  "workers": 8,
+  "time_limit_s": 600.0,
+  "replicates": 15,
+  "backends": ["scip", "cpsat"],
+  "sizes": [
+    {"name": "80x320", "m": 80, "n": 320}
+  ],
+  "densities": [0.10, 0.20],
+  "rhos": [0, 0.5],
+  "cost_regimes": [
+    {"name": "unit", "cost_mode": "unit"}
+  ]
+}

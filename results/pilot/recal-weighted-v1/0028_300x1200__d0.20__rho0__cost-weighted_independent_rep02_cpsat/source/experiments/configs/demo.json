@@ -1,0 +1,8 @@
+{
+  "m": 12,
+  "n": 20,
+  "density": 0.2,
+  "seed": 42,
+  "cost_min": 1,
+  "cost_max": 10
+}
