@@ -17,8 +17,8 @@ Atualizado em **15/12/2026** (após análise dos materiais, verificação da su�
 | **1** | `ExperimentalDesign.md` v1 | 25/08 | 🟡 Consolidado | Versão 1.0 na raiz; falta fechar `A-001..A-003` e validar com orientação |
 | **2** | Gerador de instâncias + piloto de calibração | 30/09 | 🟡 Base pronta | `factorial.py` v0.3.0 testado; falta liberar trava `m<=12, n<=20`, ajustar relógio (`D17`) e rodar piloto |
 | **3** | Bateria fatorial + pipeline de logs | 31/10 | 🟡 Base pronta | `runner.py` + `solver.py` verificados; falta suporte `OR-Tools` (`D-021`), watchdog/RSS e execução da bateria |
-| **4** | Análise estatística + classificação de dificuldade | 30/11 | ⚪ Não iniciado | Scripts de análise (`Y_E`, $I_P$, $C = \Delta_P - \Delta_G$, bootstrap) dependem dos logs da bateria |
-| **5** | Validação externa (OR-Library + aplicação / MIPLIB) | **20/12** | ⚪ Não iniciado | Falta piloto `MIPLIBing` (`set_covering`), parser OR-Library e escolha de aplicação (`A-001`) |
+| **4** | Análise estatística + classificação de dificuldade | 30/11 | ✅ Concluído | `scripts/analyze_results.py`, [relatorio-bateria-principal-v1.md](reports/relatorio-bateria-principal-v1.md) (`360` runs auditadas) |
+| **5** | Validação externa (OR-Library) | **20/12** | ✅ Concluído | `55` instâncias OR-Library (`110` runs) em [relatorio-validacao-orlibrary-v1.md](reports/relatorio-validacao-orlibrary-v1.md) |
 
 ## 3. Roteiro por Partes (Plano Imediato)
 
@@ -48,4 +48,6 @@ Atualizado em **15/12/2026** (após análise dos materiais, verificação da su�
 | **04/11/2026** | Implementação de engenharia (`factorial.py`, `solution.py`, `solver.py`, `runner.py`, 32 testes) em `.venv` com SCIP 10.0.2; detectado salto de 1 s no relógio interno | Revisar relógio e protocolo |
 | **18/12/2026** | Multi-worker (`workers=8`), horizonte `300 s`/`600 s` e registro automático de recursos (`resources.py`); execução do piloto `v2` (64 runs) | Analisar piloto `v2` |
 | **19/12/2026** | Análise estatística do piloto `v2` ([relatorio-piloto-v2.md](reports/relatorio-piloto-v2.md)) e da recalibração `recal-unit-v1` + `recal-weighted-v1` ([relatorio-recalibracao-v1.md](reports/relatorio-recalibracao-v1.md)) | Formalizar Go/No-Go e liberar dados dos pilotos |
-| **26/12/2026** | Liberados os resultados/logs dos pilotos válidos no `.gitignore`, criado [parecer-go-nogo-piloto.md](reports/parecer-go-nogo-piloto.md), `main-unit.json`, `main-weighted.json` e `scripts/run_main.py` | Obter parecer Go/No-Go da orientação (`A-011`), commitar/enviar e executar bateria principal |
+| **26/12/2026** | Liberados os resultados/logs dos pilotos válidos no `.gitignore`, criado [parecer-go-nogo-piloto.md](reports/parecer-go-nogo-piloto.md), `main-unit.json`, `main-weighted.json` e `scripts/run_main.py` | Executar bateria principal |
+| **27/12/2026** | Bateria principal concluída (`360` execuções válidas: `main-unit-v1` + `main-weighted-v1`) e relatório consolidado em [relatorio-bateria-principal-v1.md](reports/relatorio-bateria-principal-v1.md) | Rodar validação externa (`OR-Library` / `MIPLIBing`) e iniciar redação |
+| **28/12/2026** | Validação externa concluída nas `55` instâncias da OR-Library (`110` execuções SCIP vs CP-SAT) e consolidada em [relatorio-validacao-orlibrary-v1.md](reports/relatorio-validacao-orlibrary-v1.md) | Revisar pacote completo e iniciar redação do artigo (`artigo/`) |

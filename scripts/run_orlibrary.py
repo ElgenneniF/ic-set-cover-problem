@@ -25,6 +25,7 @@ def main():
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--backends", nargs="+", choices=("scip", "cpsat"), default=["scip", "cpsat"])
     parser.add_argument("--limit", type=int, default=None)
+    parser.add_argument("--resume", action="store_true", help="Reaproveita execuções já concluídas com result.json")
     args = parser.parse_args()
 
     files = sorted(p for p in args.input_dir.glob("*.txt") if p.is_file())
@@ -35,10 +36,12 @@ def main():
         return
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    (args.output_dir / "external_resources.json").write_text(
-        json.dumps(capture_resources(workers=args.workers, time_limit_s=args.time_limit, memory_limit_mb=2048.0, thread_vars=THREAD_VARIABLES), indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
+    res_file = args.output_dir / "external_resources.json"
+    if not res_file.exists():
+        res_file.write_text(
+            json.dumps(capture_resources(workers=args.workers, time_limit_s=args.time_limit, memory_limit_mb=2048.0, thread_vars=THREAD_VARIABLES), indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
     rows = []
     for idx, path in enumerate(files, start=1):
         inst = load_orlibrary_file(path)
@@ -47,28 +50,34 @@ def main():
 
         for backend in args.backends:
             run_dir = args.output_dir / f"{inst['name']}_{backend}"
-            run_dir.mkdir(parents=True, exist_ok=False)
-            if backend == "scip":
-                res = solve_scip(
-                    inst["matrix"],
-                    inst["costs"],
-                    g_cost,
-                    run_dir,
-                    overrides={"limits/time": args.time_limit, "parallel/maxnthreads": args.workers, "lp/threads": args.workers},
-                )
+            result_json = run_dir / "result.json"
+            if args.resume and result_json.is_file():
+                res = json.loads(result_json.read_text(encoding="utf-8"))
             else:
-                res = solve_cpsat(
-                    inst["matrix"],
-                    inst["costs"],
-                    g_cost,
-                    run_dir,
-                    overrides={"max_time_in_seconds": args.time_limit, "num_workers": args.workers},
+                if args.resume and run_dir.exists():
+                    import shutil
+                    shutil.rmtree(run_dir)
+                run_dir.mkdir(parents=True, exist_ok=False)
+                if backend == "scip":
+                    res = solve_scip(
+                        inst["matrix"],
+                        inst["costs"],
+                        g_cost,
+                        run_dir,
+                        overrides={"limits/time": args.time_limit, "parallel/maxnthreads": args.workers, "lp/threads": args.workers},
+                    )
+                else:
+                    res = solve_cpsat(
+                        inst["matrix"],
+                        inst["costs"],
+                        g_cost,
+                        run_dir,
+                        overrides={"max_time_in_seconds": args.time_limit, "num_workers": args.workers},
+                    )
+                result_json.write_text(
+                    json.dumps({"instance_name": inst["name"], "G": g_cost, **res}, indent=2, default=str),
+                    encoding="utf-8",
                 )
-
-            (run_dir / "result.json").write_text(
-                json.dumps({"instance_name": inst["name"], "G": g_cost, **res}, indent=2, default=str),
-                encoding="utf-8",
-            )
             rows.append({
                 "name": inst["name"],
                 "m": inst["m"],

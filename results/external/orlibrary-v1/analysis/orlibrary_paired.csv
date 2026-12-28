@@ -1,0 +1,2 @@
+paired_instances,scip_optimal,cpsat_optimal,scip_mean_s,cpsat_mean_s,scip_median_s,cpsat_median_s,scip_faster_count,cpsat_faster_count,tie_count
+55,53,46,32.83992909818174,54.20668180545452,3.618757600000208,1.8884284999994634,25,28,2
